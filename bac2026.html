@@ -1,0 +1,3146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark" data-font="default" data-size="medium" data-weight="medium">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة البكالوريا | رحلتك نحو النجاح</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{ --font-family:'Tajawal', system-ui, -apple-system, sans-serif; }
+html[data-font="ruqaa"]{ --font-family:'Aref Ruqaa', 'Tajawal', serif; }
+html[data-font="diwani"]{ --font-family:'Amiri', 'Tajawal', serif; }
+html{ font-size:16px; }
+html[data-size="small"]{ font-size:13px; }
+html[data-size="large"]{ font-size:19px; }
+
+html[data-theme="dark"]{
+  --bg:#060814; --text:#eef1ff; --muted:#98a0c0; --primary:#6d5efc; --accent:#00e0c6;
+  --pink:#ff4d8d; --glass:rgba(255,255,255,.05); --border:rgba(255,255,255,.1);
+  --panel-bg:#0a0d20; --bar-bg:rgba(10,13,32,.86); --bg-grad1:#131a3a; --bg-grad2:#1b1233;
+  --orb1:#6d5efc; --orb2:#00e0c6; --orb3:#ff4d8d;
+}
+html[data-theme="golden"]{
+  --bg:#0a0703; --text:#f7ead0; --muted:#b89a60; --primary:#d4a94a; --accent:#ffd166;
+  --pink:#e8a838; --glass:rgba(255,220,130,.07); --border:rgba(255,210,100,.18);
+  --panel-bg:#160e05; --bar-bg:rgba(22,14,5,.86); --bg-grad1:#2a1a08; --bg-grad2:#3a2510;
+  --orb1:#d4a94a; --orb2:#ffd166; --orb3:#e8a838;
+}
+html[data-theme="premium"]{
+  --bg:#0a0512; --text:#f2e8ff; --muted:#b890d8; --primary:#c084fc; --accent:#f0abfc;
+  --pink:#ff6ec7; --glass:rgba(192,132,252,.08); --border:rgba(192,132,252,.22);
+  --panel-bg:#140820; --bar-bg:rgba(20,8,32,.86); --bg-grad1:#1a0a30; --bg-grad2:#2a1030;
+  --orb1:#c084fc; --orb2:#f0abfc; --orb3:#ff6ec7;
+}
+html[data-theme="white"]{
+  --bg:#f5f7ff; --text:#14172e; --muted:#5b6078; --primary:#5b4dfc; --accent:#00b8a9;
+  --pink:#e11d8a; --glass:rgba(91,77,252,.055); --border:rgba(91,77,252,.14);
+  --panel-bg:#ffffff; --bar-bg:rgba(255,255,255,.88); --bg-grad1:#e0e6ff; --bg-grad2:#ffe8f5;
+  --orb1:#a5b4fc; --orb2:#67e8f9; --orb3:#f9a8d4;
+}
+html[data-theme="multicolor"]{
+  --bg:#08010f; --text:#ffffff; --muted:#d0b8ff;
+  --primary:#ff0080; --accent:#00ffff; --pink:#ffd000;
+  --glass:rgba(255,0,128,.08); --border:rgba(0,255,255,.2);
+  --panel-bg:#17051f; --bar-bg:rgba(23,5,31,.9);
+  --bg-grad1:#3d0a45; --bg-grad2:#0a2838;
+  --orb1:#ff0080; --orb2:#00ffff; --orb3:#ffd000;
+}
+html[data-theme="custom"]{
+  --bg:var(--c-bg,#060814); --text:var(--c-text,#eef1ff); --muted:var(--c-muted,#98a0c0);
+  --primary:var(--c-primary,#6d5efc); --accent:var(--c-accent,#00e0c6);
+  --pink:var(--c-pink,#ff4d8d);
+  --glass:var(--c-glass,rgba(255,255,255,.05)); --border:var(--c-border,rgba(255,255,255,.1));
+  --panel-bg:var(--c-panel,#0a0d20); --bar-bg:var(--c-bar,rgba(10,13,32,.86));
+  --bg-grad1:var(--c-grad1,#131a3a); --bg-grad2:var(--c-grad2,#1b1233);
+  --orb1:var(--c-primary); --orb2:var(--c-accent); --orb3:var(--c-pink);
+}
+html[data-weight="thin"] body, html[data-weight="thin"] body *{ font-weight:300 !important; letter-spacing:.2px; }
+html[data-weight="bold"] body, html[data-weight="bold"] body *{ font-weight:800 !important; }
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-family);background:var(--bg);color:var(--text);overflow:hidden;-webkit-font-smoothing:antialiased;transition:background .5s ease, color .5s ease;}
+
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;
+  background:radial-gradient(circle at 15% 15%, var(--bg-grad1) 0%, transparent 55%),
+    radial-gradient(circle at 85% 85%, var(--bg-grad2) 0%, transparent 55%), var(--bg);transition:background .5s ease;}
+html[data-theme="multicolor"] .bg{background:linear-gradient(45deg,#3d0a45,#0a2838,#3d0a45,#0a2838);background-size:400% 400%;animation:rainbow 15s ease infinite;}
+@keyframes rainbow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.bg::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.028) 1px, transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(circle at 50% 50%, black, transparent 78%);mask-image:radial-gradient(circle at 50% 50%, black, transparent 78%);}
+html[data-theme="white"] .bg::after{background-image:linear-gradient(rgba(91,77,252,.04) 1px, transparent 1px),linear-gradient(90deg, rgba(91,77,252,.04) 1px, transparent 1px);}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45;will-change:transform;transition:background .5s ease;}
+.orb1{width:480px;height:480px;background:var(--orb1);top:-140px;right:-120px;animation:float1 16s ease-in-out infinite}
+.orb2{width:420px;height:420px;background:var(--orb2);bottom:-160px;left:-120px;animation:float2 19s ease-in-out infinite}
+.orb3{width:360px;height:360px;background:var(--orb3);top:45%;left:45%;animation:float3 22s ease-in-out infinite;opacity:.28}
+@keyframes float1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-60px,70px) scale(1.15)}}
+@keyframes float2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(70px,-60px) scale(1.12)}}
+@keyframes float3{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-40%,-60%) scale(1.25)}}
+
+.page{position:fixed;inset:0;z-index:1;overflow-y:auto;overflow-x:hidden;padding-bottom:6rem;opacity:0;visibility:hidden;transform:translateY(45px) scale(.97);transition:opacity .45s ease, transform .65s cubic-bezier(.22,1,.36,1), visibility .45s;scroll-behavior:smooth;}
+.page.active{opacity:1;visibility:visible;transform:none}
+.page::-webkit-scrollbar{width:9px}
+.page::-webkit-scrollbar-track{background:transparent}
+.page::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:10px}
+html[data-theme="white"] .page::-webkit-scrollbar-thumb{background:rgba(91,77,252,.2)}
+
+.curtain{position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 50%, var(--bg-grad2) 0%, var(--bg) 75%);transition:opacity .32s ease;display:flex;align-items:center;justify-content:center;}
+.curtain.active{opacity:1;pointer-events:all}
+.curtain .loader{width:52px;height:52px;border-radius:50%;border:3px solid rgba(255,255,255,.12);border-top-color:var(--accent);border-right-color:var(--primary);animation:spin .8s linear infinite;opacity:0;transition:opacity .2s;}
+.curtain.active .loader{opacity:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 2.1rem;border-radius:999px;font-family:inherit;font-size:1rem;font-weight:700;cursor:pointer;border:none;overflow:hidden;text-decoration:none;transition:transform .35s cubic-bezier(.34,1.56,.64,1), box-shadow .35s, background .35s;white-space:nowrap;}
+.btn-sm{padding:.65rem 1.5rem;font-size:.9rem}
+.btn-lg{padding:1.15rem 2.6rem;font-size:1.1rem}
+.btn-primary{background:linear-gradient(135deg,var(--primary) 0%,var(--accent) 100%);color:#fff;box-shadow:0 12px 40px -12px var(--primary);}
+.btn-primary:hover{transform:translateY(-4px) scale(1.035);box-shadow:0 22px 60px -12px var(--primary);}
+.btn-primary:active{transform:translateY(-1px) scale(.99)}
+.btn-primary::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-130%);transition:transform .75s ease;}
+.btn-primary:hover::after{transform:translateX(130%)}
+.btn-ghost{background:var(--glass);color:var(--text);border:1px solid var(--border);backdrop-filter:blur(12px);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);transform:translateY(-3px);}
+html[data-theme="white"] .btn-ghost:hover{background:rgba(91,77,252,.08);border-color:rgba(91,77,252,.3)}
+.btn .arrow{display:inline-block;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.btn:hover .arrow{transform:translateX(-6px)}
+html[dir="ltr"] .btn .arrow{transform:scaleX(-1)}
+html[dir="ltr"] .btn:hover .arrow{transform:scaleX(-1) translateX(6px)}
+
+.btn-back{display:inline-flex;align-items:center;gap:.55rem;padding:.75rem 1.5rem;border-radius:999px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.95rem;font-weight:600;cursor:pointer;backdrop-filter:blur(12px);transition:all .35s cubic-bezier(.34,1.56,.64,1);}
+.btn-back:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);transform:translateX(6px);}
+html[dir="ltr"] .btn-back:hover{transform:translateX(-6px)}
+.btn-back .barrow{display:inline-block;transition:transform .35s}
+.btn-back:hover .barrow{transform:translateX(4px)}
+html[dir="ltr"] .btn-back .barrow{transform:scaleX(-1)}
+html[dir="ltr"] .btn-back:hover .barrow{transform:scaleX(-1) translateX(-4px)}
+
+.btn-sm-tool{padding:.5rem 1rem;border-radius:10px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;transition:all .3s;display:inline-flex;align-items:center;gap:.35rem;}
+.btn-sm-tool:hover{background:color-mix(in srgb, var(--primary) 18%, transparent);border-color:var(--primary);transform:translateY(-2px)}
+
+.landing-inner{max-width:1180px;margin:0 auto;padding:0 1.5rem}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:1.6rem 0;position:sticky;top:0;z-index:50;background:linear-gradient(180deg, var(--bar-bg), transparent);backdrop-filter:blur(8px);}
+.logo{display:flex;align-items:center;gap:.5rem;font-size:1.25rem;font-weight:800;letter-spacing:-.5px;}
+.logo span{background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+
+.hero{text-align:center;padding:4.5rem 0 3rem;animation:heroIn 1s cubic-bezier(.22,1,.36,1) both;}
+@keyframes heroIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.badge{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1.2rem;border-radius:999px;background:color-mix(in srgb, var(--primary) 12%, transparent);border:1px solid color-mix(in srgb, var(--primary) 35%, transparent);color:color-mix(in srgb, var(--primary) 70%, #fff 30%);font-size:.85rem;font-weight:600;margin-bottom:1.8rem;}
+.hero h1{font-size:clamp(2.1rem,5.5vw,4.2rem);font-weight:900;line-height:1.2;letter-spacing:-1.5px;margin-bottom:1.1rem;}
+.grad{background:linear-gradient(135deg,var(--primary) 0%,var(--accent) 50%,var(--pink) 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradShift 6s linear infinite;}
+@keyframes gradShift{to{background-position:200% center}}
+.hero-sub{font-size:clamp(1.05rem,2.2vw,1.4rem);font-weight:600;color:color-mix(in srgb, var(--text) 85%, transparent);margin-bottom:1.2rem;}
+.hero-text{max-width:720px;margin:0 auto 2.4rem;color:var(--muted);line-height:2;font-size:1.02rem;}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:3.5rem;}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;max-width:820px;margin:0 auto 2rem;}
+.stat{padding:1.6rem 1rem;border-radius:20px;text-align:center;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(14px);transition:transform .4s cubic-bezier(.34,1.56,.64,1), border-color .4s;}
+html[data-theme="white"] .stat{background:linear-gradient(160deg,rgba(91,77,252,.06),rgba(91,77,252,.02))}
+.stat:hover{transform:translateY(-8px);border-color:color-mix(in srgb, var(--primary) 50%, transparent)}
+.stat b{display:block;font-size:1.9rem;font-weight:900;background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:.25rem;}
+.stat span{font-size:.85rem;color:var(--muted);font-weight:500}
+
+/* ================= COUNTDOWN ================= */
+.countdown-section{max-width:900px;margin:2rem auto 4rem;padding:2.5rem 1.5rem;border-radius:28px;
+  background:linear-gradient(135deg, color-mix(in srgb, var(--primary) 14%, transparent), color-mix(in srgb, var(--accent) 10%, transparent));
+  border:1px solid color-mix(in srgb, var(--primary) 35%, transparent);
+  backdrop-filter:blur(16px);text-align:center;position:relative;overflow:hidden;
+  animation:heroIn 1s cubic-bezier(.22,1,.36,1) both;}
+.countdown-section::before{content:'';position:absolute;top:-50%;left:-20%;width:400px;height:400px;border-radius:50%;
+  background:radial-gradient(circle, color-mix(in srgb, var(--accent) 25%, transparent), transparent 70%);animation:float1 14s ease-in-out infinite;}
+.countdown-section h2{font-size:clamp(1.3rem,3vw,1.9rem);font-weight:900;margin-bottom:.5rem;position:relative;
+  background:linear-gradient(135deg,var(--primary),var(--accent),var(--pink));background-size:200% auto;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:gradShift 6s linear infinite;}
+.countdown-sub{color:var(--muted);font-size:.95rem;margin-bottom:1.8rem;position:relative;font-weight:600;}
+.countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:700px;margin:0 auto 1.5rem;position:relative;}
+.cd-item{padding:1.2rem .8rem;border-radius:18px;background:rgba(0,0,0,.28);
+  border:1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+  backdrop-filter:blur(10px);position:relative;overflow:hidden;
+  transition:transform .35s cubic-bezier(.34,1.56,.64,1);}
+html[data-theme="white"] .cd-item{background:rgba(91,77,252,.06)}
+.cd-item:hover{transform:translateY(-6px) scale(1.03);}
+.cd-item::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--primary),var(--accent),var(--pink));background-size:200% 100%;
+  animation:gradShift 3s linear infinite;}
+.cd-num{display:block;font-size:clamp(1.6rem,4vw,2.6rem);font-weight:900;font-variant-numeric:tabular-nums;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  line-height:1.1;letter-spacing:-1px;margin-bottom:.25rem;
+  text-shadow:0 0 30px color-mix(in srgb, var(--primary) 40%, transparent);}
+.cd-label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);letter-spacing:.3px;}
+.cd-date{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.4rem;border-radius:999px;
+  background:color-mix(in srgb, var(--primary) 15%, transparent);
+  border:1px solid color-mix(in srgb, var(--primary) 40%, transparent);
+  font-size:.88rem;font-weight:700;color:var(--text);position:relative;}
+.cd-date .dot{width:8px;height:8px;border-radius:50%;background:var(--pink);
+  animation:pulseDot 1.5s ease-in-out infinite;}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.6}}
+
+@media (max-width:640px){
+  .countdown-grid{gap:.6rem}
+  .cd-item{padding:.9rem .4rem}
+  .cd-num{font-size:1.5rem}
+  .cd-label{font-size:.68rem}
+  .countdown-section{padding:1.8rem 1rem}
+}
+
+.section{padding:3.5rem 0}
+.sec-title{text-align:center;font-size:clamp(1.6rem,3.6vw,2.5rem);font-weight:900;margin-bottom:2.6rem;letter-spacing:-.8px;}
+
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.feature{padding:1.7rem 1.5rem;border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(14px);position:relative;overflow:hidden;transition:transform .45s cubic-bezier(.34,1.56,.64,1), border-color .45s, box-shadow .45s;}
+html[data-theme="white"] .feature{background:linear-gradient(160deg,rgba(91,77,252,.06),rgba(91,77,252,.02))}
+.feature:hover{transform:translateY(-9px);border-color:color-mix(in srgb, var(--primary) 45%, transparent);box-shadow:0 24px 60px -22px color-mix(in srgb, var(--primary) 75%, transparent);}
+.feature .f-icon{font-size:2rem;display:block;margin-bottom:.9rem;transition:transform .45s cubic-bezier(.34,1.56,.64,1);}
+.feature:hover .f-icon{transform:scale(1.18) rotate(-6deg)}
+.feature h3{font-size:1.02rem;font-weight:700;line-height:1.6;position:relative;z-index:1}
+
+.chips{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center;}
+.chip{padding:.85rem 1.6rem;border-radius:999px;background:var(--glass);border:1px solid var(--border);font-weight:600;font-size:.95rem;backdrop-filter:blur(10px);transition:all .35s cubic-bezier(.34,1.56,.64,1);cursor:default;}
+.chip:hover{transform:translateY(-5px) scale(1.05);background:color-mix(in srgb, var(--primary) 16%, transparent);border-color:color-mix(in srgb, var(--primary) 55%, transparent);}
+
+.mission{text-align:center;max-width:760px;margin:2rem auto;padding:3rem 2rem;border-radius:30px;background:linear-gradient(160deg, color-mix(in srgb, var(--primary) 13%, transparent), color-mix(in srgb, var(--accent) 7%, transparent));border:1px solid color-mix(in srgb, var(--primary) 30%, transparent);backdrop-filter:blur(16px);position:relative;overflow:hidden;}
+.mission h2{font-size:1.7rem;font-weight:900;margin-bottom:1.2rem;position:relative}
+.mission p{color:color-mix(in srgb, var(--text) 85%, transparent);line-height:2.1;font-size:1.08rem;position:relative}
+
+.cta-final{text-align:center;padding:4rem 2rem 3rem;}
+.cta-final h2{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:900;margin-bottom:.9rem;letter-spacing:-.8px;}
+.cta-final p{color:var(--muted);margin-bottom:2.2rem;font-size:1.05rem}
+
+.footer{text-align:center;padding:2.2rem 1rem 1.5rem;border-top:1px solid var(--border);margin-top:2rem;color:var(--muted);font-size:.9rem;font-weight:500;letter-spacing:.2px;}
+.footer p{background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;display:inline-block;}
+
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i,0) * .07s);}
+.reveal.in{opacity:1;transform:none}
+
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;max-width:900px;margin:0 auto;padding:0 1rem;}
+.tool-card{padding:2rem 1.5rem;border-radius:22px;text-align:center;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(14px);cursor:pointer;transition:all .45s cubic-bezier(.34,1.56,.64,1);}
+html[data-theme="white"] .tool-card{background:linear-gradient(160deg,rgba(91,77,252,.06),rgba(91,77,252,.02))}
+.tool-card:hover{transform:translateY(-9px) scale(1.02);border-color:color-mix(in srgb, var(--primary) 55%, transparent);box-shadow:0 24px 60px -22px color-mix(in srgb, var(--primary) 75%, transparent);}
+.tool-icon{font-size:2.5rem;display:block;margin-bottom:1rem;transition:transform .45s cubic-bezier(.34,1.56,.64,1);}
+.tool-card:hover .tool-icon{transform:scale(1.2) rotate(-8deg);}
+.tool-card h3{font-size:1.1rem;font-weight:700;margin-bottom:.4rem}
+.tool-card p{color:var(--muted);font-size:.88rem}
+
+.topbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:1.2rem;padding:1.3rem 2rem;background:var(--bar-bg);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);}
+.topbar h2{font-size:1.25rem;font-weight:800;letter-spacing:-.4px}
+.topbar .spacer{flex:1}
+
+.branches-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.7rem;max-width:1180px;margin:0 auto;padding:3rem 1.5rem 2rem;perspective:1500px;}
+.branch-card{position:relative;min-height:310px;padding:2.1rem 1.8rem;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.085),rgba(255,255,255,.018));border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(16px);cursor:pointer;overflow:hidden;transform-style:preserve-3d;will-change:transform;transition:transform .3s cubic-bezier(.22,1,.36,1), box-shadow .5s, border-color .5s;animation:cardIn .75s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .09s);}
+html[data-theme="white"] .branch-card{background:linear-gradient(160deg,rgba(91,77,252,.08),rgba(91,77,252,.02));border-color:rgba(91,77,252,.15)}
+@keyframes cardIn{from{opacity:0;transform:translateY(55px) rotateX(-14deg) scale(.94)}to{opacity:1;transform:none}}
+.branch-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%), rgb(var(--c) / .28), transparent 62%);opacity:0;transition:opacity .4s;pointer-events:none;}
+.branch-card:hover::before{opacity:1}
+.branch-card:hover{border-color:rgb(var(--c) / .6);box-shadow:0 30px 70px -28px rgb(var(--c) / .85);}
+.branch-card:active{transform:scale(.98)!important}
+.card-icon{font-size:3rem;transform:translateZ(55px);filter:drop-shadow(0 10px 22px rgb(var(--c) / .55));margin-bottom:1.1rem;transition:transform .5s cubic-bezier(.34,1.56,.64,1);display:inline-block;}
+.branch-card:hover .card-icon{transform:translateZ(70px) scale(1.12) rotate(-7deg)}
+.card-title{font-size:1.42rem;font-weight:900;transform:translateZ(42px);margin-bottom:.7rem;letter-spacing:-.5px;color:var(--text);}
+.card-desc{font-size:.92rem;line-height:1.85;color:color-mix(in srgb, var(--text) 68%, transparent);transform:translateZ(30px);margin-bottom:1.6rem;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;transform:translateZ(38px);position:absolute;left:1.8rem;right:1.8rem;bottom:1.6rem;}
+.card-cta{font-size:.88rem;font-weight:700;color:rgb(var(--c));display:inline-flex;align-items:center;gap:.35rem;transition:gap .3s;}
+.branch-card:hover .card-cta{gap:.7rem}
+.card-num{font-size:1.5rem;font-weight:900;color:rgb(var(--c) / .22);letter-spacing:-1px;transition:color .4s;}
+.branch-card:hover .card-num{color:rgb(var(--c) / .55)}
+
+.subject-header{text-align:center;padding:3.2rem 1.5rem 1.5rem;animation:heroIn .8s cubic-bezier(.22,1,.36,1) both;}
+.subject-header .s-icon{font-size:4rem;display:block;margin-bottom:1rem;animation:iconFloat 3.5s ease-in-out infinite;}
+@keyframes iconFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.subject-header h2{font-size:clamp(1.8rem,4.5vw,3rem);font-weight:900;letter-spacing:-1px;margin-bottom:.8rem;}
+.subject-header h2 em{font-style:normal;background:linear-gradient(135deg,rgb(var(--c,109 94 252)),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.subject-header p{color:var(--muted);max-width:660px;margin:0 auto 1.6rem;line-height:1.95;font-size:1rem;}
+.total-pill{display:inline-flex;align-items:center;gap:.6rem;padding:.7rem 1.6rem;border-radius:999px;background:rgb(var(--c,109 94 252) / .13);border:1px solid rgb(var(--c,109 94 252) / .4);font-weight:700;font-size:.95rem;}
+.total-pill b{font-size:1.25rem;font-weight:900;color:rgb(var(--c,109 94 252));}
+
+.subjects-list{max-width:900px;margin:0 auto;padding:1.5rem 1.5rem 2rem;display:flex;flex-direction:column;gap:.85rem;}
+.subject-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem 1.5rem;border-radius:18px;background:linear-gradient(140deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.09);backdrop-filter:blur(12px);cursor:pointer;position:relative;overflow:hidden;animation:rowIn .65s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .055s);transition:transform .35s cubic-bezier(.34,1.56,.64,1), border-color .35s, background .35s;}
+html[data-theme="white"] .subject-row{background:linear-gradient(140deg,rgba(91,77,252,.05),rgba(91,77,252,.02));border-color:rgba(91,77,252,.12)}
+@keyframes rowIn{from{opacity:0;transform:translateY(26px) scale(.97)}to{opacity:1;transform:none}}
+.subject-row:hover{transform:translateX(-8px);border-color:rgb(var(--c,109 94 252) / .5);}
+html[dir="ltr"] .subject-row:hover{transform:translateX(8px)}
+.subject-row.is-main{border-color:rgb(var(--c,109 94 252) / .35);}
+.subject-row .ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.28);transform:scale(0);animation:rippleAnim .7s ease-out forwards;pointer-events:none;}
+@keyframes rippleAnim{to{transform:scale(4);opacity:0}}
+.subject-row.flash{animation:flashAnim .55s cubic-bezier(.22,1,.36,1);}
+@keyframes flashAnim{0%{transform:scale(1)}35%{transform:scale(1.04);box-shadow:0 0 0 6px color-mix(in srgb, var(--primary) 35%, transparent)}100%{transform:scale(1);box-shadow:0 0 0 0 transparent}}
+.subj-left{display:flex;align-items:center;gap:.8rem;flex:1;min-width:0}
+.subj-name{font-weight:700;font-size:1rem;overflow:hidden;text-overflow:ellipsis}
+.subj-tag{font-size:.68rem;font-weight:800;padding:.22rem .6rem;border-radius:6px;background:rgb(var(--c,109 94 252) / .2);color:rgb(var(--c,109 94 252));border:1px solid rgb(var(--c,109 94 252) / .4);white-space:nowrap;}
+.subj-right{display:flex;align-items:center;gap:1rem;flex-shrink:0}
+.subj-bar{width:110px;height:7px;border-radius:99px;background:rgba(255,255,255,.09);overflow:hidden;}
+html[data-theme="white"] .subj-bar{background:rgba(91,77,252,.12)}
+.subj-bar span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,rgb(var(--c,109 94 252)),var(--accent));transform-origin:right center;animation:barGrow .9s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .055s + .25s);}
+html[dir="ltr"] .subj-bar span{transform-origin:left center}
+@keyframes barGrow{from{transform:scaleX(0)}}
+.subj-coef{font-weight:900;font-size:1.15rem;min-width:42px;text-align:center;color:rgb(var(--c,109 94 252));font-variant-numeric:tabular-nums;}
+
+.detail-header{text-align:center;padding:2rem 1.5rem 1rem;animation:heroIn .7s cubic-bezier(.22,1,.36,1) both;}
+.detail-header .d-icon{font-size:3.5rem;display:block;margin-bottom:.6rem;}
+.detail-header h2{font-size:clamp(1.5rem,3.5vw,2.2rem);font-weight:900;letter-spacing:-.8px;}
+.detail-header h2 em{font-style:normal;background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+
+.content-tabs{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;padding:1.5rem 1rem;max-width:900px;margin:0 auto;}
+.content-tab{padding:.8rem 1.4rem;border-radius:999px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.92rem;font-weight:600;cursor:pointer;transition:all .35s cubic-bezier(.34,1.56,.64,1);}
+.content-tab:hover{transform:translateY(-3px);}
+.content-tab.active{background:linear-gradient(135deg,var(--primary),var(--accent));border-color:transparent;color:#fff;box-shadow:0 10px 28px -10px var(--primary);transform:translateY(-3px) scale(1.03);}
+
+.content-area{max-width:1000px;margin:0 auto;padding:1rem 1.5rem 3rem;min-height:300px;transition:transform .3s ease;}
+.content-toolbar{display:flex;align-items:center;justify-content:center;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.content-toolbar .zoom-label{font-size:.82rem;color:var(--muted);font-weight:600;margin:0 .4rem}
+
+.media-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem;}
+.media-card{border-radius:18px;overflow:hidden;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .06s);transition:transform .4s cubic-bezier(.34,1.56,.64,1), box-shadow .4s;}
+html[data-theme="white"] .media-card{background:linear-gradient(160deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.media-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 20px 50px -20px var(--primary);}
+.media-thumb{height:140px;display:flex;align-items:center;justify-content:center;font-size:3.2rem;position:relative;overflow:hidden;}
+.media-title{padding:.8rem 1rem;font-size:.9rem;font-weight:600;line-height:1.5}
+.media-actions{display:flex;gap:.4rem;padding:0 1rem 1rem;flex-wrap:wrap}
+.media-actions .btn-sm-tool{flex:1;justify-content:center;font-size:.75rem;min-width:80px}
+
+.video-list{display:flex;flex-direction:column;gap:.85rem;}
+.video-item{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;border-radius:16px;background:linear-gradient(140deg, rgba(255,255,255,.06), rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .06s);transition:all .35s cubic-bezier(.34,1.56,.64,1);}
+html[data-theme="white"] .video-item{background:linear-gradient(140deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.video-item:hover{transform:translateX(-6px);border-color:color-mix(in srgb, var(--primary) 50%, transparent);}
+html[dir="ltr"] .video-item:hover{transform:translateX(6px)}
+.video-thumb{width:90px;height:56px;border-radius:10px;background:linear-gradient(135deg, var(--primary), var(--accent));display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:#fff;flex-shrink:0;position:relative;overflow:hidden;}
+.video-info{flex:1;min-width:0}
+.video-title{font-weight:700;font-size:.95rem;margin-bottom:.2rem}
+.video-dur{font-size:.78rem;color:var(--muted)}
+
+.summary-card{padding:1.4rem 1.5rem;border-radius:16px;background:linear-gradient(140deg, rgba(255,255,255,.06), rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);margin-bottom:.85rem;animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .08s);transition:all .35s cubic-bezier(.34,1.56,.64,1);}
+html[data-theme="white"] .summary-card{background:linear-gradient(140deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.summary-card:hover{transform:translateY(-5px);border-color:color-mix(in srgb, var(--primary) 50%, transparent);}
+.summary-title{font-weight:700;font-size:1.05rem;margin-bottom:.6rem;color:var(--text)}
+.summary-excerpt{color:var(--muted);font-size:.9rem;line-height:1.8}
+
+.lesson-item{display:flex;align-items:center;gap:1rem;padding:1.2rem 1.5rem;border-radius:16px;margin-bottom:.6rem;background:linear-gradient(140deg, rgba(255,255,255,.06), rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .07s);transition:all .35s cubic-bezier(.34,1.56,.64,1);}
+html[data-theme="white"] .lesson-item{background:linear-gradient(140deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.lesson-num{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg, var(--primary), var(--accent));display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;flex-shrink:0;font-size:1.05rem;}
+.lesson-title{font-weight:600;font-size:.98rem;flex:1}
+
+.pdf-item{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 1.5rem;border-radius:16px;margin-bottom:.6rem;background:linear-gradient(140deg, rgba(255,255,255,.06), rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .07s);transition:all .35s cubic-bezier(.34,1.56,.64,1);}
+html[data-theme="white"] .pdf-item{background:linear-gradient(140deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.pdf-left{display:flex;align-items:center;gap:.85rem;flex:1;min-width:0}
+.pdf-icon{font-size:1.6rem;flex-shrink:0}
+.pdf-info{min-width:0;flex:1}
+.pdf-name{font-weight:600;font-size:.92rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pdf-size{font-size:.8rem;color:var(--muted)}
+.pdf-actions{display:flex;gap:.4rem;flex-shrink:0}
+
+.admin-badge{display:inline-block;padding:.15rem .5rem;border-radius:6px;background:linear-gradient(135deg,#ffd700,#ff8c00);
+  color:#fff;font-size:.7rem;font-weight:800;margin-left:.4rem;box-shadow:0 4px 12px -4px rgba(255,200,0,.8)}
+
+/* ================= BLANK MAP ================= */
+.map-container{max-width:1100px;margin:0 auto;padding:1.5rem}
+.map-wrap{position:relative;width:100%;background:radial-gradient(circle at 50% 50%, #0a0f25 0%, #060814 100%);border-radius:24px;border:1px solid var(--border);overflow:hidden;box-shadow:0 24px 70px -20px rgba(0,0,0,.8);aspect-ratio:2/1;min-height:400px;}
+html[data-theme="white"] .map-wrap{background:radial-gradient(circle at 50% 50%, #e8ecff 0%, #f5f7ff 100%)}
+#blankMapSvg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#blankMapSvg:active{cursor:grabbing}
+#blankMapSvg path{fill:#1e2846;stroke:#4a5fd0;stroke-width:.4px;vector-effect:non-scaling-stroke;transition:fill .3s, stroke .3s;cursor:pointer;}
+html[data-theme="white"] #blankMapSvg path{fill:#c7d2fe;stroke:#5b4dfc}
+#blankMapSvg path:hover{fill:#3a4b7a;stroke:var(--primary);stroke-width:1.2px;}
+html[data-theme="white"] #blankMapSvg path:hover{fill:#a5b4fc}
+#blankMapSvg path.highlight{fill:var(--primary);stroke:#fff;stroke-width:1.2px;filter:drop-shadow(0 0 8px var(--primary));}
+.map-controls{position:absolute;bottom:1rem;left:1rem;display:flex;flex-direction:column;gap:.5rem;z-index:5}
+.map-controls button{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid var(--border);color:var(--text);font-size:1.15rem;font-weight:700;cursor:pointer;backdrop-filter:blur(12px);transition:all .3s;display:flex;align-items:center;justify-content:center}
+.map-controls button:hover{background:color-mix(in srgb, var(--primary) 40%, transparent);transform:scale(1.12);border-color:var(--primary)}
+html[data-theme="white"] .map-controls button{background:rgba(91,77,252,.08)}
+.map-legend{position:absolute;top:1rem;right:1rem;padding:.7rem 1rem;border-radius:12px;background:var(--bar-bg);border:1px solid var(--border);backdrop-filter:blur(12px);font-size:.82rem;font-weight:600;z-index:5;max-width:200px}
+.map-legend h4{font-size:.85rem;margin-bottom:.4rem;color:var(--primary)}
+.map-legend .l-count{color:var(--muted);font-size:.78rem}
+
+.map-sidebar{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1.5rem;padding:0 1.5rem 2rem;max-width:1100px;margin-left:auto;margin-right:auto}
+.continent-group{padding:1.4rem;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards}
+html[data-theme="white"] .continent-group{background:linear-gradient(160deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.continent-group h3{font-size:1.05rem;font-weight:800;margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem;color:var(--primary)}
+.continent-group .c-count{font-size:.72rem;padding:.2rem .55rem;border-radius:8px;background:color-mix(in srgb, var(--primary) 15%, transparent);color:var(--primary);font-weight:700}
+.country-list{display:flex;flex-direction:column;gap:.3rem;max-height:230px;overflow-y:auto}
+.country-list::-webkit-scrollbar{width:5px}
+.country-list::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:10px}
+.country-item{display:flex;align-items:center;gap:.5rem;padding:.4rem .6rem;border-radius:8px;font-size:.85rem;cursor:pointer;transition:all .25s}
+.country-item:hover{background:color-mix(in srgb, var(--primary) 12%, transparent);transform:translateX(-3px)}
+html[dir="ltr"] .country-item:hover{transform:translateX(3px)}
+.country-item .flag{font-size:1rem;flex-shrink:0}
+.country-item .cname{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.map-retry-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,40px);padding:.7rem 1.5rem;border-radius:999px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;font-family:inherit;font-size:.9rem;font-weight:700;
+  cursor:pointer;border:none;box-shadow:0 12px 30px -10px var(--primary);display:none;z-index:10;transition:transform .3s}
+.map-retry-btn:hover{transform:translate(-50%,40px) scale(1.08)}
+
+/* ================= TERRAIN GLOBE ================= */
+.globe-container{max-width:1000px;margin:0 auto;padding:2rem 1.5rem}
+.globe-canvas-wrap{position:relative;width:100%;height:560px;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 50% 50%, #000814 0%, #000205 100%);border:1px solid var(--border);box-shadow:0 24px 70px -20px rgba(0,0,0,.8)}
+html[data-theme="white"] .globe-canvas-wrap{background:radial-gradient(circle at 50% 50%, #e8ecff 0%, #f5f7ff 100%)}
+#terrainCanvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+#terrainCanvas:active{cursor:grabbing}
+.globe-controls{position:absolute;bottom:1.2rem;left:1.2rem;display:flex;flex-direction:column;gap:.5rem;z-index:5}
+.globe-controls button{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid var(--border);color:var(--text);font-size:1.15rem;font-weight:700;cursor:pointer;backdrop-filter:blur(12px);transition:all .3s;display:flex;align-items:center;justify-content:center}
+.globe-controls button:hover{background:color-mix(in srgb, var(--primary) 40%, transparent);transform:scale(1.12);border-color:var(--primary)}
+.globe-controls button.active{background:linear-gradient(135deg,var(--primary),var(--accent));border-color:transparent;color:#fff}
+html[data-theme="white"] .globe-controls button{background:rgba(91,77,252,.08)}
+.globe-info{text-align:center;margin-top:1.5rem}
+.globe-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600;z-index:4;pointer-events:none}
+
+/* ================= MEMORIZATION ================= */
+.memo-tabs{display:flex;gap:.7rem;justify-content:center;padding:1.5rem 1rem 1rem;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.memo-tab{padding:.8rem 1.4rem;border-radius:999px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.92rem;font-weight:600;cursor:pointer;transition:all .35s cubic-bezier(.34,1.56,.64,1);display:flex;align-items:center;gap:.4rem;}
+.memo-tab:hover{transform:translateY(-3px)}
+.memo-tab.active{background:linear-gradient(135deg,var(--primary),var(--accent));border-color:transparent;color:#fff;box-shadow:0 10px 28px -10px var(--primary);transform:translateY(-3px) scale(1.03)}
+
+.memo-levels{display:flex;gap:.7rem;justify-content:center;padding:0 1rem 1.5rem;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.memo-level{padding:.7rem 1.4rem;border-radius:999px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;transition:all .35s cubic-bezier(.34,1.56,.64,1);display:flex;align-items:center;gap:.4rem;position:relative;overflow:hidden}
+.memo-level:hover{transform:translateY(-3px)}
+.memo-level.active{color:#fff;border-color:transparent;box-shadow:0 10px 28px -10px var(--primary);transform:translateY(-3px) scale(1.05)}
+.memo-level[data-level="normal"].active{background:linear-gradient(135deg,#10b981,#059669)}
+.memo-level[data-level="medium"].active{background:linear-gradient(135deg,#f59e0b,#d97706)}
+.memo-level[data-level="intensive"].active{background:linear-gradient(135deg,#ef4444,#b91c1c)}
+.memo-level .lvl-tag{font-size:.68rem;padding:.15rem .5rem;border-radius:6px;background:rgba(255,255,255,.25);font-weight:800}
+
+.memo-programs{max-width:1000px;margin:0 auto;padding:0 1.5rem 3rem;display:flex;flex-direction:column;gap:1rem}
+.memo-card{padding:1.5rem;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .06s);transition:all .35s cubic-bezier(.34,1.56,.64,1)}
+html[data-theme="white"] .memo-card{background:linear-gradient(160deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.memo-card:hover{transform:translateY(-5px);border-color:color-mix(in srgb, var(--primary) 45%, transparent);box-shadow:0 18px 44px -18px var(--primary)}
+.memo-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.8rem}
+.memo-icon{font-size:1.8rem;flex-shrink:0}
+.memo-title{font-size:1.1rem;font-weight:800;color:var(--text);flex:1}
+.memo-desc{color:var(--muted);font-size:.9rem;line-height:1.8;margin-bottom:1rem}
+.memo-progress{display:flex;align-items:center;gap:.8rem}
+.memo-progress-bar{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.09);overflow:hidden}
+html[data-theme="white"] .memo-progress-bar{background:rgba(91,77,252,.12)}
+.memo-progress-bar span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--primary),var(--accent));transition:width .6s cubic-bezier(.22,1,.36,1)}
+.memo-progress-text{font-size:.82rem;font-weight:700;color:var(--primary);min-width:44px;text-align:right}
+
+/* ================= ADMIN ================= */
+.admin-login{max-width:420px;margin:4rem auto;padding:2.5rem;border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(16px);box-shadow:0 24px 70px -20px rgba(0,0,0,.7)}
+html[data-theme="white"] .admin-login{background:linear-gradient(160deg,rgba(91,77,252,.07),rgba(91,77,252,.02))}
+.admin-login .lock-icon{font-size:3.5rem;display:block;text-align:center;margin-bottom:1rem}
+.admin-login h2{text-align:center;font-size:1.5rem;font-weight:900;margin-bottom:.5rem;background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.admin-login p{text-align:center;color:var(--muted);font-size:.88rem;margin-bottom:1.5rem}
+.admin-login label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:.5rem;margin-top:1rem}
+.admin-login input{width:100%;padding:.85rem 1.1rem;border-radius:12px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.95rem;transition:all .3s}
+.admin-login input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px color-mix(in srgb, var(--primary) 20%, transparent)}
+.admin-login .error{color:var(--pink);font-size:.85rem;font-weight:600;margin-top:.8rem;text-align:center;min-height:1.2rem}
+.admin-login .btn{width:100%;margin-top:1.2rem}
+
+.admin-dashboard{max-width:1100px;margin:0 auto;padding:1.5rem}
+.admin-tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem;padding:0 1.5rem}
+.admin-tab{padding:.7rem 1.3rem;border-radius:999px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .35s}
+.admin-tab:hover{transform:translateY(-2px)}
+.admin-tab.active{background:linear-gradient(135deg,var(--primary),var(--accent));border-color:transparent;color:#fff;box-shadow:0 8px 22px -8px var(--primary)}
+
+.admin-form{padding:1.5rem;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);margin-bottom:1.5rem}
+html[data-theme="white"] .admin-form{background:linear-gradient(160deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.admin-form h3{font-size:1.1rem;font-weight:800;margin-bottom:1rem;color:var(--primary)}
+.admin-form .field{margin-bottom:1rem}
+.admin-form label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:.4rem}
+.admin-form input, .admin-form select, .admin-form textarea{width:100%;padding:.75rem 1rem;border-radius:10px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.9rem;transition:all .3s}
+.admin-form input:focus, .admin-form select:focus, .admin-form textarea:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px color-mix(in srgb, var(--primary) 20%, transparent)}
+.admin-form textarea{min-height:90px;resize:vertical}
+.admin-form .row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.admin-form .btn{width:100%;margin-top:.5rem}
+
+.admin-list{display:flex;flex-direction:column;gap:.6rem;padding:0 1.5rem 3rem}
+.admin-item{display:flex;align-items:center;gap:1rem;padding:1rem 1.3rem;border-radius:14px;background:linear-gradient(140deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--border);backdrop-filter:blur(12px);transition:all .3s}
+html[data-theme="white"] .admin-item{background:linear-gradient(140deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.admin-item:hover{border-color:color-mix(in srgb, var(--primary) 45%, transparent)}
+.admin-item .a-icon{font-size:1.5rem;flex-shrink:0}
+.admin-item .a-info{flex:1;min-width:0}
+.admin-item .a-title{font-weight:700;font-size:.95rem;margin-bottom:.15rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.admin-item .a-meta{font-size:.78rem;color:var(--muted)}
+.admin-item .a-actions{display:flex;gap:.4rem;flex-shrink:0}
+.admin-item .del-btn{padding:.45rem .9rem;border-radius:8px;background:color-mix(in srgb, var(--pink) 15%, transparent);border:1px solid color-mix(in srgb, var(--pink) 35%, transparent);color:var(--pink);font-family:inherit;font-size:.8rem;font-weight:700;cursor:pointer;transition:all .3s}
+.admin-item .del-btn:hover{background:var(--pink);color:#fff;transform:scale(1.05)}
+.admin-empty{text-align:center;padding:3rem;color:var(--muted)}
+
+/* ================= MODAL ================= */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(8px);z-index:2000;display:flex;align-items:center;justify-content:center;padding:1.5rem;opacity:0;visibility:hidden;transition:opacity .35s, visibility .35s}
+.modal-overlay.open{opacity:1;visibility:visible}
+.modal-content{max-width:800px;width:100%;max-height:88vh;background:var(--panel-bg);border-radius:22px;border:1px solid var(--border);box-shadow:0 30px 90px -20px rgba(0,0,0,.9);overflow:hidden;display:flex;flex-direction:column;transform:scale(.9);transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.modal-overlay.open .modal-content{transform:scale(1)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 1.6rem;border-bottom:1px solid var(--border);flex-shrink:0}
+.modal-head h3{font-size:1.1rem;font-weight:800}
+.modal-close{width:36px;height:36px;border-radius:50%;background:var(--glass);border:1px solid var(--border);color:var(--text);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s}
+.modal-close:hover{background:var(--pink);color:#fff;border-color:var(--pink);transform:rotate(90deg)}
+.modal-body{flex:1;overflow-y:auto;padding:1.5rem}
+.modal-body::-webkit-scrollbar{width:7px}
+.modal-body::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:10px}
+.preview-img{width:100%;border-radius:12px;display:block}
+.preview-frame{width:100%;height:500px;border:none;border-radius:12px;background:#fff}
+
+/* ================= MINI BAR ================= */
+.mini-bar{position:fixed;bottom:1.2rem;left:1.2rem;z-index:100;display:flex;align-items:center;gap:.7rem;padding:.55rem .8rem;border-radius:20px;background:var(--bar-bg);backdrop-filter:blur(20px);border:1px solid var(--border);box-shadow:0 12px 40px -8px rgba(0,0,0,.6);}
+.clock{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.clock-time{font-size:1.05rem;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.3px;white-space:nowrap;background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.clock-dates{display:flex;align-items:center;gap:.4rem;font-size:.68rem;font-weight:600;color:var(--muted);white-space:nowrap;}
+.clock-dates .dot{opacity:.4}
+.settings-btn{width:38px;height:38px;border-radius:50%;background:var(--glass);border:1px solid var(--border);color:var(--text);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .4s cubic-bezier(.34,1.56,.64,1), background .3s;}
+.settings-btn:hover{transform:rotate(90deg) scale(1.1);background:color-mix(in srgb, var(--primary) 20%, transparent);border-color:var(--primary);}
+
+/* ================= SETTINGS ================= */
+.settings-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(5px);z-index:999;opacity:0;visibility:hidden;transition:opacity .35s, visibility .35s;}
+.settings-overlay.open{opacity:1;visibility:visible}
+.settings-panel{position:fixed;top:0;left:0;width:420px;max-width:94vw;height:100vh;background:var(--panel-bg);border-right:1px solid var(--border);z-index:1000;transform:translateX(-100%);transition:transform .55s cubic-bezier(.22,1,.36,1), background .4s ease;display:flex;flex-direction:column;overflow:hidden;box-shadow:20px 0 60px -20px rgba(0,0,0,.7);}
+.settings-panel.open{transform:translateX(0)}
+.settings-header{display:flex;align-items:center;justify-content:space-between;padding:1.6rem 1.8rem;border-bottom:1px solid var(--border);flex-shrink:0;}
+.settings-header h3{font-size:1.35rem;font-weight:900;letter-spacing:-.5px;background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.settings-close{width:36px;height:36px;border-radius:50%;background:var(--glass);border:1px solid var(--border);color:var(--text);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .35s cubic-bezier(.34,1.56,.64,1);}
+.settings-close:hover{background:var(--pink);color:#fff;border-color:var(--pink);transform:rotate(90deg) scale(1.1)}
+.settings-body{flex:1;overflow-y:auto;padding:1.6rem 1.8rem 2rem}
+.settings-body::-webkit-scrollbar{width:7px}
+.settings-body::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:10px}
+.setting-group{margin-bottom:1.6rem}
+.setting-group:last-of-type{margin-bottom:.5rem}
+.setting-group > label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:.85rem;letter-spacing:.5px;text-transform:uppercase;}
+.setting-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:.55rem;}
+.option-btn{padding:.7rem .5rem;border-radius:12px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .35s cubic-bezier(.34,1.56,.64,1);display:flex;align-items:center;justify-content:center;gap:.3rem;text-align:center;line-height:1.25;}
+.option-btn:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.option-btn.active{background:linear-gradient(135deg,var(--primary),var(--accent));border-color:transparent;color:#fff;box-shadow:0 8px 20px -8px var(--primary);transform:translateY(-2px) scale(1.03);}
+.option-btn .swatch{width:14px;height:14px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);flex-shrink:0;}
+.option-btn[data-theme="dark"] .swatch{background:linear-gradient(135deg,#6d5efc,#00e0c6)}
+.option-btn[data-theme="golden"] .swatch{background:linear-gradient(135deg,#d4a94a,#ffd166)}
+.option-btn[data-theme="premium"] .swatch{background:linear-gradient(135deg,#c084fc,#ff6ec7)}
+.option-btn[data-theme="white"] .swatch{background:linear-gradient(135deg,#5b4dfc,#00b8a9)}
+.option-btn[data-theme="multicolor"] .swatch{background:conic-gradient(#ff0080,#ffff00,#00ffff,#ff0080)}
+.option-btn[data-theme="custom"] .swatch{background:linear-gradient(135deg,var(--c-primary,#6d5efc),var(--c-accent,#00e0c6))}
+
+.custom-colors{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:.8rem;padding:1rem;border-radius:12px;background:var(--glass);border:1px solid var(--border);display:none}
+.custom-colors.show{display:grid}
+.custom-colors .cc-item{display:flex;flex-direction:column;gap:.35rem}
+.custom-colors label{font-size:.72rem;color:var(--muted);font-weight:700}
+.custom-colors input[type="color"]{width:100%;height:44px;border-radius:10px;border:1px solid var(--border);background:transparent;cursor:pointer;padding:2px}
+.custom-colors input[type="color"]::-webkit-color-swatch-wrapper{padding:0}
+.custom-colors input[type="color"]::-webkit-color-swatch{border:none;border-radius:8px}
+
+.reset-btn{width:100%;padding:.85rem;margin-top:.8rem;border-radius:12px;background:color-mix(in srgb, var(--pink) 12%, transparent);border:1px solid color-mix(in srgb, var(--pink) 35%, transparent);color:var(--pink);font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;transition:all .35s;}
+.reset-btn:hover{background:var(--pink);color:#fff;transform:translateY(-2px);}
+
+/* ================= CALCULATOR / QUIZ ================= */
+.calc-tabs{display:flex;gap:.7rem;justify-content:center;padding:1.5rem 1rem;flex-wrap:wrap;}
+.calc-tab{padding:.85rem 1.8rem;border-radius:999px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer;transition:all .35s cubic-bezier(.34,1.56,.64,1);}
+.calc-tab.active{background:linear-gradient(135deg,var(--primary),var(--accent));border-color:transparent;color:#fff;box-shadow:0 10px 28px -10px var(--primary);}
+.calc-panel{max-width:720px;margin:0 auto;padding:0 1.5rem 3rem;display:none;}
+.calc-panel.active{display:block}
+
+.avg-select{width:100%;padding:1rem 1.2rem;border-radius:14px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:1rem;font-weight:600;cursor:pointer;margin-bottom:1.5rem;appearance:none;}
+.avg-subject-list{display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.5rem}
+.avg-row{display:flex;align-items:center;gap:1rem;padding:.9rem 1.2rem;border-radius:14px;background:linear-gradient(140deg, rgba(255,255,255,.06), rgba(255,255,255,.015));border:1px solid var(--border);animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .04s);}
+html[data-theme="white"] .avg-row{background:linear-gradient(140deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.avg-name{flex:1;font-weight:600;font-size:.92rem;overflow:hidden;text-overflow:ellipsis}
+.avg-coef{padding:.25rem .7rem;border-radius:8px;background:color-mix(in srgb, var(--primary) 15%, transparent);color:var(--primary);font-weight:800;font-size:.82rem;white-space:nowrap}
+.avg-input{width:80px;padding:.55rem .7rem;border-radius:10px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.95rem;font-weight:700;text-align:center;transition:all .3s;}
+.avg-input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px color-mix(in srgb, var(--primary) 20%, transparent)}
+.avg-result{padding:1.8rem;border-radius:18px;background:linear-gradient(135deg, color-mix(in srgb, var(--primary) 15%, transparent), color-mix(in srgb, var(--accent) 10%, transparent));border:1px solid color-mix(in srgb, var(--primary) 35%, transparent);text-align:center;margin-top:1.2rem;}
+.avg-result .big{font-size:3.2rem;font-weight:900;background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.2;}
+.avg-result .lbl{color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.avg-result .sub{color:var(--text);font-size:.85rem;margin-top:.6rem;opacity:.8}
+
+.adv-calc{background:linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02));border:1px solid var(--border);border-radius:24px;padding:1.5rem;backdrop-filter:blur(16px);}
+html[data-theme="white"] .adv-calc{background:linear-gradient(160deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.adv-display{padding:1.2rem 1.4rem;border-radius:16px;background:rgba(0,0,0,.35);border:1px solid var(--border);margin-bottom:1.2rem;text-align:right;direction:ltr;min-height:95px;display:flex;flex-direction:column;justify-content:flex-end;}
+html[data-theme="white"] .adv-display{background:rgba(0,0,0,.05)}
+.adv-expr{font-size:1.2rem;font-weight:600;color:var(--text);word-break:break-all;min-height:1.5rem;font-variant-numeric:tabular-nums;}
+.adv-result{font-size:1.9rem;font-weight:900;color:var(--accent);min-height:2.2rem;font-variant-numeric:tabular-nums;margin-top:.3rem;}
+.adv-buttons{display:grid;grid-template-columns:repeat(4, 1fr);gap:.6rem;}
+.adv-btn{padding:1rem .5rem;border-radius:14px;background:linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02));border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:1.05rem;font-weight:700;cursor:pointer;transition:all .25s cubic-bezier(.34,1.56,.64,1);user-select:none;}
+html[data-theme="white"] .adv-btn{background:linear-gradient(160deg,rgba(91,77,252,.07),rgba(91,77,252,.02))}
+.adv-btn:hover{background:color-mix(in srgb, var(--primary) 25%, transparent);transform:translateY(-2px);border-color:var(--primary);}
+.adv-btn.op{background:color-mix(in srgb, var(--primary) 18%, transparent);color:var(--primary);border-color:color-mix(in srgb, var(--primary) 35%, transparent);}
+.adv-btn.eq{background:linear-gradient(135deg, var(--primary), var(--accent));border-color:transparent;color:#fff;}
+.adv-btn.clr{background:color-mix(in srgb, var(--pink) 20%, transparent);border-color:color-mix(in srgb, var(--pink) 40%, transparent);color:var(--pink);}
+.adv-btn.fn{background:color-mix(in srgb, var(--accent) 12%, transparent);border-color:color-mix(in srgb, var(--accent) 30%, transparent);font-size:.85rem;}
+
+.quiz-panel{max-width:820px;margin:0 auto;padding:0 1.5rem 3rem;display:none;}
+.quiz-panel.active{display:block}
+.quiz-form{background:linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.015));border:1px solid var(--border);border-radius:20px;padding:1.8rem;backdrop-filter:blur(14px);}
+html[data-theme="white"] .quiz-form{background:linear-gradient(160deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.quiz-form label{display:block;font-size:.85rem;font-weight:700;color:var(--muted);margin-bottom:.5rem;margin-top:1rem;}
+.quiz-form label:first-child{margin-top:0}
+.quiz-form input[type="text"]{width:100%;padding:.85rem 1.1rem;border-radius:12px;background:var(--glass);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:.95rem;transition:all .3s;}
+.quiz-form input[type="text"]:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px color-mix(in srgb, var(--primary) 20%, transparent);}
+.quiz-correct-row{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap;}
+.quiz-correct-opt{display:flex;align-items:center;gap:.4rem;padding:.55rem .95rem;border-radius:999px;background:var(--glass);border:1px solid var(--border);cursor:pointer;font-size:.85rem;font-weight:600;transition:all .3s;}
+.quiz-correct-opt:has(input:checked){background:color-mix(in srgb, var(--primary) 20%, transparent);border-color:var(--primary);color:var(--primary);}
+.quiz-correct-opt input{accent-color:var(--primary);cursor:pointer}
+.quiz-list{margin-top:1.5rem;display:flex;flex-direction:column;gap:.6rem;}
+.quiz-q-item{display:flex;align-items:flex-start;gap:.8rem;padding:1rem 1.2rem;border-radius:14px;background:var(--glass);border:1px solid var(--border);animation:rowIn .5s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * .05s);}
+.quiz-q-num{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg, var(--primary), var(--accent));display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:.82rem;flex-shrink:0;}
+.quiz-q-body{flex:1;min-width:0}
+.quiz-q-text{font-weight:700;font-size:.92rem;margin-bottom:.3rem}
+.quiz-q-opts{font-size:.8rem;color:var(--muted);line-height:1.6}
+.quiz-q-del{width:30px;height:30px;border-radius:8px;background:color-mix(in srgb, var(--pink) 15%, transparent);border:1px solid color-mix(in srgb, var(--pink) 30%, transparent);color:var(--pink);cursor:pointer;font-size:.9rem;flex-shrink:0;transition:all .3s;display:flex;align-items:center;justify-content:center;}
+.quiz-q-del:hover{background:var(--pink);color:#fff;transform:scale(1.1)}
+.quiz-actions{display:flex;gap:.8rem;margin-top:1.5rem;flex-wrap:wrap}
+.quiz-taking{background:linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.015));border:1px solid var(--border);border-radius:20px;padding:2rem;backdrop-filter:blur(14px);}
+html[data-theme="white"] .quiz-taking{background:linear-gradient(160deg,rgba(91,77,252,.05),rgba(91,77,252,.02))}
+.quiz-progress{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;font-size:.88rem;color:var(--muted);font-weight:600;}
+.quiz-progress-bar{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.09);margin:0 1rem;overflow:hidden;}
+.quiz-progress-bar span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg, var(--primary), var(--accent));transition:width .5s cubic-bezier(.22,1,.36,1);}
+.quiz-q-big{font-size:1.15rem;font-weight:700;margin-bottom:1.5rem;line-height:1.6}
+.quiz-options{display:flex;flex-direction:column;gap:.7rem}
+.quiz-option{padding:1rem 1.3rem;border-radius:14px;background:var(--glass);border:1px solid var(--border);cursor:pointer;font-weight:600;font-size:.95rem;transition:all .3s cubic-bezier(.34,1.56,.64,1);text-align:right;font-family:inherit;color:var(--text);}
+html[dir="ltr"] .quiz-option{text-align:left}
+.quiz-option:hover{background:color-mix(in srgb, var(--primary) 15%, transparent);border-color:var(--primary);transform:translateX(-4px);}
+html[dir="ltr"] .quiz-option:hover{transform:translateX(4px)}
+.quiz-option.correct{background:color-mix(in srgb, #22c55e 20%, transparent);border-color:#22c55e;color:#22c55e;}
+.quiz-option.wrong{background:color-mix(in srgb, var(--pink) 20%, transparent);border-color:var(--pink);color:var(--pink);}
+.quiz-result{text-align:center;padding:2rem 1rem}
+.quiz-result .score{font-size:4.5rem;font-weight:900;background:linear-gradient(135deg, var(--primary), var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1;}
+.quiz-result .msg{margin-top:1rem;font-size:1.1rem;font-weight:600;color:var(--text)}
+
+@media (max-width:640px){
+  .nav{padding:1.1rem 0}
+  .hero{padding:2.8rem 0 2rem}
+  .hero-btns{gap:.7rem}
+  .btn-lg{padding:1rem 1.8rem;font-size:1rem}
+  .topbar{padding:1rem 1.1rem;gap:.8rem}
+  .topbar h2{font-size:1.05rem}
+  .branches-grid{padding:1.8rem 1.1rem;gap:1.2rem}
+  .branch-card{min-height:270px;padding:1.7rem 1.4rem}
+  .card-foot{left:1.4rem;right:1.4rem;bottom:1.3rem}
+  .subj-bar{width:70px}
+  .subject-row{padding:1rem 1.1rem;gap:.7rem}
+  .subj-name{font-size:.9rem}
+  .subj-tag{display:none}
+  .subjects-list{padding:1rem 1.1rem 2rem}
+  .mission{padding:2.2rem 1.4rem}
+  .mini-bar{bottom:.7rem;left:.7rem;padding:.45rem .6rem;gap:.45rem;border-radius:16px}
+  .clock-time{font-size:.85rem}
+  .clock-dates{font-size:.58rem;gap:.25rem}
+  .settings-btn{width:32px;height:32px;font-size:.95rem}
+  .settings-panel{width:100%}
+  .settings-header{padding:1.3rem 1.4rem}
+  .settings-body{padding:1.3rem 1.4rem 2rem}
+  .setting-options{grid-template-columns:repeat(3,1fr);gap:.45rem}
+  .option-btn{padding:.6rem .4rem;font-size:.8rem}
+  .content-tabs{padding:1rem .5rem;gap:.4rem}
+  .content-tab{padding:.6rem 1rem;font-size:.82rem}
+  .content-area{padding:.8rem 1rem 2rem}
+  .media-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.8rem}
+  .media-thumb{height:100px;font-size:2.2rem}
+  .video-thumb{width:70px;height:45px;font-size:1.1rem}
+  .avg-row{flex-wrap:wrap;gap:.6rem;padding:.8rem 1rem}
+  .avg-name{flex-basis:100%;font-size:.85rem}
+  .avg-input{width:70px}
+  .globe-canvas-wrap{height:380px}
+  .globe-controls button{width:36px;height:36px;font-size:1rem}
+  .map-wrap{aspect-ratio:1.2/1}
+  .map-controls button{width:36px;height:36px;font-size:1rem}
+  .adv-btn{padding:.85rem .3rem;font-size:.9rem}
+  .adv-buttons{gap:.4rem}
+  .adv-result{font-size:1.5rem}
+  .admin-form .row{grid-template-columns:1fr}
+  .map-sidebar{grid-template-columns:1fr}
+  .memo-tabs{padding:1rem .5rem}
+  .memo-tab{padding:.6rem 1rem;font-size:.82rem}
+  .memo-level{padding:.5rem 1rem;font-size:.8rem}
+}
+@media (max-width:400px){
+  .clock-dates{display:none}
+  .mini-bar{padding:.4rem .55rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<div class="bg"><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div></div>
+<div class="curtain" id="curtain"><div class="loader"></div></div>
+
+<div class="mini-bar">
+  <div class="clock">
+    <div class="clock-time" id="clockTime">--:--:--</div>
+    <div class="clock-dates">
+      <span id="dateGreg">--</span>
+      <span class="dot">•</span>
+      <span id="dateHijri">--</span>
+    </div>
+  </div>
+  <button class="settings-btn" id="settingsBtn" aria-label="Settings">⚙️</button>
+</div>
+
+<div class="settings-overlay" id="settingsOverlay"></div>
+<aside class="settings-panel" id="settingsPanel" role="dialog">
+  <div class="settings-header">
+    <h3 data-i18n="settings">الإعدادات</h3>
+    <button class="settings-close" id="settingsClose">✕</button>
+  </div>
+  <div class="settings-body">
+    <div class="setting-group">
+      <label data-i18n="theme">المظهر</label>
+      <div class="setting-options theme-options">
+        <button class="option-btn" data-theme="dark"><span class="swatch"></span><span data-i18n="themeDark">داكن</span></button>
+        <button class="option-btn" data-theme="golden"><span class="swatch"></span><span data-i18n="themeGolden">ذهبي</span></button>
+        <button class="option-btn" data-theme="premium"><span class="swatch"></span><span data-i18n="themePremium">مميز</span></button>
+        <button class="option-btn" data-theme="white"><span class="swatch"></span><span data-i18n="themeWhite">أبيض</span></button>
+        <button class="option-btn" data-theme="multicolor"><span class="swatch"></span><span data-i18n="themeMulti">متعدد</span></button>
+        <button class="option-btn" data-theme="custom"><span class="swatch"></span><span data-i18n="themeCustom">مخصص</span></button>
+      </div>
+      <div class="custom-colors" id="customColors">
+        <div class="cc-item"><label data-i18n="colorPrimary">اللون الأساسي</label><input type="color" id="cPrimary" value="#6d5efc"></div>
+        <div class="cc-item"><label data-i18n="colorAccent">اللون الثانوي</label><input type="color" id="cAccent" value="#00e0c6"></div>
+        <div class="cc-item"><label data-i18n="colorBg">الخلفية</label><input type="color" id="cBg" value="#060814"></div>
+        <div class="cc-item"><label data-i18n="colorText">النص</label><input type="color" id="cText" value="#eef1ff"></div>
+      </div>
+    </div>
+    <div class="setting-group">
+      <label data-i18n="language">اللغة</label>
+      <div class="setting-options lang-options">
+        <button class="option-btn" data-lang="ar">🇩🇿 العربية</button>
+        <button class="option-btn" data-lang="fr">🇫🇷 Français</button>
+        <button class="option-btn" data-lang="en">🇬🇧 English</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <label data-i18n="fontType">نوع الخط</label>
+      <div class="setting-options font-options">
+        <button class="option-btn" data-font="default" data-i18n="fontDefault">افتراضي</button>
+        <button class="option-btn" data-font="ruqaa" data-i18n="fontRuqaa">الرقعة</button>
+        <button class="option-btn" data-font="diwani" data-i18n="fontDiwani">الديواني</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <label data-i18n="fontSize">حجم الخط</label>
+      <div class="setting-options size-options">
+        <button class="option-btn" data-size="small" data-i18n="sizeSmall">صغير</button>
+        <button class="option-btn" data-size="medium" data-i18n="sizeMedium">متوسط</button>
+        <button class="option-btn" data-size="large" data-i18n="sizeLarge">كبير</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <label data-i18n="fontWeight">سماكة الخط</label>
+      <div class="setting-options weight-options">
+        <button class="option-btn" data-weight="thin" data-i18n="weightThin">رقيق</button>
+        <button class="option-btn" data-weight="medium" data-i18n="weightMedium">متوسط</button>
+        <button class="option-btn" data-weight="bold" data-i18n="weightBold">عريض</button>
+      </div>
+    </div>
+    <button class="reset-btn" id="resetBtn" data-i18n="resetSettings">استعادة الإعدادات الافتراضية</button>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-content">
+    <div class="modal-head">
+      <h3 id="modalTitle">معاينة</h3>
+      <button class="modal-close" id="modalClose">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<section class="page active" id="page-landing">
+  <div class="landing-inner">
+    <header class="nav">
+      <div class="logo">🎓 <span>Bac 2026</span></div>
+      <button class="btn btn-sm btn-primary" onclick="goTo('branches')">
+        <span data-i18n="login">دخول</span> <span class="arrow">←</span>
+      </button>
+    </header>
+
+    <section class="hero">
+      <div class="badge" data-i18n="badge">🇩🇿 منصة تعليمية جزائرية • شهادة البكالوريا</div>
+      <h1 data-i18n="heroTitle">مرحباً بك في <span class="grad">عالم البكالوريا</span></h1>
+      <p class="hero-sub" data-i18n="heroSub">رحلتك نحو النجاح تبدأ من هنا...</p>
+      <p class="hero-text" data-i18n="heroText">أهلاً وسهلاً بك في منصتك التعليمية المخصصة لطلاب شهادة البكالوريا في الجزائر 🇩🇿.</p>
+      <div class="hero-btns">
+        <button class="btn btn-primary btn-lg" onclick="goTo('branches')">
+          <span data-i18n="startJourney">ابدأ الرحلة</span> <span class="arrow">←</span>
+        </button>
+        <a class="btn btn-ghost" href="#features" data-i18n="discoverPlatform">اكتشف المنصة</a>
+      </div>
+    </section>
+
+    <!-- ============ COUNTDOWN ============ -->
+    <section class="countdown-section">
+      <h2>⏳ العد التنازلي لبكالوريا 2027</h2>
+      <p class="countdown-sub">📅 الأحد 13 جوان 2027 — يبدأ العد من 22 ديسمبر 2026 - 23:24:00</p>
+      <div class="countdown-grid">
+        <div class="cd-item">
+          <span class="cd-num" id="cdDays">0</span>
+          <span class="cd-label" data-i18n="cdDays">يوم</span>
+        </div>
+        <div class="cd-item">
+          <span class="cd-num" id="cdHours">0</span>
+          <span class="cd-label" data-i18n="cdHours">ساعة</span>
+        </div>
+        <div class="cd-item">
+          <span class="cd-num" id="cdMinutes">0</span>
+          <span class="cd-label" data-i18n="cdMinutes">دقيقة</span>
+        </div>
+        <div class="cd-item">
+          <span class="cd-num" id="cdSeconds">0</span>
+          <span class="cd-label" data-i18n="cdSeconds">ثانية</span>
+        </div>
+      </div>
+      <div class="cd-date"><span class="dot"></span><span data-i18n="cdDate">الموعد المتوقع: الأحد 13 جوان 2027</span></div>
+    </section>
+
+    <div class="stats reveal">
+      <div class="stat"><b>6</b><span data-i18n="statBranches">شعب تعليمية</span></div>
+      <div class="stat"><b>195</b><span data-i18n="statCountries">دولة في الخرائط</span></div>
+      <div class="stat"><b>+500</b><span data-i18n="statExercises">تمرين محلول</span></div>
+      <div class="stat"><b>24/7</b><span data-i18n="statSupport">مرافقة ودعم</span></div>
+    </div>
+
+    <section class="section" id="features">
+      <h2 class="sec-title reveal" data-i18n="featuresTitle">📚 ماذا ستجد في <span class="grad">منصتنا؟</span></h2>
+      <div class="features-grid">
+        <div class="feature reveal" style="--i:0"><span class="f-icon">📚</span><h3 data-i18n="f1">دروس وملخصات شاملة لجميع المواد</h3></div>
+        <div class="feature reveal" style="--i:1"><span class="f-icon">📄</span><h3 data-i18n="f2">ملفات PDF ومراجع تعليمية متنوعة</h3></div>
+        <div class="feature reveal" style="--i:2"><span class="f-icon">✍️</span><h3 data-i18n="f3">تمارين وحلول مواضيع البكالوريا السابقة</h3></div>
+        <div class="feature reveal" style="--i:3"><span class="f-icon">🧠</span><h3 data-i18n="f4">اختبارات وكويزات تفاعلية لاختبار مستواك</h3></div>
+        <div class="feature reveal" style="--i:4"><span class="f-icon">⚡</span><h3 data-i18n="f5">تحديات يومية للحفظ والمراجعة</h3></div>
+        <div class="feature reveal" style="--i:5"><span class="f-icon">⏰</span><h3 data-i18n="f6">برامج تنظيم الوقت والمراجعة</h3></div>
+        <div class="feature reveal" style="--i:6"><span class="f-icon">💪</span><h3 data-i18n="f7">نصائح وتحفيزات لمواصلة طريق النجاح</h3></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="sec-title reveal" data-i18n="toolsTitle">🚀 أدوات <span class="grad">المنصة</span></h2>
+      <div class="tools-grid">
+        <div class="tool-card reveal" style="--i:0" onclick="goTo('blank-map')"><span class="tool-icon">🗺️</span><h3 data-i18n="toolBlankMap">خريطة العالم الصماء</h3><p data-i18n="toolBlankMapDesc">195 دولة معروضة</p></div>
+        <div class="tool-card reveal" style="--i:1" onclick="goTo('terrain-globe')"><span class="tool-icon">🌎</span><h3 data-i18n="toolTerrain">الكرة الأرضية 3D</h3><p data-i18n="toolTerrainDesc">تضاريس وجبال ومحيطات</p></div>
+        <div class="tool-card reveal" style="--i:2" onclick="goTo('calculator')"><span class="tool-icon">🧮</span><h3 data-i18n="toolCalc">الحاسبة</h3><p data-i18n="toolCalcDesc">احسب معدلك بدقة</p></div>
+        <div class="tool-card reveal" style="--i:3" onclick="goTo('quiz')"><span class="tool-icon">📝</span><h3 data-i18n="toolQuiz">مركز الكويز</h3><p data-i18n="toolQuizDesc">أنشئ اختباراتك</p></div>
+        <div class="tool-card reveal" style="--i:4" onclick="goTo('memorization')"><span class="tool-icon">🧠</span><h3 data-i18n="toolMemo">برامج الحفظ</h3><p data-i18n="toolMemoDesc">لكل شعبة</p></div>
+        <div class="tool-card reveal" style="--i:5" onclick="goTo('admin')"><span class="tool-icon">🔐</span><h3 data-i18n="toolAdmin">لوحة المشرف</h3><p data-i18n="toolAdminDesc">إدارة المحتوى</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="sec-title reveal" data-i18n="streamsTitle">🎯 شعبنا <span class="grad">التعليمية</span></h2>
+      <div class="chips">
+        <span class="chip reveal" style="--i:0">📚 <span data-i18n="streamAdab">آداب وفلسفة</span></span>
+        <span class="chip reveal" style="--i:1">🧮 <span data-i18n="streamMath">رياضيات</span></span>
+        <span class="chip reveal" style="--i:2">🧬 <span data-i18n="streamScience">علوم تجريبية</span></span>
+        <span class="chip reveal" style="--i:3">🌍 <span data-i18n="streamLangues">لغات أجنبية</span></span>
+        <span class="chip reveal" style="--i:4">⚙️ <span data-i18n="streamTech">تقني رياضي</span></span>
+        <span class="chip reveal" style="--i:5">📊 <span data-i18n="streamGestion">تسيير واقتصاد</span></span>
+      </div>
+    </section>
+
+    <section class="mission reveal">
+      <h2 data-i18n="missionTitle">💙 رسالتنا</h2>
+      <p data-i18n="missionText">أن نجعل طريق البكالوريا أسهل وأكثر تنظيماً، وأن نمنح كل طالب فرصة للتعلم والتطور وتحقيق طموحاته.</p>
+    </section>
+
+    <div class="cta-final reveal">
+      <h2 data-i18n="ctaTitle">جاهز لبدء <span class="grad">رحلتك؟</span></h2>
+      <p data-i18n="ctaSub">اختر شعبتك واكتشف المواد ومعاملاتها الآن</p>
+      <button class="btn btn-primary btn-lg" onclick="goTo('branches')">
+        <span data-i18n="ctaBtn">دخول إلى الشعب</span> <span class="arrow">←</span>
+      </button>
+    </div>
+
+    <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+  </div>
+</section>
+
+<section class="page" id="page-branches">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('landing')"><span class="barrow">➜</span> <span data-i18n="back">رجوع</span></button>
+    <h2 data-i18n="chooseStream">اختر <span class="grad">شعبتك</span></h2>
+    <div class="spacer"></div>
+  </div>
+  <div class="branches-grid" id="branchesGrid"></div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<section class="page" id="page-subjects">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('branches')"><span class="barrow">➜</span> <span data-i18n="backToBranches">رجوع إلى الشعب</span></button>
+    <h2 data-i18n="subjectsCoef">المواد <span class="grad">ومعاملاتها</span></h2>
+    <div class="spacer"></div>
+  </div>
+  <div class="subject-header" id="subjectHeader">
+    <span class="s-icon" id="subjIcon">🧬</span>
+    <h2 id="subjTitle"></h2>
+    <p id="subjDesc"></p>
+    <div class="total-pill"><span data-i18n="totalCoef">مجموع المعاملات</span>: <b id="subjTotal">0</b></div>
+  </div>
+  <div class="subjects-list" id="subjectsList"></div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<section class="page" id="page-subject-detail">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('subjects')"><span class="barrow">➜</span> <span data-i18n="backToSubjects">رجوع إلى المواد</span></button>
+    <h2 data-i18n="contentTitle">المحتوى <span class="grad">التعليمي</span></h2>
+    <div class="spacer"></div>
+  </div>
+  <div class="detail-header">
+    <span class="d-icon" id="detailIcon">📚</span>
+    <h2 id="detailTitle"></h2>
+  </div>
+  <div class="content-tabs" id="contentTabs">
+    <button class="content-tab active" data-tab="images">📷 <span data-i18n="tabImages">صور</span></button>
+    <button class="content-tab" data-tab="videos">📹 <span data-i18n="tabVideos">فيديوهات</span></button>
+    <button class="content-tab" data-tab="summaries">📑 <span data-i18n="tabSummaries">ملخصات</span></button>
+    <button class="content-tab" data-tab="lessons">📖 <span data-i18n="tabLessons">دروس</span></button>
+    <button class="content-tab" data-tab="pdfs">🗂 <span data-i18n="tabPdfs">ملفات PDF</span></button>
+  </div>
+  <div class="content-toolbar">
+    <button class="btn-sm-tool" id="zoomInBtn">🔍+ <span data-i18n="zoomIn">تكبير</span></button>
+    <span class="zoom-label" id="zoomLabel">100%</span>
+    <button class="btn-sm-tool" id="zoomOutBtn">🔍− <span data-i18n="zoomOut">تصغير</span></button>
+    <button class="btn-sm-tool" id="zoomResetBtn">↺ <span data-i18n="zoomReset">إعادة ضبط</span></button>
+  </div>
+  <div class="content-area" id="contentArea"></div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<section class="page" id="page-blank-map">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('landing')"><span class="barrow">➜</span> <span data-i18n="back">رجوع</span></button>
+    <h2 data-i18n="blankMapTitle">🗺️ خريطة العالم <span class="grad">الصماء</span></h2>
+    <div class="spacer"></div>
+  </div>
+  <div class="map-container">
+    <div class="map-wrap">
+      <svg id="blankMapSvg" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid meet"></svg>
+      <button class="map-retry-btn" id="mapRetryBtn">🔄 إعادة المحاولة</button>
+      <div class="map-controls">
+        <button id="mapZoomIn" title="تكبير">+</button>
+        <button id="mapZoomOut" title="تصغير">−</button>
+        <button id="mapReset" title="إعادة ضبط">⤾</button>
+      </div>
+      <div class="map-legend">
+        <h4 data-i18n="legendTitle">الدول</h4>
+        <div class="l-count" id="mapCountryCount">0 دولة</div>
+      </div>
+    </div>
+  </div>
+  <div class="map-sidebar" id="mapSidebar"></div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<section class="page" id="page-terrain-globe">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('landing')"><span class="barrow">➜</span> <span data-i18n="back">رجوع</span></button>
+    <h2 data-i18n="terrainTitle">🌎 الكرة الأرضية <span class="grad">3D</span></h2>
+    <div class="spacer"></div>
+  </div>
+  <div class="globe-container">
+    <div class="globe-canvas-wrap">
+      <canvas id="terrainCanvas"></canvas>
+      <div class="globe-loading" id="globeLoading">🌍 جاري التحميل...</div>
+      <div class="globe-controls">
+        <button id="tZoomIn" title="تكبير">+</button>
+        <button id="tZoomOut" title="تصغير">−</button>
+        <button id="tToggleRotate" class="active" title="دوران">⟳</button>
+        <button id="tToggleLabels" class="active" title="الأسماء">🏷</button>
+        <button id="tReset" title="إعادة ضبط">⤾</button>
+      </div>
+    </div>
+    <div class="globe-info">
+      <h3 data-i18n="globeInfoTitle">الكرة الأرضية التفاعلية</h3>
+      <p style="color:var(--muted);font-size:.9rem" data-i18n="globeInfoDesc">اسحب للدوران • عجلة الماوس للتكبير • 195 دولة</p>
+    </div>
+  </div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<section class="page" id="page-memorization">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('landing')"><span class="barrow">➜</span> <span data-i18n="back">رجوع</span></button>
+    <h2 data-i18n="memoTitle">🧠 برامج <span class="grad">الحفظ</span></h2>
+    <div class="spacer"></div>
+  </div>
+  <div class="memo-tabs" id="memoTabs"></div>
+  <div class="memo-levels" id="memoLevels">
+    <button class="memo-level active" data-level="normal">🌱 <span data-i18n="memoNormal">عادي</span> <span class="lvl-tag">20-30 د</span></button>
+    <button class="memo-level" data-level="medium">🌿 <span data-i18n="memoMedium">متوسط</span> <span class="lvl-tag">30-45 د</span></button>
+    <button class="memo-level" data-level="intensive">🌳 <span data-i18n="memoIntensive">مكثف</span> <span class="lvl-tag">45-60 د</span></button>
+  </div>
+  <div class="memo-programs" id="memoPrograms"></div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<section class="page" id="page-calculator">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('landing')"><span class="barrow">➜</span> <span data-i18n="back">رجوع</span></button>
+    <h2 data-i18n="calcTitle">🧮 <span class="grad">الحاسبة</span></h2>
+    <div class="spacer"></div>
+  </div>
+  <div class="calc-tabs">
+    <button class="calc-tab active" data-calc="avg" data-i18n="avgTab">📊 معدل البكالوريا</button>
+    <button class="calc-tab" data-calc="adv" data-i18n="advTab">🔬 حاسبة متقدمة</button>
+  </div>
+  <div class="calc-panel active" id="calc-avg">
+    <select class="avg-select" id="avgStreamSelect"></select>
+    <div class="avg-subject-list" id="avgSubjectInputs"></div>
+    <button class="btn btn-primary" style="width:100%" onclick="calcAverage()"><span data-i18n="calcAvgBtn">احسب المعدل</span></button>
+    <div id="avgResultBox"></div>
+  </div>
+  <div class="calc-panel" id="calc-adv">
+    <div class="adv-calc">
+      <div class="adv-display">
+        <div class="adv-expr" id="advExpr"></div>
+        <div class="adv-result" id="advResult">0</div>
+      </div>
+      <div class="adv-buttons" id="advButtons"></div>
+    </div>
+  </div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<section class="page" id="page-quiz">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('landing')"><span class="barrow">➜</span> <span data-i18n="back">رجوع</span></button>
+    <h2 data-i18n="quizTitle">📝 مركز <span class="grad">الكويز</span></h2>
+    <div class="spacer"></div>
+  </div>
+  <div class="calc-tabs">
+    <button class="calc-tab active" data-quiz="create" data-i18n="quizCreateTab">✏️ إنشاء اختبار</button>
+    <button class="calc-tab" data-quiz="take" data-i18n="quizTakeTab">▶️ بدء الاختبار</button>
+  </div>
+  <div class="quiz-panel active" id="quiz-create">
+    <div class="quiz-form">
+      <label data-i18n="qTextLbl">نص السؤال</label>
+      <input type="text" id="qText" placeholder="اكتب سؤالك هنا...">
+      <label data-i18n="qOptLbl">الخيارات الأربعة</label>
+      <input type="text" id="qOpt1" placeholder="الخيار الأول" style="margin-bottom:.5rem">
+      <input type="text" id="qOpt2" placeholder="الخيار الثاني" style="margin-bottom:.5rem">
+      <input type="text" id="qOpt3" placeholder="الخيار الثالث" style="margin-bottom:.5rem">
+      <input type="text" id="qOpt4" placeholder="الخيار الرابع" style="margin-bottom:.5rem">
+      <label data-i18n="qCorrectLbl">الإجابة الصحيحة</label>
+      <div class="quiz-correct-row">
+        <label class="quiz-correct-opt"><input type="radio" name="qCorrect" value="0"> 1</label>
+        <label class="quiz-correct-opt"><input type="radio" name="qCorrect" value="1"> 2</label>
+        <label class="quiz-correct-opt"><input type="radio" name="qCorrect" value="2"> 3</label>
+        <label class="quiz-correct-opt"><input type="radio" name="qCorrect" value="3"> 4</label>
+      </div>
+      <div class="quiz-actions">
+        <button class="btn btn-primary" onclick="addQuestion()"><span data-i18n="addQBtn">➕ إضافة السؤال</span></button>
+        <button class="btn btn-ghost" onclick="clearQuizForm()" data-i18n="clearFormBtn">🧹 مسح الحقول</button>
+      </div>
+    </div>
+    <div class="quiz-list" id="quizList"></div>
+    <div class="quiz-actions" style="margin-top:1rem">
+      <button class="btn btn-primary" onclick="startQuiz()"><span data-i18n="startQuizBtn">▶️ بدء الاختبار</span></button>
+      <button class="btn btn-ghost" onclick="saveQuiz()" data-i18n="saveQuizBtn">💾 حفظ الاختبار</button>
+      <button class="btn btn-ghost" onclick="loadQuiz()" data-i18n="loadQuizBtn">📂 استرجاع</button>
+    </div>
+  </div>
+  <div class="quiz-panel" id="quiz-take"><div id="quizTakeArea"></div></div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<section class="page" id="page-admin">
+  <div class="topbar">
+    <button class="btn-back" onclick="goTo('landing')"><span class="barrow">➜</span> <span data-i18n="back">رجوع</span></button>
+    <h2 data-i18n="adminTitle">🔐 لوحة <span class="grad">المشرف</span></h2>
+    <div class="spacer"></div>
+    <button class="btn-sm-tool" id="adminLogoutBtn" style="display:none">🚪 <span data-i18n="logout">خروج</span></button>
+  </div>
+
+  <div class="admin-login" id="adminLoginBox">
+    <span class="lock-icon">🔐</span>
+    <h2 data-i18n="adminLoginTitle">دخول المشرف</h2>
+    <p data-i18n="adminLoginSub">هذه المنطقة مخصصة للمشرف فقط</p>
+    <label data-i18n="adminUser">اسم المستخدم</label>
+    <input type="text" id="adminUser" placeholder="ADMIN" autocomplete="off">
+    <label data-i18n="adminPass">كلمة السر</label>
+    <input type="password" id="adminPass" placeholder="••••••••" autocomplete="off">
+    <div class="error" id="adminError"></div>
+    <button class="btn btn-primary" onclick="adminLogin()"><span data-i18n="adminLoginBtn">دخول</span></button>
+  </div>
+
+  <div id="adminDashboard" style="display:none">
+    <div class="admin-tabs" id="adminTabs">
+      <button class="admin-tab active" data-admin="images">📷 <span data-i18n="tabImages">صور</span></button>
+      <button class="admin-tab" data-admin="videos">📹 <span data-i18n="tabVideos">فيديوهات</span></button>
+      <button class="admin-tab" data-admin="summaries">📑 <span data-i18n="tabSummaries">ملخصات</span></button>
+      <button class="admin-tab" data-admin="lessons">📖 <span data-i18n="tabLessons">دروس</span></button>
+      <button class="admin-tab" data-admin="pdfs">🗂 <span data-i18n="tabPdfs">ملفات PDF</span></button>
+    </div>
+    <div class="admin-dashboard">
+      <div class="admin-form" id="adminForm">
+        <h3 data-i18n="adminAddTitle">إضافة محتوى جديد</h3>
+        <div class="row">
+          <div class="field">
+            <label data-i18n="adminBranch">الشعبة</label>
+            <select id="adminBranch"></select>
+          </div>
+          <div class="field">
+            <label data-i18n="adminSubject">المادة</label>
+            <select id="adminSubject"></select>
+          </div>
+        </div>
+        <div class="field">
+          <label data-i18n="adminTitleLbl">العنوان</label>
+          <input type="text" id="adminTitleInput" placeholder="عنوان المحتوى">
+        </div>
+        <div class="field" id="adminDescField">
+          <label data-i18n="adminDescLbl">الوصف / المحتوى</label>
+          <textarea id="adminDescInput" placeholder="وصف أو محتوى..."></textarea>
+        </div>
+        <div class="field" id="adminMetaField" style="display:none">
+          <label data-i18n="adminMetaLbl">معلومة إضافية (المدة/الحجم)</label>
+          <input type="text" id="adminMetaInput" placeholder="مثال: 15:30 أو 2.4 MB">
+        </div>
+        <button class="btn btn-primary" onclick="adminAddItem()"><span data-i18n="adminAddBtn">➕ إضافة</span></button>
+      </div>
+      <div class="admin-list" id="adminList"></div>
+    </div>
+  </div>
+  <footer class="footer"><p data-i18n="copyright">جميع الحقوق محفوظة © عبدالغاني 2026</p></footer>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+
+<script>
+/* ================= I18N ================= */
+const I18N = {
+  ar: {
+    login:'دخول', badge:'🇩🇿 منصة تعليمية جزائرية • شهادة البكالوريا',
+    heroTitle:'مرحباً بك في <span class="grad">عالم البكالوريا</span>',
+    heroSub:'رحلتك نحو النجاح تبدأ من هنا...',
+    heroText:'أهلاً وسهلاً بك في منصتك التعليمية المخصصة لطلاب شهادة البكالوريا في الجزائر 🇩🇿.',
+    startJourney:'ابدأ الرحلة', discoverPlatform:'اكتشف المنصة',
+    statBranches:'شعب تعليمية', statCountries:'دولة في الخرائط', statExercises:'تمرين محلول', statSupport:'مرافقة ودعم',
+    featuresTitle:'📚 ماذا ستجد في <span class="grad">منصتنا؟</span>',
+    f1:'دروس وملخصات شاملة لجميع المواد', f2:'ملفات PDF ومراجع تعليمية متنوعة',
+    f3:'تمارين وحلول مواضيع البكالوريا السابقة', f4:'اختبارات وكويزات تفاعلية لاختبار مستواك',
+    f5:'تحديات يومية للحفظ والمراجعة', f6:'برامج تنظيم الوقت والمراجعة', f7:'نصائح وتحفيزات لمواصلة طريق النجاح',
+    streamsTitle:'🎯 شعبنا <span class="grad">التعليمية</span>',
+    streamAdab:'آداب وفلسفة', streamMath:'رياضيات', streamScience:'علوم تجريبية',
+    streamLangues:'لغات أجنبية', streamTech:'تقني رياضي', streamGestion:'تسيير واقتصاد',
+    missionTitle:'💙 رسالتنا', missionText:'أن نجعل طريق البكالوريا أسهل وأكثر تنظيماً، وأن نمنح كل طالب فرصة للتعلم والتطور وتحقيق طموحاته.',
+    ctaTitle:'جاهز لبدء <span class="grad">رحلتك؟</span>', ctaSub:'اختر شعبتك واكتشف المواد ومعاملاتها الآن', ctaBtn:'دخول إلى الشعب',
+    back:'رجوع', backToBranches:'رجوع إلى الشعب', backToSubjects:'رجوع إلى المواد',
+    chooseStream:'اختر <span class="grad">شعبتك</span>', subjectsCoef:'المواد <span class="grad">ومعاملاتها</span>',
+    totalCoef:'مجموع المعاملات', mainTag:'أساسية', streamLabel:'شعبة',
+    copyright:'جميع الحقوق محفوظة © عبدالغاني 2026',
+    settings:'الإعدادات', theme:'المظهر', themeDark:'داكن', themeGolden:'ذهبي', themePremium:'مميز',
+    themeWhite:'أبيض', themeMulti:'متعدد', themeCustom:'مخصص',
+    colorPrimary:'اللون الأساسي', colorAccent:'اللون الثانوي', colorBg:'الخلفية', colorText:'النص',
+    language:'اللغة', fontType:'نوع الخط', fontDefault:'افتراضي', fontRuqaa:'الرقعة', fontDiwani:'الديواني',
+    fontSize:'حجم الخط', sizeSmall:'صغير', sizeMedium:'متوسط', sizeLarge:'كبير',
+    fontWeight:'سماكة الخط', weightThin:'رقيق', weightMedium:'متوسط', weightBold:'عريض',
+    resetSettings:'استعادة الإعدادات الافتراضية', exploreSubjects:'استكشف المواد',
+    am:'ص', pm:'م',
+    toolsTitle:'🚀 أدوات <span class="grad">المنصة</span>',
+    toolBlankMap:'خريطة العالم الصماء', toolBlankMapDesc:'195 دولة معروضة',
+    toolTerrain:'الكرة الأرضية 3D', toolTerrainDesc:'تضاريس وجبال ومحيطات',
+    toolCalc:'الحاسبة', toolCalcDesc:'احسب معدلك بدقة',
+    toolQuiz:'مركز الكويز', toolQuizDesc:'أنشئ اختباراتك',
+    toolMemo:'برامج الحفظ', toolMemoDesc:'لكل شعبة',
+    toolAdmin:'لوحة المشرف', toolAdminDesc:'إدارة المحتوى',
+    contentTitle:'المحتوى <span class="grad">التعليمي</span>',
+    tabImages:'صور', tabVideos:'فيديوهات', tabSummaries:'ملخصات', tabLessons:'دروس', tabPdfs:'ملفات PDF',
+    zoomIn:'تكبير', zoomOut:'تصغير', zoomReset:'إعادة ضبط',
+    blankMapTitle:'🗺️ خريطة العالم <span class="grad">الصماء</span>',
+    legendTitle:'الدول',
+    terrainTitle:'🌎 الكرة الأرضية <span class="grad">3D</span>',
+    globeInfoTitle:'الكرة الأرضية التفاعلية',
+    globeInfoDesc:'اسحب للدوران • عجلة الماوس للتكبير • 195 دولة',
+    memoTitle:'🧠 برامج <span class="grad">الحفظ</span>',
+    memoNormal:'عادي', memoMedium:'متوسط', memoIntensive:'مكثف',
+    calcTitle:'🧮 <span class="grad">الحاسبة</span>',
+    avgTab:'📊 معدل البكالوريا', advTab:'🔬 حاسبة متقدمة',
+    calcAvgBtn:'احسب المعدل', avgResultLbl:'معدلك',
+    quizTitle:'📝 مركز <span class="grad">الكويز</span>',
+    quizCreateTab:'✏️ إنشاء اختبار', quizTakeTab:'▶️ بدء الاختبار',
+    qTextLbl:'نص السؤال', qOptLbl:'الخيارات الأربعة', qCorrectLbl:'الإجابة الصحيحة',
+    addQBtn:'➕ إضافة السؤال', clearFormBtn:'🧹 مسح الحقول',
+    startQuizBtn:'▶️ بدء الاختبار', saveQuizBtn:'💾 حفظ الاختبار', loadQuizBtn:'📂 استرجاع',
+    quizEmptyMsg:'لم تضف أي أسئلة بعد. أضف سؤالاً أولاً.',
+    quizScoreMsg:'نتيجتك النهائية', quizPerfect:'ممتاز! 🎉', quizGood:'جيد جداً! 💪', quizBad:'حاول مرة أخرى 📚',
+    adminTitle:'🔐 لوحة <span class="grad">المشرف</span>',
+    adminLoginTitle:'دخول المشرف', adminLoginSub:'هذه المنطقة مخصصة للمشرف فقط',
+    adminUser:'اسم المستخدم', adminPass:'كلمة السر', adminLoginBtn:'دخول', logout:'خروج',
+    adminAddTitle:'إضافة محتوى جديد', adminBranch:'الشعبة', adminSubject:'المادة',
+    adminTitleLbl:'العنوان', adminDescLbl:'الوصف / المحتوى', adminMetaLbl:'معلومة إضافية (المدة/الحجم)',
+    adminAddBtn:'➕ إضافة', adminEmpty:'لا يوجد محتوى بعد', adminDelete:'حذف',
+    adminWrongCreds:'بيانات الدخول غير صحيحة', adminWelcome:'مرحباً بك في لوحة المشرف',
+    continents:{africa:'إفريقيا', asia:'آسيا', europe:'أوروبا', northAmerica:'أمريكا الشمالية', southAmerica:'أمريكا الجنوبية', oceania:'أوقيانوسيا'},
+    preview:'معاينة', download:'تحميل',
+    memoProgramsTitle:'برامج حفظ', memoProgress:'التقدم',
+    loadingMap:'جاري تحميل الخريطة...', loadingGlobe:'جاري تحميل الكرة الأرضية...',
+    mapLoadError:'تعذر تحميل الخريطة. تحقق من اتصالك.',
+    cdDays:'يوم', cdHours:'ساعة', cdMinutes:'دقيقة', cdSeconds:'ثانية',
+    cdDate:'الموعد المتوقع: الأحد 13 جوان 2027',
+    adminBadge:'مُضاف من المشرف'
+  },
+  fr: {
+    login:'Connexion', badge:'🇩🇿 Plateforme éducative algérienne • Baccalauréat',
+    heroTitle:'Bienvenue dans <span class="grad">l\'univers du Bac</span>',
+    heroSub:'Votre voyage vers la réussite commence ici...',
+    heroText:'Bienvenue sur votre plateforme éducative dédiée aux élèves du Baccalauréat en Algérie 🇩🇿.',
+    startJourney:'Commencer', discoverPlatform:'Découvrir',
+    statBranches:'Filières', statCountries:'Pays cartographiés', statExercises:'Exercices corrigés', statSupport:'Accompagnement',
+    featuresTitle:'📚 Que trouverez-vous sur <span class="grad">notre plateforme ?</span>',
+    f1:'Cours et résumés complets', f2:'Fichiers PDF et références variées',
+    f3:'Exercices et corrigés du Bac', f4:'Quiz et tests interactifs',
+    f5:'Défis quotidiens de mémorisation', f6:'Programmes de gestion du temps', f7:'Conseils et motivation',
+    streamsTitle:'🎯 Nos <span class="grad">filières</span>',
+    streamAdab:'Lettres et Philosophie', streamMath:'Mathématiques', streamScience:'Sciences Expérimentales',
+    streamLangues:'Langues Étrangères', streamTech:'Technique Mathématique', streamGestion:'Gestion et Économie',
+    missionTitle:'💙 Notre mission', missionText:'Rendre le chemin du Baccalauréat plus simple et mieux organisé.',
+    ctaTitle:'Prêt à commencer <span class="grad">votre voyage ?</span>', ctaSub:'Choisissez votre filière', ctaBtn:'Entrer',
+    back:'Retour', backToBranches:'Retour aux filières', backToSubjects:'Retour aux matières',
+    chooseStream:'Choisissez <span class="grad">votre filière</span>', subjectsCoef:'Matières <span class="grad">et coefficients</span>',
+    totalCoef:'Total des coefficients', mainTag:'Principale', streamLabel:'Filière',
+    copyright:'Tous droits réservés © Abdelghani 2026',
+    settings:'Paramètres', theme:'Thème', themeDark:'Sombre', themeGolden:'Doré', themePremium:'Premium',
+    themeWhite:'Blanc', themeMulti:'Multicolore', themeCustom:'Personnalisé',
+    colorPrimary:'Couleur principale', colorAccent:'Couleur secondaire', colorBg:'Arrière-plan', colorText:'Texte',
+    language:'Langue', fontType:'Police', fontDefault:'Par défaut', fontRuqaa:'Ruqaa', fontDiwani:'Diwani',
+    fontSize:'Taille', sizeSmall:'Petite', sizeMedium:'Moyenne', sizeLarge:'Grande',
+    fontWeight:'Épaisseur', weightThin:'Fine', weightMedium:'Moyenne', weightBold:'Épaisse',
+    resetSettings:'Réinitialiser', exploreSubjects:'Explorer',
+    am:'AM', pm:'PM',
+    toolsTitle:'🚀 Outils <span class="grad">de la plateforme</span>',
+    toolBlankMap:'Carte du monde muette', toolBlankMapDesc:'195 pays affichés',
+    toolTerrain:'Globe 3D', toolTerrainDesc:'Reliefs, montagnes et océans',
+    toolCalc:'Calculatrice', toolCalcDesc:'Calculez votre moyenne',
+    toolQuiz:'Centre de Quiz', toolQuizDesc:'Créez vos tests',
+    toolMemo:'Programmes de mémorisation', toolMemoDesc:'Pour chaque filière',
+    toolAdmin:'Panneau Admin', toolAdminDesc:'Gestion du contenu',
+    contentTitle:'Contenu <span class="grad">éducatif</span>',
+    tabImages:'Images', tabVideos:'Vidéos', tabSummaries:'Résumés', tabLessons:'Leçons', tabPdfs:'Fichiers PDF',
+    zoomIn:'Zoom +', zoomOut:'Zoom −', zoomReset:'Réinitialiser',
+    blankMapTitle:'🗺️ Carte du monde <span class="grad">muette</span>',
+    legendTitle:'Pays',
+    terrainTitle:'🌎 Globe 3D <span class="grad">terrestre</span>',
+    globeInfoTitle:'Globe interactif',
+    globeInfoDesc:'Glissez pour tourner • Molette pour zoomer • 195 pays',
+    memoTitle:'🧠 Programmes de <span class="grad">mémorisation</span>',
+    memoNormal:'Normal', memoMedium:'Moyen', memoIntensive:'Intensif',
+    calcTitle:'🧮 <span class="grad">Calculatrice</span>',
+    avgTab:'📊 Moyenne du Bac', advTab:'🔬 Calculatrice avancée',
+    calcAvgBtn:'Calculer', avgResultLbl:'Votre moyenne',
+    quizTitle:'📝 Centre de <span class="grad">Quiz</span>',
+    quizCreateTab:'✏️ Créer', quizTakeTab:'▶️ Commencer',
+    qTextLbl:'Texte de la question', qOptLbl:'Les quatre options', qCorrectLbl:'Bonne réponse',
+    addQBtn:'➕ Ajouter', clearFormBtn:'🧹 Effacer',
+    startQuizBtn:'▶️ Commencer', saveQuizBtn:'💾 Sauvegarder', loadQuizBtn:'📂 Charger',
+    quizEmptyMsg:'Aucune question ajoutée.', quizScoreMsg:'Score final', quizPerfect:'Excellent ! 🎉', quizGood:'Très bien ! 💪', quizBad:'Réessayez 📚',
+    adminTitle:'🔐 Panneau <span class="grad">Admin</span>',
+    adminLoginTitle:'Connexion Admin', adminLoginSub:'Zone réservée à l\'administrateur',
+    adminUser:'Nom d\'utilisateur', adminPass:'Mot de passe', adminLoginBtn:'Connexion', logout:'Déconnexion',
+    adminAddTitle:'Ajouter du contenu', adminBranch:'Filière', adminSubject:'Matière',
+    adminTitleLbl:'Titre', adminDescLbl:'Description / Contenu', adminMetaLbl:'Info (durée/taille)',
+    adminAddBtn:'➕ Ajouter', adminEmpty:'Aucun contenu', adminDelete:'Supprimer',
+    adminWrongCreds:'Identifiants incorrects', adminWelcome:'Bienvenue Admin',
+    continents:{africa:'Afrique', asia:'Asie', europe:'Europe', northAmerica:'Amérique du Nord', southAmerica:'Amérique du Sud', oceania:'Océanie'},
+    preview:'Aperçu', download:'Télécharger',
+    memoProgramsTitle:'Programmes', memoProgress:'Progression',
+    loadingMap:'Chargement de la carte...', loadingGlobe:'Chargement du globe...',
+    mapLoadError:'Erreur de chargement de la carte.',
+    cdDays:'jours', cdHours:'heures', cdMinutes:'minutes', cdSeconds:'secondes',
+    cdDate:'Date prévue : dimanche 13 juin 2027',
+    adminBadge:'Ajouté par l\'admin'
+  },
+  en: {
+    login:'Login', badge:'🇩🇿 Algerian Educational Platform • Baccalaureate',
+    heroTitle:'Welcome to the <span class="grad">Baccalaureate World</span>',
+    heroSub:'Your journey to success begins here...',
+    heroText:'Welcome to your educational platform dedicated to Baccalaureate students in Algeria 🇩🇿.',
+    startJourney:'Start', discoverPlatform:'Discover',
+    statBranches:'Streams', statCountries:'Mapped countries', statExercises:'Solved exercises', statSupport:'Support',
+    featuresTitle:'📚 What will you find on <span class="grad">our platform?</span>',
+    f1:'Comprehensive courses', f2:'PDF files and references',
+    f3:'Past Bac exercises', f4:'Interactive quizzes',
+    f5:'Daily memory challenges', f6:'Time management', f7:'Tips and motivation',
+    streamsTitle:'🎯 Our <span class="grad">streams</span>',
+    streamAdab:'Literature and Philosophy', streamMath:'Mathematics', streamScience:'Experimental Sciences',
+    streamLangues:'Foreign Languages', streamTech:'Technical Mathematics', streamGestion:'Management and Economics',
+    missionTitle:'💙 Our mission', missionText:'To make the Baccalaureate path easier and more organized.',
+    ctaTitle:'Ready to begin <span class="grad">your journey?</span>', ctaSub:'Choose your stream', ctaBtn:'Enter',
+    back:'Back', backToBranches:'Back to streams', backToSubjects:'Back to subjects',
+    chooseStream:'Choose <span class="grad">your stream</span>', subjectsCoef:'Subjects <span class="grad">and coefficients</span>',
+    totalCoef:'Total coefficients', mainTag:'Main', streamLabel:'Stream',
+    copyright:'All rights reserved © Abdelghani 2026',
+    settings:'Settings', theme:'Theme', themeDark:'Dark', themeGolden:'Golden', themePremium:'Premium',
+    themeWhite:'White', themeMulti:'Multicolor', themeCustom:'Custom',
+    colorPrimary:'Primary color', colorAccent:'Accent color', colorBg:'Background', colorText:'Text',
+    language:'Language', fontType:'Font', fontDefault:'Default', fontRuqaa:'Ruqaa', fontDiwani:'Diwani',
+    fontSize:'Size', sizeSmall:'Small', sizeMedium:'Medium', sizeLarge:'Large',
+    fontWeight:'Weight', weightThin:'Thin', weightMedium:'Medium', weightBold:'Bold',
+    resetSettings:'Reset', exploreSubjects:'Explore',
+    am:'AM', pm:'PM',
+    toolsTitle:'🚀 Platform <span class="grad">Tools</span>',
+    toolBlankMap:'Blank World Map', toolBlankMapDesc:'195 countries displayed',
+    toolTerrain:'3D Globe', toolTerrainDesc:'Terrain, mountains and oceans',
+    toolCalc:'Calculator', toolCalcDesc:'Calculate your average',
+    toolQuiz:'Quiz Center', toolQuizDesc:'Create your tests',
+    toolMemo:'Memory Programs', toolMemoDesc:'For each stream',
+    toolAdmin:'Admin Panel', toolAdminDesc:'Content management',
+    contentTitle:'Educational <span class="grad">Content</span>',
+    tabImages:'Images', tabVideos:'Videos', tabSummaries:'Summaries', tabLessons:'Lessons', tabPdfs:'PDF Files',
+    zoomIn:'Zoom +', zoomOut:'Zoom −', zoomReset:'Reset',
+    blankMapTitle:'🗺️ <span class="grad">Blank</span> World Map',
+    legendTitle:'Countries',
+    terrainTitle:'🌎 3D <span class="grad">Globe</span>',
+    globeInfoTitle:'Interactive Globe',
+    globeInfoDesc:'Drag to rotate • Wheel to zoom • 195 countries',
+    memoTitle:'🧠 Memory <span class="grad">Programs</span>',
+    memoNormal:'Normal', memoMedium:'Medium', memoIntensive:'Intensive',
+    calcTitle:'🧮 <span class="grad">Calculator</span>',
+    avgTab:'📊 Bac Average', advTab:'🔬 Advanced Calculator',
+    calcAvgBtn:'Calculate', avgResultLbl:'Your average',
+    quizTitle:'📝 Quiz <span class="grad">Center</span>',
+    quizCreateTab:'✏️ Create', quizTakeTab:'▶️ Take',
+    qTextLbl:'Question text', qOptLbl:'Four options', qCorrectLbl:'Correct answer',
+    addQBtn:'➕ Add', clearFormBtn:'🧹 Clear',
+    startQuizBtn:'▶️ Start', saveQuizBtn:'💾 Save', loadQuizBtn:'📂 Load',
+    quizEmptyMsg:'No questions yet.', quizScoreMsg:'Final score', quizPerfect:'Excellent! 🎉', quizGood:'Very good! 💪', quizBad:'Try again 📚',
+    adminTitle:'🔐 <span class="grad">Admin</span> Panel',
+    adminLoginTitle:'Admin Login', adminLoginSub:'Admin area only',
+    adminUser:'Username', adminPass:'Password', adminLoginBtn:'Login', logout:'Logout',
+    adminAddTitle:'Add new content', adminBranch:'Stream', adminSubject:'Subject',
+    adminTitleLbl:'Title', adminDescLbl:'Description / Content', adminMetaLbl:'Extra info (duration/size)',
+    adminAddBtn:'➕ Add', adminEmpty:'No content yet', adminDelete:'Delete',
+    adminWrongCreds:'Wrong credentials', adminWelcome:'Welcome Admin',
+    continents:{africa:'Africa', asia:'Asia', europe:'Europe', northAmerica:'North America', southAmerica:'South America', oceania:'Oceania'},
+    preview:'Preview', download:'Download',
+    memoProgramsTitle:'Programs', memoProgress:'Progress',
+    loadingMap:'Loading map...', loadingGlobe:'Loading globe...',
+    mapLoadError:'Failed to load map.',
+    cdDays:'days', cdHours:'hours', cdMinutes:'minutes', cdSeconds:'seconds',
+    cdDate:'Expected date: Sunday June 13, 2027',
+    adminBadge:'Added by admin'
+  }
+};
+
+/* ================= COUNTRIES (195) ================= */
+const COUNTRIES = {
+  africa: [
+    {ar:'الجزائر', fr:'Algérie', en:'Algeria', flag:'🇩🇿', lat:28, lon:1.7},
+    {ar:'تونس', fr:'Tunisie', en:'Tunisia', flag:'🇹🇳', lat:34, lon:9},
+    {ar:'المغرب', fr:'Maroc', en:'Morocco', flag:'🇲🇦', lat:32, lon:-5},
+    {ar:'ليبيا', fr:'Libye', en:'Libya', flag:'🇱🇾', lat:27, lon:17},
+    {ar:'مصر', fr:'Égypte', en:'Egypt', flag:'🇪🇬', lat:26, lon:30},
+    {ar:'موريتانيا', fr:'Mauritanie', en:'Mauritania', flag:'🇲🇷', lat:20, lon:-12},
+    {ar:'السودان', fr:'Soudan', en:'Sudan', flag:'🇸🇩', lat:15, lon:30},
+    {ar:'جنوب إفريقيا', fr:'Afrique du Sud', en:'South Africa', flag:'🇿🇦', lat:-29, lon:24},
+    {ar:'نيجيريا', fr:'Nigéria', en:'Nigeria', flag:'🇳🇬', lat:10, lon:8},
+    {ar:'السنغال', fr:'Sénégal', en:'Senegal', flag:'🇸🇳', lat:14, lon:-14},
+    {ar:'مالي', fr:'Mali', en:'Mali', flag:'🇲🇱', lat:17, lon:-4},
+    {ar:'النيجر', fr:'Niger', en:'Niger', flag:'🇳🇪', lat:17, lon:8},
+    {ar:'تشاد', fr:'Tchad', en:'Chad', flag:'🇹🇩', lat:15, lon:19},
+    {ar:'إثيوبيا', fr:'Éthiopie', en:'Ethiopia', flag:'🇪🇹', lat:9, lon:40},
+    {ar:'كينيا', fr:'Kenya', en:'Kenya', flag:'🇰🇪', lat:0, lon:38},
+    {ar:'غانا', fr:'Ghana', en:'Ghana', flag:'🇬🇭', lat:8, lon:-2},
+    {ar:'الكاميرون', fr:'Cameroun', en:'Cameroon', flag:'🇨🇲', lat:6, lon:12},
+    {ar:'أنغولا', fr:'Angola', en:'Angola', flag:'🇦🇴', lat:-12, lon:17},
+    {ar:'الكونغو', fr:'Congo', en:'Congo', flag:'🇨🇬', lat:-1, lon:15},
+    {ar:'الصومال', fr:'Somalie', en:'Somalia', flag:'🇸🇴', lat:6, lon:46},
+    {ar:'تنزانيا', fr:'Tanzanie', en:'Tanzania', flag:'🇹🇿', lat:-6, lon:35},
+    {ar:'أوغندا', fr:'Ouganda', en:'Uganda', flag:'🇺🇬', lat:1, lon:32},
+    {ar:'رواندا', fr:'Rwanda', en:'Rwanda', flag:'🇷🇼', lat:-2, lon:30},
+    {ar:'بوروندي', fr:'Burundi', en:'Burundi', flag:'🇧🇮', lat:-3.5, lon:30},
+    {ar:'جمهورية أفريقيا الوسطى', fr:'République centrafricaine', en:'Central African Republic', flag:'🇨🇫', lat:7, lon:21},
+    {ar:'جنوب السودان', fr:'Soudan du Sud', en:'South Sudan', flag:'🇸🇸', lat:7, lon:30},
+    {ar:'إريتريا', fr:'Érythrée', en:'Eritrea', flag:'🇪🇷', lat:15, lon:39},
+    {ar:'جيبوتي', fr:'Djibouti', en:'Djibouti', flag:'🇩🇯', lat:11.5, lon:43},
+    {ar:'جزر القمر', fr:'Comores', en:'Comoros', flag:'🇰🇲', lat:-11.5, lon:43.3},
+    {ar:'مدغشقر', fr:'Madagascar', en:'Madagascar', flag:'🇲🇬', lat:-20, lon:47},
+    {ar:'موريشيوس', fr:'Maurice', en:'Mauritius', flag:'🇲🇺', lat:-20.3, lon:57.5},
+    {ar:'سيشل', fr:'Seychelles', en:'Seychelles', flag:'🇸🇨', lat:-4.6, lon:55.5},
+    {ar:'موزمبيق', fr:'Mozambique', en:'Mozambique', flag:'🇲🇿', lat:-18.3, lon:35},
+    {ar:'زامبيا', fr:'Zambie', en:'Zambia', flag:'🇿🇲', lat:-13.3, lon:27.8},
+    {ar:'زيمبابوي', fr:'Zimbabwe', en:'Zimbabwe', flag:'🇿🇼', lat:-19, lon:29.2},
+    {ar:'مالاوي', fr:'Malawi', en:'Malawi', flag:'🇲🇼', lat:-13.3, lon:34.3},
+    {ar:'بوتسوانا', fr:'Botswana', en:'Botswana', flag:'🇧🇼', lat:-22, lon:24},
+    {ar:'ناميبيا', fr:'Namibie', en:'Namibia', flag:'🇳🇦', lat:-22, lon:17},
+    {ar:'ليسوتو', fr:'Lesotho', en:'Lesotho', flag:'🇱🇸', lat:-29.6, lon:28.2},
+    {ar:'إسواتيني', fr:'Eswatini', en:'Eswatini', flag:'🇸🇿', lat:-26.5, lon:31.5},
+    {ar:'الغابون', fr:'Gabon', en:'Gabon', flag:'🇬🇦', lat:-1, lon:11.8},
+    {ar:'غينيا الاستوائية', fr:'Guinée équatoriale', en:'Equatorial Guinea', flag:'🇬🇶', lat:1.7, lon:10.3},
+    {ar:'ساو تومي وبرينسيبي', fr:'Sao Tomé-et-Principe', en:'São Tomé and Príncipe', flag:'🇸🇹', lat:0.3, lon:6.7},
+    {ar:'الرأس الأخضر', fr:'Cap-Vert', en:'Cape Verde', flag:'🇨🇻', lat:16, lon:-24},
+    {ar:'غامبيا', fr:'Gambie', en:'Gambia', flag:'🇬🇲', lat:13.5, lon:-15.3},
+    {ar:'غينيا بيساو', fr:'Guinée-Bissau', en:'Guinea-Bissau', flag:'🇬🇼', lat:12, lon:-15},
+    {ar:'غينيا', fr:'Guinée', en:'Guinea', flag:'🇬🇳', lat:10, lon:-11},
+    {ar:'سيراليون', fr:'Sierra Leone', en:'Sierra Leone', flag:'🇸🇱', lat:8.5, lon:-11.8},
+    {ar:'ليبيريا', fr:'Libéria', en:'Liberia', flag:'🇱🇷', lat:6.5, lon:-9.5},
+    {ar:'ساحل العاج', fr:'Côte d\'Ivoire', en:'Ivory Coast', flag:'🇨🇮', lat:7.5, lon:-5.5},
+    {ar:'بوركينا فاسو', fr:'Burkina Faso', en:'Burkina Faso', flag:'🇧🇫', lat:12.3, lon:-1.7},
+    {ar:'توغو', fr:'Togo', en:'Togo', flag:'🇹🇬', lat:8, lon:1.2},
+    {ar:'بنين', fr:'Bénin', en:'Benin', flag:'🇧🇯', lat:9.5, lon:2.3},
+    {ar:'جمهورية الكونغو الديمقراطية', fr:'République démocratique du Congo', en:'DR Congo', flag:'🇨🇩', lat:-3, lon:23}
+  ],
+  asia: [
+    {ar:'السعودية', fr:'Arabie Saoudite', en:'Saudi Arabia', flag:'🇸🇦', lat:24, lon:45},
+    {ar:'الإمارات', fr:'Émirats arabes unis', en:'UAE', flag:'🇦🇪', lat:24, lon:54},
+    {ar:'قطر', fr:'Qatar', en:'Qatar', flag:'🇶🇦', lat:25.3, lon:51.2},
+    {ar:'الكويت', fr:'Koweït', en:'Kuwait', flag:'🇰🇼', lat:29.3, lon:47.5},
+    {ar:'العراق', fr:'Irak', en:'Iraq', flag:'🇮🇶', lat:33, lon:44},
+    {ar:'سوريا', fr:'Syrie', en:'Syria', flag:'🇸🇾', lat:35, lon:38},
+    {ar:'لبنان', fr:'Liban', en:'Lebanon', flag:'🇱🇧', lat:34, lon:36},
+    {ar:'الأردن', fr:'Jordanie', en:'Jordan', flag:'🇯🇴', lat:31, lon:36},
+    {ar:'فلسطين', fr:'Palestine', en:'Palestine', flag:'🇵🇸', lat:32, lon:35},
+    {ar:'تركيا', fr:'Turquie', en:'Turkey', flag:'🇹🇷', lat:39, lon:35},
+    {ar:'الصين', fr:'Chine', en:'China', flag:'🇨🇳', lat:35, lon:105},
+    {ar:'اليابان', fr:'Japon', en:'Japan', flag:'🇯🇵', lat:36, lon:138},
+    {ar:'كوريا الجنوبية', fr:'Corée du Sud', en:'South Korea', flag:'🇰🇷', lat:37, lon:128},
+    {ar:'كوريا الشمالية', fr:'Corée du Nord', en:'North Korea', flag:'🇰🇵', lat:40, lon:127},
+    {ar:'الهند', fr:'Inde', en:'India', flag:'🇮🇳', lat:20, lon:77},
+    {ar:'باكستان', fr:'Pakistan', en:'Pakistan', flag:'🇵🇰', lat:30, lon:70},
+    {ar:'إندونيسيا', fr:'Indonésie', en:'Indonesia', flag:'🇮🇩', lat:-2, lon:118},
+    {ar:'ماليزيا', fr:'Malaisie', en:'Malaysia', flag:'🇲🇾', lat:4, lon:102},
+    {ar:'إيران', fr:'Iran', en:'Iran', flag:'🇮🇷', lat:32, lon:53},
+    {ar:'أفغانستان', fr:'Afghanistan', en:'Afghanistan', flag:'🇦🇫', lat:33, lon:65},
+    {ar:'بنغلاديش', fr:'Bangladesh', en:'Bangladesh', flag:'🇧🇩', lat:24, lon:90},
+    {ar:'سريلانكا', fr:'Sri Lanka', en:'Sri Lanka', flag:'🇱🇰', lat:7.9, lon:80.7},
+    {ar:'نيبال', fr:'Népal', en:'Nepal', flag:'🇳🇵', lat:28, lon:84},
+    {ar:'بوتان', fr:'Bhoutan', en:'Bhutan', flag:'🇧🇹', lat:27.5, lon:90.5},
+    {ar:'المالديف', fr:'Maldives', en:'Maldives', flag:'🇲🇻', lat:3.2, lon:73.2},
+    {ar:'ميانمار', fr:'Birmanie', en:'Myanmar', flag:'🇲🇲', lat:21, lon:96},
+    {ar:'تايلاند', fr:'Thaïlande', en:'Thailand', flag:'🇹🇭', lat:15, lon:101},
+    {ar:'فيتنام', fr:'Vietnam', en:'Vietnam', flag:'🇻🇳', lat:16, lon:107},
+    {ar:'لاوس', fr:'Laos', en:'Laos', flag:'🇱🇦', lat:18, lon:103},
+    {ar:'كمبوديا', fr:'Cambodge', en:'Cambodia', flag:'🇰🇭', lat:12.5, lon:105},
+    {ar:'الفلبين', fr:'Philippines', en:'Philippines', flag:'🇵🇭', lat:12.8, lon:121.8},
+    {ar:'بروناي', fr:'Brunei', en:'Brunei', flag:'🇧🇳', lat:4.5, lon:114.7},
+    {ar:'سنغافورة', fr:'Singapour', en:'Singapore', flag:'🇸🇬', lat:1.3, lon:103.8},
+    {ar:'تيمور الشرقية', fr:'Timor oriental', en:'Timor-Leste', flag:'🇹🇱', lat:-8.6, lon:125.6},
+    {ar:'منغوليا', fr:'Mongolie', en:'Mongolia', flag:'🇲🇳', lat:47, lon:103},
+    {ar:'كازاخستان', fr:'Kazakhstan', en:'Kazakhstan', flag:'🇰🇿', lat:48, lon:68},
+    {ar:'أوزبكستان', fr:'Ouzbékistan', en:'Uzbekistan', flag:'🇺🇿', lat:41, lon:64},
+    {ar:'تركمانستان', fr:'Turkménistan', en:'Turkmenistan', flag:'🇹🇲', lat:39, lon:59},
+    {ar:'قيرغيزستان', fr:'Kirghizistan', en:'Kyrgyzstan', flag:'🇰🇬', lat:41.2, lon:74.6},
+    {ar:'طاجيكستان', fr:'Tadjikistan', en:'Tajikistan', flag:'🇹🇯', lat:39, lon:71},
+    {ar:'أذربيجان', fr:'Azerbaïdjan', en:'Azerbaijan', flag:'🇦🇿', lat:40.3, lon:47.5},
+    {ar:'أرمينيا', fr:'Arménie', en:'Armenia', flag:'🇦🇲', lat:40, lon:45},
+    {ar:'جورجيا', fr:'Géorgie', en:'Georgia', flag:'🇬🇪', lat:42, lon:43.5},
+    {ar:'اليمن', fr:'Yémen', en:'Yemen', flag:'🇾🇪', lat:15, lon:47},
+    {ar:'عُمان', fr:'Oman', en:'Oman', flag:'🇴🇲', lat:21, lon:57},
+    {ar:'البحرين', fr:'Bahreïn', en:'Bahrain', flag:'🇧🇭', lat:26, lon:50.5},
+    {ar:'إسرائيل', fr:'Israël', en:'Israel', flag:'🇮🇱', lat:31.5, lon:34.8},
+    {ar:'قبرص', fr:'Chypre', en:'Cyprus', flag:'🇨🇾', lat:35, lon:33}
+  ],
+  europe: [
+    {ar:'فرنسا', fr:'France', en:'France', flag:'🇫🇷', lat:46, lon:2},
+    {ar:'ألمانيا', fr:'Allemagne', en:'Germany', flag:'🇩🇪', lat:51, lon:10},
+    {ar:'إيطاليا', fr:'Italie', en:'Italy', flag:'🇮🇹', lat:42, lon:12},
+    {ar:'إسبانيا', fr:'Espagne', en:'Spain', flag:'🇪🇸', lat:40, lon:-4},
+    {ar:'البرتغال', fr:'Portugal', en:'Portugal', flag:'🇵🇹', lat:39.5, lon:-8},
+    {ar:'المملكة المتحدة', fr:'Royaume-Uni', en:'United Kingdom', flag:'🇬🇧', lat:54, lon:-2},
+    {ar:'روسيا', fr:'Russie', en:'Russia', flag:'🇷🇺', lat:60, lon:100},
+    {ar:'سويسرا', fr:'Suisse', en:'Switzerland', flag:'🇨🇭', lat:46.8, lon:8.2},
+    {ar:'بلجيكا', fr:'Belgique', en:'Belgium', flag:'🇧🇪', lat:50.8, lon:4.5},
+    {ar:'هولندا', fr:'Pays-Bas', en:'Netherlands', flag:'🇳🇱', lat:52.2, lon:5.5},
+    {ar:'النرويج', fr:'Norvège', en:'Norway', flag:'🇳🇴', lat:62, lon:10},
+    {ar:'السويد', fr:'Suède', en:'Sweden', flag:'🇸🇪', lat:62, lon:15},
+    {ar:'الدنمارك', fr:'Danemark', en:'Denmark', flag:'🇩🇰', lat:56, lon:10},
+    {ar:'اليونان', fr:'Grèce', en:'Greece', flag:'🇬🇷', lat:39, lon:22},
+    {ar:'أوكرانيا', fr:'Ukraine', en:'Ukraine', flag:'🇺🇦', lat:49, lon:32},
+    {ar:'بولندا', fr:'Pologne', en:'Poland', flag:'🇵🇱', lat:52, lon:19},
+    {ar:'النمسا', fr:'Autriche', en:'Austria', flag:'🇦🇹', lat:47.5, lon:14.5},
+    {ar:'جمهورية التشيك', fr:'Tchéquie', en:'Czech Republic', flag:'🇨🇿', lat:49.8, lon:15.5},
+    {ar:'سلوفاكيا', fr:'Slovaquie', en:'Slovakia', flag:'🇸🇰', lat:48.7, lon:19.5},
+    {ar:'المجر', fr:'Hongrie', en:'Hungary', flag:'🇭🇺', lat:47, lon:20},
+    {ar:'رومانيا', fr:'Roumanie', en:'Romania', flag:'🇷🇴', lat:46, lon:25},
+    {ar:'بلغاريا', fr:'Bulgarie', en:'Bulgaria', flag:'🇧🇬', lat:42.7, lon:25.5},
+    {ar:'صربيا', fr:'Serbie', en:'Serbia', flag:'🇷🇸', lat:44, lon:21},
+    {ar:'كرواتيا', fr:'Croatie', en:'Croatia', flag:'🇭🇷', lat:45, lon:16},
+    {ar:'سلوفينيا', fr:'Slovénie', en:'Slovenia', flag:'🇸🇮', lat:46.1, lon:14.8},
+    {ar:'البوسنة والهرسك', fr:'Bosnie-Herzégovine', en:'Bosnia and Herzegovina', flag:'🇧🇦', lat:44, lon:18},
+    {ar:'الجبل الأسود', fr:'Monténégro', en:'Montenegro', flag:'🇲🇪', lat:42.8, lon:19.5},
+    {ar:'مقدونيا الشمالية', fr:'Macédoine du Nord', en:'North Macedonia', flag:'🇲🇰', lat:41.6, lon:21.7},
+    {ar:'ألبانيا', fr:'Albanie', en:'Albania', flag:'🇦🇱', lat:41, lon:20},
+    {ar:'أيرلندا', fr:'Irlande', en:'Ireland', flag:'🇮🇪', lat:53, lon:-8},
+    {ar:'آيسلندا', fr:'Islande', en:'Iceland', flag:'🇮🇸', lat:65, lon:-18},
+    {ar:'فنلندا', fr:'Finlande', en:'Finland', flag:'🇫🇮', lat:64, lon:26},
+    {ar:'إستونيا', fr:'Estonie', en:'Estonia', flag:'🇪🇪', lat:59, lon:26},
+    {ar:'لاتفيا', fr:'Lettonie', en:'Latvia', flag:'🇱🇻', lat:57, lon:25},
+    {ar:'ليتوانيا', fr:'Lituanie', en:'Lithuania', flag:'🇱🇹', lat:55.5, lon:24},
+    {ar:'بيلاروسيا', fr:'Biélorussie', en:'Belarus', flag:'🇧🇾', lat:53.5, lon:28},
+    {ar:'مولدوفا', fr:'Moldavie', en:'Moldova', flag:'🇲🇩', lat:47, lon:29},
+    {ar:'مالطا', fr:'Malte', en:'Malta', flag:'🇲🇹', lat:35.9, lon:14.4},
+    {ar:'لوكسمبورغ', fr:'Luxembourg', en:'Luxembourg', flag:'🇱🇺', lat:49.8, lon:6.1},
+    {ar:'موناكو', fr:'Monaco', en:'Monaco', flag:'🇲🇨', lat:43.7, lon:7.4},
+    {ar:'أندورا', fr:'Andorre', en:'Andorra', flag:'🇦🇩', lat:42.5, lon:1.6},
+    {ar:'سان مارينو', fr:'Saint-Marin', en:'San Marino', flag:'🇸🇲', lat:43.9, lon:12.5},
+    {ar:'الفاتيكان', fr:'Vatican', en:'Vatican', flag:'🇻🇦', lat:41.9, lon:12.45},
+    {ar:'ليختنشتاين', fr:'Liechtenstein', en:'Liechtenstein', flag:'🇱🇮', lat:47.2, lon:9.5}
+  ],
+  northAmerica: [
+    {ar:'الولايات المتحدة', fr:'États-Unis', en:'United States', flag:'🇺🇸', lat:37, lon:-95},
+    {ar:'كندا', fr:'Canada', en:'Canada', flag:'🇨🇦', lat:56, lon:-106},
+    {ar:'المكسيك', fr:'Mexique', en:'Mexico', flag:'🇲🇽', lat:23, lon:-102},
+    {ar:'كوبا', fr:'Cuba', en:'Cuba', flag:'🇨🇺', lat:22, lon:-80},
+    {ar:'جامايكا', fr:'Jamaïque', en:'Jamaica', flag:'🇯🇲', lat:18.2, lon:-77.3},
+    {ar:'هايتي', fr:'Haïti', en:'Haiti', flag:'🇭🇹', lat:19, lon:-72.3},
+    {ar:'بنما', fr:'Panama', en:'Panama', flag:'🇵🇦', lat:9, lon:-80},
+    {ar:'كوستاريكا', fr:'Costa Rica', en:'Costa Rica', flag:'🇨🇷', lat:10, lon:-84},
+    {ar:'غواتيمالا', fr:'Guatemala', en:'Guatemala', flag:'🇬🇹', lat:15.5, lon:-90},
+    {ar:'بليز', fr:'Belize', en:'Belize', flag:'🇧🇿', lat:17.3, lon:-88.5},
+    {ar:'السلفادور', fr:'Salvador', en:'El Salvador', flag:'🇸🇻', lat:13.8, lon:-88.9},
+    {ar:'هندوراس', fr:'Honduras', en:'Honduras', flag:'🇭🇳', lat:15, lon:-86.5},
+    {ar:'نيكاراغوا', fr:'Nicaragua', en:'Nicaragua', flag:'🇳🇮', lat:13, lon:-85},
+    {ar:'جمهورية الدومينيكان', fr:'République dominicaine', en:'Dominican Republic', flag:'🇩🇴', lat:19, lon:-70.7},
+    {ar:'الباهاما', fr:'Bahamas', en:'Bahamas', flag:'🇧🇸', lat:25, lon:-77.5},
+    {ar:'ترينيداد وتوباغو', fr:'Trinité-et-Tobago', en:'Trinidad and Tobago', flag:'🇹🇹', lat:10.7, lon:-61.3},
+    {ar:'باربادوس', fr:'Barbade', en:'Barbados', flag:'🇧🇧', lat:13.2, lon:-59.5},
+    {ar:'سانت لوسيا', fr:'Sainte-Lucie', en:'Saint Lucia', flag:'🇱🇨', lat:13.9, lon:-61},
+    {ar:'سانت فينسنت والغرينادين', fr:'Saint-Vincent-et-les-Grenadines', en:'Saint Vincent and the Grenadines', flag:'🇻🇨', lat:13.2, lon:-61.2},
+    {ar:'غرينادا', fr:'Grenade', en:'Grenada', flag:'🇬🇩', lat:12.1, lon:-61.7},
+    {ar:'أنتيغوا وبربودا', fr:'Antigua-et-Barbuda', en:'Antigua and Barbuda', flag:'🇦🇬', lat:17.1, lon:-61.8},
+    {ar:'سانت كيتس ونيفيس', fr:'Saint-Christophe-et-Niévès', en:'Saint Kitts and Nevis', flag:'🇰🇳', lat:17.3, lon:-62.7},
+    {ar:'دومينيكا', fr:'Dominique', en:'Dominica', flag:'🇩🇲', lat:15.4, lon:-61.4}
+  ],
+  southAmerica: [
+    {ar:'البرازيل', fr:'Brésil', en:'Brazil', flag:'🇧🇷', lat:-15, lon:-47},
+    {ar:'الأرجنتين', fr:'Argentine', en:'Argentina', flag:'🇦🇷', lat:-34, lon:-58},
+    {ar:'كولومبيا', fr:'Colombie', en:'Colombia', flag:'🇨🇴', lat:4, lon:-72},
+    {ar:'تشيلي', fr:'Chili', en:'Chile', flag:'🇨🇱', lat:-35, lon:-71},
+    {ar:'بيرو', fr:'Pérou', en:'Peru', flag:'🇵🇪', lat:-10, lon:-76},
+    {ar:'فنزويلا', fr:'Venezuela', en:'Venezuela', flag:'🇻🇪', lat:8, lon:-66},
+    {ar:'الإكوادور', fr:'Équateur', en:'Ecuador', flag:'🇪🇨', lat:-1.8, lon:-78},
+    {ar:'بوليفيا', fr:'Bolivie', en:'Bolivia', flag:'🇧🇴', lat:-17, lon:-65},
+    {ar:'الأوروغواي', fr:'Uruguay', en:'Uruguay', flag:'🇺🇾', lat:-33, lon:-56},
+    {ar:'باراغواي', fr:'Paraguay', en:'Paraguay', flag:'🇵🇾', lat:-23, lon:-58},
+    {ar:'غيانا', fr:'Guyana', en:'Guyana', flag:'🇬🇾', lat:5, lon:-58.9},
+    {ar:'سورينام', fr:'Suriname', en:'Suriname', flag:'🇸🇷', lat:4, lon:-56}
+  ],
+  oceania: [
+    {ar:'أستراليا', fr:'Australie', en:'Australia', flag:'🇦🇺', lat:-25, lon:134},
+    {ar:'نيوزيلندا', fr:'Nouvelle-Zélande', en:'New Zealand', flag:'🇳🇿', lat:-41, lon:174},
+    {ar:'فيجي', fr:'Fidji', en:'Fiji', flag:'🇫🇯', lat:-18, lon:178},
+    {ar:'ساموا', fr:'Samoa', en:'Samoa', flag:'🇼🇸', lat:-13.8, lon:-172},
+    {ar:'تونغا', fr:'Tonga', en:'Tonga', flag:'🇹🇴', lat:-20, lon:-175},
+    {ar:'فانواتو', fr:'Vanuatu', en:'Vanuatu', flag:'🇻🇺', lat:-16, lon:167},
+    {ar:'بابوا غينيا الجديدة', fr:'Papouasie-Nouvelle-Guinée', en:'Papua New Guinea', flag:'🇵🇬', lat:-6, lon:147},
+    {ar:'جزر سليمان', fr:'Îles Salomon', en:'Solomon Islands', flag:'🇸🇧', lat:-8, lon:159},
+    {ar:'كيريباتي', fr:'Kiribati', en:'Kiribati', flag:'🇰🇮', lat:1.5, lon:173},
+    {ar:'ميكرونيزيا', fr:'Micronésie', en:'Micronesia', flag:'🇫🇲', lat:7, lon:158},
+    {ar:'جزر مارشال', fr:'Îles Marshall', en:'Marshall Islands', flag:'🇲🇭', lat:9, lon:168},
+    {ar:'بالاو', fr:'Palaos', en:'Palau', flag:'🇵🇼', lat:7.5, lon:134.6},
+    {ar:'ناورو', fr:'Nauru', en:'Nauru', flag:'🇳🇷', lat:-0.5, lon:166.9},
+    {ar:'توفالو', fr:'Tuvalu', en:'Tuvalu', flag:'🇹🇻', lat:-8, lon:178}
+  ]
+};
+
+/* ================= BRANCHES ================= */
+const BRANCHES = [
+  { id:'science', icon:'🧬', rgb:'34 211 238',
+    name:{ar:'علوم تجريبية', fr:'Sciences Expérimentales', en:'Experimental Sciences'},
+    desc:{ar:'الفيزياء، علوم الطبيعة، والرياضيات...', fr:'Physique, SVT et maths...', en:'Physics, Life Sciences, Math...'},
+    longDesc:{ar:'شعبة العلوم التجريبية — المواد الأساسية: علوم الطبيعة والحياة، العلوم الفيزيائية، الرياضيات.', fr:'Sciences Expérimentales — SVT, Physique, Maths.', en:'Experimental Sciences — Life Sciences, Physics, Math.'},
+    subjects:[
+      {name:'علوم الطبيعة والحياة', coef:6, main:true},{name:'العلوم الفيزيائية', coef:5, main:true},{name:'الرياضيات', coef:5, main:true},
+      {name:'اللغة العربية وآدابها', coef:3},{name:'الفلسفة', coef:2},{name:'التاريخ والجغرافيا', coef:2},
+      {name:'العلوم الإسلامية', coef:2},{name:'اللغة الفرنسية', coef:2},{name:'اللغة الإنجليزية', coef:2},{name:'التربية البدنية', coef:1}
+    ]
+  },
+  { id:'math', icon:'🧮', rgb:'168 85 247',
+    name:{ar:'رياضيات', fr:'Mathématiques', en:'Mathematics'},
+    desc:{ar:'عالم الأرقام والمعادلات...', fr:'Le monde des chiffres...', en:'The world of numbers...'},
+    longDesc:{ar:'شعبة الرياضيات — المواد الأساسية: الرياضيات، العلوم الفيزيائية.', fr:'Mathématiques — Mathématiques, Physique.', en:'Mathematics — Mathematics, Physics.'},
+    subjects:[
+      {name:'الرياضيات', coef:7, main:true},{name:'العلوم الفيزيائية', coef:6, main:true},{name:'علوم الطبيعة والحياة', coef:2},
+      {name:'اللغة العربية وآدابها', coef:3},{name:'الفلسفة', coef:2},{name:'التاريخ والجغرافيا', coef:2},
+      {name:'العلوم الإسلامية', coef:2},{name:'اللغة الفرنسية', coef:2},{name:'اللغة الإنجليزية', coef:2},{name:'التربية البدنية', coef:1}
+    ]
+  },
+  { id:'tech', icon:'⚙️', rgb:'251 146 60',
+    name:{ar:'تقني رياضي', fr:'Technique Mathématique', en:'Technical Mathematics'},
+    desc:{ar:'هندسة مدنية، كهربائية، ميكانيكية، وطرائق...', fr:'Génie civil, électrique, mécanique...', en:'Civil, electrical, mechanical engineering...'},
+    longDesc:{ar:'شعبة تقني رياضي — 4 فروع: مدنية، كهربائية، ميكانيكية، طرائق.', fr:'Technique Mathématique — 4 options.', en:'Technical Mathematics — 4 options.'},
+    subjects:[
+      {name:'التكنولوجيا (حسب التخصص)', coef:7, main:true},{name:'الرياضيات', coef:6, main:true},{name:'العلوم الفيزيائية', coef:6, main:true},
+      {name:'اللغة العربية', coef:2},{name:'الفلسفة', coef:2},{name:'التاريخ والجغرافيا', coef:2},
+      {name:'العلوم الإسلامية', coef:2},{name:'اللغة الفرنسية', coef:2},{name:'اللغة الإنجليزية', coef:2},{name:'التربية البدنية', coef:1}
+    ]
+  },
+  { id:'gestion', icon:'📊', rgb:'34 197 94',
+    name:{ar:'تسيير واقتصاد', fr:'Gestion et Économie', en:'Management and Economics'},
+    desc:{ar:'المحاسبة، الاقتصاد، والمناجمنت...', fr:'Comptabilité, économie et management...', en:'Accounting, economics, management...'},
+    longDesc:{ar:'شعبة تسيير واقتصاد — المواد الأساسية: التسيير المحاسبي والمالي، الاقتصاد والمناجمنت، الرياضيات.', fr:'Gestion et Économie — Comptabilité, Économie, Maths.', en:'Management & Economics — Accounting, Economics, Math.'},
+    subjects:[
+      {name:'التسيير المحاسبي والمالي', coef:6, main:true},{name:'الاقتصاد والمناجمنت', coef:5, main:true},{name:'الرياضيات', coef:5, main:true},
+      {name:'التاريخ والجغرافيا', coef:4},{name:'اللغة العربية', coef:3},{name:'القانون', coef:2},
+      {name:'الفلسفة', coef:2},{name:'اللغة الفرنسية', coef:2},{name:'اللغة الإنجليزية', coef:2},
+      {name:'العلوم الإسلامية', coef:2},{name:'التربية البدنية', coef:1}
+    ]
+  },
+  { id:'adab', icon:'📚', rgb:'244 63 94',
+    name:{ar:'آداب وفلسفة', fr:'Lettres et Philosophie', en:'Literature and Philosophy'},
+    desc:{ar:'الفلسفة والأدب...', fr:'Philosophie et littérature...', en:'Philosophy and literature...'},
+    longDesc:{ar:'شعبة آداب وفلسفة — المواد الأساسية: الفلسفة، اللغة العربية.', fr:'Lettres et Philosophie — Philosophie, Arabe.', en:'Literature & Philosophy — Philosophy, Arabic.'},
+    subjects:[
+      {name:'الفلسفة', coef:6, main:true},{name:'اللغة العربية وآدابها', coef:6, main:true},{name:'التاريخ والجغرافيا', coef:4},
+      {name:'اللغة الفرنسية', coef:3},{name:'اللغة الإنجليزية', coef:3},{name:'العلوم الإسلامية', coef:2},
+      {name:'الرياضيات', coef:2},{name:'التربية البدنية', coef:1}
+    ]
+  },
+  { id:'langues', icon:'🌍', rgb:'59 130 246',
+    name:{ar:'لغات أجنبية', fr:'Langues Étrangères', en:'Foreign Languages'},
+    desc:{ar:'الإنجليزية، الفرنسية، الألمانية أو الإسبانية...', fr:'Anglais, français, allemand...', en:'English, French, German...'},
+    longDesc:{ar:'شعبة اللغات الأجنبية — المواد الأساسية: اللغة العربية، اللغة الثالثة، الفرنسية، الإنجليزية.', fr:'Langues Étrangères — Arabe, 3ème langue, Français, Anglais.', en:'Foreign Languages — Arabic, 3rd language, French, English.'},
+    subjects:[
+      {name:'اللغة العربية وآدابها', coef:5, main:true},{name:'اللغة الأجنبية الثالثة', coef:5, main:true},
+      {name:'اللغة الفرنسية', coef:5, main:true},{name:'اللغة الإنجليزية', coef:5, main:true},
+      {name:'الفلسفة', coef:2},{name:'التاريخ والجغرافيا', coef:2},{name:'العلوم الإسلامية', coef:2},
+      {name:'الرياضيات', coef:2},{name:'التربية البدنية', coef:1}
+    ]
+  }
+];
+const MAX_COEF = 7;
+
+/* ================= MEMORIZATION DATA ================= */
+const MEMO_SUBJECTS = {
+  science: [
+    {icon:'🧬', name:'علوم الطبيعة', desc:'مصطلحات ومفاهيم'},
+    {icon:'⚗️', name:'الفيزياء', desc:'قوانين وصيغ'},
+    {icon:'📐', name:'الرياضيات', desc:'صيغ ونظريات'},
+    {icon:'🧪', name:'الكيمياء', desc:'معادلات وتفاعلات'}
+  ],
+  math: [
+    {icon:'📐', name:'الرياضيات', desc:'صيغ ونظريات'},
+    {icon:'⚗️', name:'الفيزياء', desc:'قوانين وصيغ'},
+    {icon:'📊', name:'الإحصاء', desc:'مفاهيم وصيغ'}
+  ],
+  tech: [
+    {icon:'⚙️', name:'الهندسة', desc:'مصطلحات هندسية'},
+    {icon:'📐', name:'الرياضيات', desc:'صيغ ونظريات'},
+    {icon:'⚗️', name:'الفيزياء', desc:'قوانين وصيغ'}
+  ],
+  gestion: [
+    {icon:'📊', name:'المحاسبة', desc:'مصطلحات محاسبية'},
+    {icon:'💰', name:'الاقتصاد', desc:'مفاهيم اقتصادية'},
+    {icon:'📐', name:'الرياضيات', desc:'صيغ ونظريات'}
+  ],
+  adab: [
+    {icon:'📚', name:'الفلسفة', desc:'مصطلحات فلسفية'},
+    {icon:'✍️', name:'الأدب', desc:'نصوص ومصطلحات'},
+    {icon:'📜', name:'التاريخ', desc:'تواريخ ومحطات'}
+  ],
+  langues: [
+    {icon:'🌍', name:'الإنجليزية', desc:'مفردات وقواعد'},
+    {icon:'🗣️', name:'الفرنسية', desc:'مفردات وقواعد'},
+    {icon:'📖', name:'اللغة الثالثة', desc:'مفردات وقواعد'}
+  ]
+};
+const MEMO_LEVELS = {
+  normal: {icon:'🌱', name:'عادي', time:'20-30 د', freq:'كل 3 أيام', progressBase:35},
+  medium: {icon:'🌿', name:'متوسط', time:'30-45 د', freq:'كل يومين', progressBase:55},
+  intensive: {icon:'🌳', name:'مكثف', time:'45-60 د', freq:'يومياً', progressBase:70}
+};
+
+/* ================= STATE ================= */
+let settings = {theme:'dark', lang:'ar', font:'default', size:'medium', weight:'medium',
+  custom:{primary:'#6d5efc', accent:'#00e0c6', bg:'#060814', text:'#eef1ff'}};
+let currentBranchId = null;
+let currentSubjectName = null;
+let currentTab = 'images';
+let contentZoom = 100;
+let quizQuestions = [];
+let currentQuizState = null;
+let adminLogged = false;
+let adminItems = [];
+let worldData = null;
+let currentMemoBranch = 'science';
+let currentMemoLevel = 'normal';
+
+/* ================= SETTINGS ================= */
+function loadSettings() {
+  try { const s = localStorage.getItem('bac-settings-v2'); if (s) Object.assign(settings, JSON.parse(s)); } catch(e){}
+  if (!settings.custom) settings.custom = {primary:'#6d5efc', accent:'#00e0c6', bg:'#060814', text:'#eef1ff'};
+  try { const a = localStorage.getItem('bac-admin-content'); if (a) adminItems = JSON.parse(a); } catch(e){}
+  try { if (sessionStorage.getItem('bac-admin') === '1') adminLogged = true; } catch(e){}
+}
+function saveSettings() { try { localStorage.setItem('bac-settings-v2', JSON.stringify(settings)); } catch(e){} }
+function saveAdminContent() { try { localStorage.setItem('bac-admin-content', JSON.stringify(adminItems)); } catch(e){} }
+
+function applySettings() {
+  const html = document.documentElement;
+  html.setAttribute('data-theme', settings.theme);
+  html.setAttribute('data-font', settings.font);
+  html.setAttribute('data-size', settings.size);
+  html.setAttribute('data-weight', settings.weight);
+  html.setAttribute('lang', settings.lang);
+  html.setAttribute('dir', settings.lang === 'ar' ? 'rtl' : 'ltr');
+  if (settings.theme === 'custom') {
+    const c = settings.custom;
+    html.style.setProperty('--c-primary', c.primary);
+    html.style.setProperty('--c-accent', c.accent);
+    html.style.setProperty('--c-bg', c.bg);
+    html.style.setProperty('--c-text', c.text);
+    html.style.setProperty('--c-pink', c.accent);
+  } else {
+    ['--c-primary','--c-accent','--c-bg','--c-text','--c-pink'].forEach(v => html.style.removeProperty(v));
+  }
+  document.getElementById('customColors').classList.toggle('show', settings.theme === 'custom');
+  applyI18n();
+  updateSettingsUI();
+  updateClockAndDates();
+  renderBranches();
+  populateAvgStreams();
+  if (currentBranchId) {
+    const b = BRANCHES.find(x => x.id === currentBranchId);
+    if (b && document.getElementById('page-subjects').classList.contains('active')) fillSubjectsPage(b);
+    if (b && document.getElementById('page-subject-detail').classList.contains('active') && currentSubjectName) fillSubjectDetail(b, currentSubjectName);
+  }
+  if (globeInited) updateGlobeLabelsLang();
+  if (mapInited) renderMapSidebar();
+  renderQuizList();
+  if (adminLogged) { populateAdminSelects(); renderAdminList(); }
+  renderMemoTabs(); renderMemoLevels(); renderMemoPrograms();
+}
+
+function applyI18n() {
+  const lang = settings.lang;
+  const dict = I18N[lang] || I18N.ar;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (dict[key] !== undefined) el.innerHTML = dict[key];
+  });
+  if (currentBranchId && document.getElementById('page-subjects').classList.contains('active')) {
+    const b = BRANCHES.find(x => x.id === currentBranchId);
+    if (b) fillSubjectsPage(b);
+  }
+  if (currentSubjectName && document.getElementById('page-subject-detail').classList.contains('active')) {
+    const b = BRANCHES.find(x => x.id === currentBranchId);
+    if (b) fillSubjectDetail(b, currentSubjectName);
+  }
+  renderMapSidebar();
+  renderMemoTabs();
+  renderMemoLevels();
+  renderMemoPrograms();
+}
+
+function updateSettingsUI() {
+  document.querySelectorAll('.theme-options .option-btn').forEach(b => b.classList.toggle('active', b.dataset.theme === settings.theme));
+  document.querySelectorAll('.lang-options .option-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === settings.lang));
+  document.querySelectorAll('.font-options .option-btn').forEach(b => b.classList.toggle('active', b.dataset.font === settings.font));
+  document.querySelectorAll('.size-options .option-btn').forEach(b => b.classList.toggle('active', b.dataset.size === settings.size));
+  document.querySelectorAll('.weight-options .option-btn').forEach(b => b.classList.toggle('active', b.dataset.weight === settings.weight));
+  if (settings.custom) {
+    document.getElementById('cPrimary').value = settings.custom.primary;
+    document.getElementById('cAccent').value = settings.custom.accent;
+    document.getElementById('cBg').value = settings.custom.bg;
+    document.getElementById('cText').value = settings.custom.text;
+  }
+}
+
+function openSettings() { document.getElementById('settingsPanel').classList.add('open'); document.getElementById('settingsOverlay').classList.add('open'); }
+function closeSettings() { document.getElementById('settingsPanel').classList.remove('open'); document.getElementById('settingsOverlay').classList.remove('open'); }
+
+function setupSettingsPanel() {
+  document.getElementById('settingsBtn').addEventListener('click', openSettings);
+  document.getElementById('settingsClose').addEventListener('click', closeSettings);
+  document.getElementById('settingsOverlay').addEventListener('click', closeSettings);
+  document.querySelectorAll('.theme-options .option-btn').forEach(b => b.addEventListener('click', () => { settings.theme = b.dataset.theme; saveSettings(); applySettings(); }));
+  document.querySelectorAll('.lang-options .option-btn').forEach(b => b.addEventListener('click', () => { settings.lang = b.dataset.lang; saveSettings(); applySettings(); }));
+  document.querySelectorAll('.font-options .option-btn').forEach(b => b.addEventListener('click', () => { settings.font = b.dataset.font; saveSettings(); applySettings(); }));
+  document.querySelectorAll('.size-options .option-btn').forEach(b => b.addEventListener('click', () => { settings.size = b.dataset.size; saveSettings(); applySettings(); }));
+  document.querySelectorAll('.weight-options .option-btn').forEach(b => b.addEventListener('click', () => { settings.weight = b.dataset.weight; saveSettings(); applySettings(); }));
+  ['cPrimary','cAccent','cBg','cText'].forEach(id => {
+    document.getElementById(id).addEventListener('input', (e) => {
+      const map = {cPrimary:'primary', cAccent:'accent', cBg:'bg', cText:'text'};
+      settings.custom[map[id]] = e.target.value;
+      saveSettings();
+      if (settings.theme === 'custom') applySettings();
+    });
+  });
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    settings = {theme:'dark', lang:'ar', font:'default', size:'medium', weight:'medium',
+      custom:{primary:'#6d5efc', accent:'#00e0c6', bg:'#060814', text:'#eef1ff'}};
+    saveSettings(); applySettings();
+  });
+}
+
+/* ================= NAVIGATION ================= */
+const curtain = document.getElementById('curtain');
+let navigating = false;
+function goTo(pageId) {
+  if (navigating) return;
+  const target = document.getElementById('page-' + pageId);
+  const current = document.querySelector('.page.active');
+  if (!target || current === target) return;
+  navigating = true;
+  curtain.classList.add('active');
+  setTimeout(() => {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    target.classList.add('active');
+    target.scrollTop = 0;
+    if (pageId === 'landing') initReveal();
+    if (pageId === 'blank-map') { initBlankMap(); }
+    if (pageId === 'terrain-globe') { initTerrainGlobe(); resizeTerrain(); }
+    if (pageId === 'calculator') populateAvgStreams();
+    if (pageId === 'quiz') renderQuizList();
+    if (pageId === 'memorization') { renderMemoTabs(); renderMemoLevels(); renderMemoPrograms(); }
+    if (pageId === 'admin') updateAdminUI();
+    setTimeout(() => { curtain.classList.remove('active'); navigating = false; }, 90);
+  }, 330);
+}
+
+/* ================= COUNTDOWN ================= */
+const BAC_TARGET = new Date(2027, 5, 13, 8, 0, 0).getTime(); // June 13, 2027 08:00
+function updateCountdown() {
+  const now = Date.now();
+  let diff = BAC_TARGET - now;
+  if (diff < 0) diff = 0;
+  const days = Math.floor(diff / 86400000);
+  const hours = Math.floor((diff % 86400000) / 3600000);
+  const minutes = Math.floor((diff % 3600000) / 60000);
+  const seconds = Math.floor((diff % 60000) / 1000);
+  const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+  setText('cdDays', days.toLocaleString('en-US'));
+  setText('cdHours', hours.toLocaleString('en-US'));
+  setText('cdMinutes', minutes.toLocaleString('en-US'));
+  setText('cdSeconds', seconds.toLocaleString('en-US'));
+}
+setInterval(updateCountdown, 1000);
+
+/* ================= BRANCHES ================= */
+function renderBranches() {
+  const grid = document.getElementById('branchesGrid');
+  if (!grid) return;
+  const lang = settings.lang;
+  const dict = I18N[lang];
+  grid.innerHTML = BRANCHES.map((b, i) => `
+    <article class="branch-card" data-id="${b.id}" style="--c:${b.rgb}; --i:${i}">
+      <div class="card-icon">${b.icon}</div>
+      <h3 class="card-title">${b.name[lang] || b.name.ar}</h3>
+      <p class="card-desc">${b.desc[lang] || b.desc.ar}</p>
+      <div class="card-foot">
+        <span class="card-cta">${dict.exploreSubjects} <span>←</span></span>
+        <span class="card-num">0${i + 1}</span>
+      </div>
+    </article>
+  `).join('');
+  grid.querySelectorAll('.branch-card').forEach(card => {
+    card.addEventListener('mousemove', tiltCard);
+    card.addEventListener('mouseleave', resetTilt);
+    card.addEventListener('click', () => openBranch(card.dataset.id));
+  });
+}
+function tiltCard(e) {
+  const card = e.currentTarget;
+  const r = card.getBoundingClientRect();
+  const px = (e.clientX - r.left) / r.width;
+  const py = (e.clientY - r.top) / r.height;
+  card.style.setProperty('--mx', (px * 100) + '%');
+  card.style.setProperty('--my', (py * 100) + '%');
+  card.style.transform = `rotateY(${(px - .5) * 17}deg) rotateX(${(.5 - py) * 17}deg) translateZ(22px) scale(1.035)`;
+}
+function resetTilt(e) {
+  const card = e.currentTarget;
+  card.style.transform = '';
+  card.style.setProperty('--mx', '50%');
+  card.style.setProperty('--my', '50%');
+}
+
+/* ================= SUBJECTS ================= */
+function fillSubjectsPage(b) {
+  const lang = settings.lang;
+  const dict = I18N[lang];
+  const header = document.getElementById('subjectHeader');
+  header.style.setProperty('--c', b.rgb);
+  document.getElementById('subjIcon').textContent = b.icon;
+  document.getElementById('subjTitle').innerHTML = `${dict.streamLabel} <em>${b.name[lang] || b.name.ar}</em>`;
+  document.getElementById('subjDesc').textContent = b.longDesc[lang] || b.longDesc.ar;
+  const total = b.subjects.reduce((s, x) => s + x.coef, 0);
+  document.getElementById('subjTotal').textContent = total;
+  const list = document.getElementById('subjectsList');
+  list.innerHTML = b.subjects.map((s, i) => `
+    <div class="subject-row ${s.main ? 'is-main' : ''}" data-name="${s.name}" style="--i:${i}; --c:${b.rgb}">
+      <div class="subj-left">
+        <span class="subj-name">${s.name}</span>
+        ${s.main ? `<span class="subj-tag">${dict.mainTag}</span>` : ''}
+      </div>
+      <div class="subj-right">
+        <div class="subj-bar"><span style="width:${Math.min(100, (s.coef / MAX_COEF) * 100)}%"></span></div>
+        <span class="subj-coef">×${s.coef}</span>
+      </div>
+    </div>
+  `).join('');
+  list.querySelectorAll('.subject-row').forEach(row => {
+    row.addEventListener('click', (e) => {
+      if (row.dataset.clicked) return;
+      row.dataset.clicked = '1';
+      const rect = row.getBoundingClientRect();
+      const ripple = document.createElement('span');
+      ripple.className = 'ripple';
+      const size = Math.max(rect.width, rect.height) * 1.2;
+      ripple.style.width = ripple.style.height = size + 'px';
+      ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+      ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+      row.appendChild(ripple);
+      row.classList.add('flash');
+      const name = row.dataset.name;
+      setTimeout(() => {
+        row.classList.remove('flash');
+        ripple.remove();
+        delete row.dataset.clicked;
+        openSubject(name);
+      }, 480);
+    });
+  });
+}
+function openBranch(id) {
+  const b = BRANCHES.find(x => x.id === id);
+  if (!b) return;
+  currentBranchId = id;
+  fillSubjectsPage(b);
+  goTo('subjects');
+}
+function openSubject(name) {
+  const b = BRANCHES.find(x => x.id === currentBranchId);
+  if (!b) return;
+  currentSubjectName = name;
+  currentTab = 'images';
+  contentZoom = 100;
+  document.getElementById('zoomLabel').textContent = '100%';
+  document.getElementById('contentArea').style.transform = 'scale(1)';
+  fillSubjectDetail(b, name);
+  goTo('subject-detail');
+}
+
+/* ================= SUBJECT DETAIL ================= */
+function getContentItem(type, subjectName) {
+  const defaults = generateSubjectContent(subjectName)[type] || [];
+  const admin = adminItems.filter(it => it.type === type && it.subject === subjectName && it.branch === currentBranchId)
+    .map(it => ({...it, _admin: true}));
+  return [...admin, ...defaults];
+}
+function fillSubjectDetail(b, subjectName) {
+  document.getElementById('detailIcon').textContent = b.icon;
+  document.getElementById('detailTitle').innerHTML = `المحتوى <em>${subjectName}</em>`;
+  document.querySelectorAll('.content-tab').forEach(t => t.classList.toggle('active', t.dataset.tab === currentTab));
+  renderContentTab(subjectName, currentTab);
+}
+function generateSubjectContent(subjectName) {
+  return {
+    images: [
+      {title: subjectName + ' — صورة 1', emoji:'📷', gradient:'linear-gradient(135deg,#6d5efc,#00e0c6)'},
+      {title: subjectName + ' — صورة 2', emoji:'🖼️', gradient:'linear-gradient(135deg,#ff4d8d,#ffd166)'},
+      {title: subjectName + ' — صورة 3', emoji:'🎨', gradient:'linear-gradient(135deg,#00e0c6,#6d5efc)'},
+      {title: subjectName + ' — صورة 4', emoji:'📸', gradient:'linear-gradient(135deg,#a855f7,#ec4899)'},
+      {title: subjectName + ' — صورة 5', emoji:'🌅', gradient:'linear-gradient(135deg,#f59e0b,#ef4444)'},
+      {title: subjectName + ' — صورة 6', emoji:'🌄', gradient:'linear-gradient(135deg,#10b981,#06b6d4)'}
+    ],
+    videos: [
+      {title: subjectName + ' — الدرس الكامل', duration:'15:32'},
+      {title: subjectName + ' — تمارين محلولة', duration:'22:10'},
+      {title: subjectName + ' — ملخص سريع', duration:'8:45'},
+      {title: subjectName + ' — حل مواضيع البكالوريا', duration:'31:20'},
+      {title: subjectName + ' — مراجعة نهائية', duration:'45:00'}
+    ],
+    summaries: [
+      {title:'ملخص الفصل الأول — ' + subjectName, excerpt:'ملخص شامل لأهم النقاط والمفاهيم الأساسية في الفصل الأول مع أمثلة توضيحية.'},
+      {title:'ملخص الفصل الثاني — ' + subjectName, excerpt:'دليل مختصر لأهم القوانين والتطبيقات العملية في الفصل الثاني.'},
+      {title:'ملخص الفصل الثالث — ' + subjectName, excerpt:'مراجعة سريعة لأهم المفاهيم والتمارين النموذجية للفصل الثالث.'},
+      {title:'ملخص عام — ' + subjectName, excerpt:'ملخص شامل يغطي جميع الفصول مع خرائط ذهنية.'}
+    ],
+    lessons: [
+      {chapter:1, title: subjectName + ' — الدرس الأول: المقدمة'},
+      {chapter:2, title: subjectName + ' — الدرس الثاني: القوانين'},
+      {chapter:3, title: subjectName + ' — الدرس الثالث: التمارين'},
+      {chapter:4, title: subjectName + ' — الدرس الرابع: مواضيع البكالوريا'},
+      {chapter:5, title: subjectName + ' — الدرس الخامس: المراجعة النهائية'}
+    ],
+    pdfs: [
+      {name: subjectName + '_ملخص_كامل.pdf', size:'2.4 MB'},
+      {name: subjectName + '_تمارين_محلولة.pdf', size:'1.8 MB'},
+      {name: subjectName + '_مواضيع_بكالوريا.pdf', size:'3.1 MB'},
+      {name: subjectName + '_دروس_مفصلة.pdf', size:'5.2 MB'},
+      {name: subjectName + '_بطاقات_مراجعة.pdf', size:'1.2 MB'}
+    ]
+  };
+}
+function renderContentTab(subjectName, tab) {
+  const dict = I18N[settings.lang];
+  const items = getContentItem(tab, subjectName);
+  const area = document.getElementById('contentArea');
+  let html = '';
+  const adminBadge = dict.adminBadge || '👑';
+
+  if (tab === 'images') {
+    html = '<div class="media-grid">' + items.map((img, i) => `
+      <div class="media-card" style="--i:${i}">
+        <div class="media-thumb" style="background:${img.gradient || 'linear-gradient(135deg,#6d5efc,#00e0c6)'}">${img.emoji || '📷'}</div>
+        <div class="media-title">${escapeHtml(img.title || img.name || '')}${img._admin ? `<span class="admin-badge" title="${adminBadge}">👑</span>` : ''}</div>
+        <div class="media-actions">
+          <button class="btn-sm-tool" onclick="previewImage('${escapeJs(img.title || '')}')">👁 ${dict.preview}</button>
+          <button class="btn-sm-tool" onclick="downloadImage('${escapeJs(img.title || '')}')">⬇ ${dict.download}</button>
+        </div>
+      </div>
+    `).join('') + '</div>';
+  } else if (tab === 'videos') {
+    html = '<div class="video-list">' + items.map((v, i) => `
+      <div class="video-item" style="--i:${i}">
+        <div class="video-thumb">▶</div>
+        <div class="video-info">
+          <div class="video-title">${escapeHtml(v.title)}${v._admin ? `<span class="admin-badge">👑</span>` : ''}</div>
+          <div class="video-dur">${v.duration || v.meta || '00:00'}</div>
+        </div>
+        <div class="pdf-actions">
+          <button class="btn-sm-tool" onclick="previewVideo('${escapeJs(v.title)}', '${v.duration || v.meta || '00:00'}')">👁 ${dict.preview}</button>
+          <button class="btn-sm-tool" onclick="downloadVideo('${escapeJs(v.title)}')">⬇ ${dict.download}</button>
+        </div>
+      </div>
+    `).join('') + '</div>';
+  } else if (tab === 'summaries') {
+    html = items.map((s, i) => `
+      <div class="summary-card" style="--i:${i}">
+        <div class="summary-title">📄 ${escapeHtml(s.title)}${s._admin ? `<span class="admin-badge">👑</span>` : ''}</div>
+        <div class="summary-excerpt">${escapeHtml(s.excerpt || s.desc || '')}</div>
+        <div class="media-actions" style="margin-top:.8rem;padding:0">
+          <button class="btn-sm-tool" onclick="previewSummary('${escapeJs(s.title)}', '${escapeJs(s.excerpt || s.desc || '')}')">👁 ${dict.preview}</button>
+          <button class="btn-sm-tool" onclick="downloadSummary('${escapeJs(s.title)}', '${escapeJs(s.excerpt || s.desc || '')}')">⬇ ${dict.download}</button>
+        </div>
+      </div>
+    `).join('');
+  } else if (tab === 'lessons') {
+    html = items.map((l, i) => `
+      <div class="lesson-item" style="--i:${i}">
+        <div class="lesson-num">${l.chapter || (i+1)}</div>
+        <div class="lesson-title">${escapeHtml(l.title)}${l._admin ? `<span class="admin-badge">👑</span>` : ''}</div>
+        <div class="pdf-actions">
+          <button class="btn-sm-tool" onclick="previewLesson('${escapeJs(l.title)}')">👁 ${dict.preview}</button>
+          <button class="btn-sm-tool" onclick="downloadLesson('${escapeJs(l.title)}')">⬇ ${dict.download}</button>
+        </div>
+      </div>
+    `).join('');
+  } else if (tab === 'pdfs') {
+    html = items.map((p, i) => `
+      <div class="pdf-item" style="--i:${i}">
+        <div class="pdf-left">
+          <span class="pdf-icon">📄</span>
+          <div class="pdf-info">
+            <div class="pdf-name">${escapeHtml(p.name || p.title)}${p._admin ? `<span class="admin-badge">👑</span>` : ''}</div>
+            <div class="pdf-size">${p.size || p.meta || ''}</div>
+          </div>
+        </div>
+        <div class="pdf-actions">
+          <button class="btn-sm-tool" onclick="previewPdf('${escapeJs(p.name || p.title)}')">👁 ${dict.preview}</button>
+          <button class="btn-sm-tool" onclick="downloadPdf('${escapeJs(p.name || p.title)}')">⬇ ${dict.download}</button>
+        </div>
+      </div>
+    `).join('');
+  }
+  area.innerHTML = html;
+}
+
+function setupContentTabs() {
+  document.getElementById('contentTabs').addEventListener('click', (e) => {
+    const tab = e.target.closest('.content-tab');
+    if (!tab) return;
+    currentTab = tab.dataset.tab;
+    document.querySelectorAll('.content-tab').forEach(t => t.classList.toggle('active', t === tab));
+    if (currentSubjectName) renderContentTab(currentSubjectName, currentTab);
+  });
+}
+
+/* ================= MODAL / PREVIEW / DOWNLOAD ================= */
+function openModal(title, bodyHtml) {
+  document.getElementById('modalTitle').textContent = title;
+  document.getElementById('modalBody').innerHTML = bodyHtml;
+  document.getElementById('modalOverlay').classList.add('open');
+}
+function closeModal() { document.getElementById('modalOverlay').classList.remove('open'); }
+
+function previewImage(title) {
+  const colors = ['#6d5efc','#00e0c6','#ff4d8d','#ffd166','#a855f7','#10b981'];
+  const c1 = colors[Math.floor(Math.random() * colors.length)];
+  const c2 = colors[Math.floor(Math.random() * colors.length)];
+  openModal(title, `
+    <div style="padding:1rem">
+      <div style="width:100%;aspect-ratio:16/10;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,${c1},${c2});font-size:5rem;color:#fff;margin-bottom:1rem">🖼️</div>
+      <p style="text-align:center;color:var(--muted);font-size:.9rem">${escapeHtml(title)}</p>
+      <div style="text-align:center;margin-top:1rem"><button class="btn btn-primary" onclick="downloadImage('${escapeJs(title)}')">⬇ تحميل PNG</button></div>
+    </div>
+  `);
+}
+function downloadImage(title) {
+  const canvas = document.createElement('canvas');
+  canvas.width = 1200; canvas.height = 800;
+  const ctx = canvas.getContext('2d');
+  const colors = [['#6d5efc','#00e0c6'],['#ff4d8d','#ffd166'],['#a855f7','#ec4899'],['#10b981','#06b6d4']];
+  const [c1, c2] = colors[Math.floor(Math.random() * colors.length)];
+  const g = ctx.createLinearGradient(0, 0, 1200, 800);
+  g.addColorStop(0, c1); g.addColorStop(1, c2);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, 1200, 800);
+  ctx.fillStyle = 'rgba(255,255,255,.95)';
+  ctx.font = 'bold 52px Tajawal, sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText(title, 600, 400);
+  ctx.font = '28px Tajawal, sans-serif';
+  ctx.fillStyle = 'rgba(255,255,255,.8)';
+  ctx.fillText('Bac 2026 — عبدالغاني', 600, 500);
+  canvas.toBlob((blob) => { triggerDownload(blob, sanitize(title) + '.png'); toast('✅ تم تحميل الصورة'); });
+}
+function previewVideo(title, duration) {
+  openModal(title, `
+    <div style="padding:1rem">
+      <div style="width:100%;aspect-ratio:16/9;border-radius:12px;background:linear-gradient(135deg,#000,#1a1a2e);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;margin-bottom:1rem;position:relative">
+        <div style="font-size:4rem;margin-bottom:1rem">▶️</div>
+        <div style="font-size:.9rem;opacity:.8">${escapeHtml(title)}</div>
+        <div style="position:absolute;bottom:.8rem;right:.8rem;font-size:.85rem;opacity:.7">${duration}</div>
+      </div>
+      <p style="text-align:center;color:var(--muted);font-size:.85rem;margin-bottom:1rem">(مشغل الفيديو التجريبي)</p>
+      <div style="text-align:center"><button class="btn btn-primary" onclick="downloadVideo('${escapeJs(title)}')">⬇ تحميل</button></div>
+    </div>
+  `);
+}
+function downloadVideo(title) {
+  const content = `فيديو تعليمي: ${title}\n\nهذا ملف نصي تمثيلي للفيديو.\nBac 2026 — عبدالغاني`;
+  const blob = new Blob([content], {type:'text/plain;charset=utf-8'});
+  triggerDownload(blob, sanitize(title) + '.txt');
+  toast('✅ تم تحميل الفيديو');
+}
+function previewSummary(title, excerpt) {
+  openModal(title, `
+    <div style="padding:1rem;line-height:2;font-size:1rem">
+      <h3 style="margin-bottom:1rem;color:var(--primary)">${escapeHtml(title)}</h3>
+      <p>${escapeHtml(excerpt)}</p>
+      <div style="text-align:center;margin-top:1.5rem"><button class="btn btn-primary" onclick="downloadSummary('${escapeJs(title)}', '${escapeJs(excerpt)}')">⬇ تحميل PDF</button></div>
+    </div>
+  `);
+}
+function downloadSummary(title, excerpt) {
+  try {
+    const {jsPDF} = window.jspdf;
+    const doc = new jsPDF({orientation:'portrait', unit:'pt', format:'a4'});
+    doc.setFontSize(20); doc.text(title, 40, 60);
+    doc.setFontSize(12);
+    const lines = doc.splitTextToSize(excerpt, 515);
+    doc.text(lines, 40, 110);
+    doc.save(sanitize(title) + '.pdf');
+    toast('✅ تم تحميل الملخص');
+  } catch(e) {
+    const blob = new Blob([title + '\n\n' + excerpt], {type:'text/plain;charset=utf-8'});
+    triggerDownload(blob, sanitize(title) + '.txt');
+    toast('✅ تم التحميل');
+  }
+}
+function previewLesson(title) {
+  openModal(title, `
+    <div style="padding:1rem;line-height:2;font-size:1rem">
+      <h3 style="margin-bottom:1rem;color:var(--primary)">${escapeHtml(title)}</h3>
+      <p>محتوى الدرس التفصيلي مع الشرح الكامل والأمثلة التوضيحية والتمارين التطبيقية.</p>
+      <div style="text-align:center;margin-top:1.5rem"><button class="btn btn-primary" onclick="downloadLesson('${escapeJs(title)}')">⬇ تحميل PDF</button></div>
+    </div>
+  `);
+}
+function downloadLesson(title) {
+  try {
+    const {jsPDF} = window.jspdf;
+    const doc = new jsPDF({orientation:'portrait', unit:'pt', format:'a4'});
+    doc.setFontSize(20); doc.text(title, 40, 60);
+    doc.setFontSize(12);
+    const body = 'محتوى الدرس الكامل:\n\nهذا الدرس يتضمن شرحاً مفصلاً للمفاهيم الأساسية.\n\nأمثلة توضيحية.\n\nتمارين تطبيقية.\n\nالحلول النموذجية.\n\nBac 2026 — عبدالغاني';
+    const lines = doc.splitTextToSize(body, 515);
+    doc.text(lines, 40, 110);
+    doc.save(sanitize(title) + '.pdf');
+    toast('✅ تم تحميل الدرس');
+  } catch(e) {
+    const blob = new Blob([title], {type:'text/plain;charset=utf-8'});
+    triggerDownload(blob, sanitize(title) + '.txt');
+  }
+}
+function previewPdf(name) {
+  try {
+    const {jsPDF} = window.jspdf;
+    const doc = new jsPDF({orientation:'portrait', unit:'pt', format:'a4'});
+    doc.setFontSize(20); doc.text(name, 40, 60);
+    doc.setFontSize(12);
+    doc.text('ملف PDF تعليمي — Bac 2026', 40, 100);
+    doc.text('هذا الملف تم إنشاؤه تلقائياً للمعاينة.', 40, 130);
+    doc.text('جميع الحقوق محفوظة © عبدالغاني 2026', 40, 160);
+    const blob = doc.output('blob');
+    const url = URL.createObjectURL(blob);
+    openModal(name, `
+      <div style="padding:0">
+        <iframe class="preview-frame" src="${url}"></iframe>
+        <div style="text-align:center;padding:1rem"><button class="btn btn-primary" onclick="downloadPdf('${escapeJs(name)}')">⬇ تحميل PDF</button></div>
+      </div>
+    `);
+  } catch(e) {
+    openModal(name, '<div style="padding:1rem;color:var(--muted)">تعذر إنشاء المعاينة. تحقق من الاتصال.</div>');
+  }
+}
+function downloadPdf(name) {
+  try {
+    const {jsPDF} = window.jspdf;
+    const doc = new jsPDF({orientation:'portrait', unit:'pt', format:'a4'});
+    doc.setFontSize(20); doc.text(name, 40, 60);
+    doc.setFontSize(12);
+    doc.text('ملف PDF تعليمي — Bac 2026', 40, 100);
+    doc.text('هذا الملف تم إنشاؤه تلقائياً.', 40, 130);
+    doc.text('جميع الحقوق محفوظة © عبدالغاني 2026', 40, 160);
+    doc.save(sanitize(name) + '.pdf');
+    toast('✅ تم تحميل PDF');
+  } catch(e) {
+    const blob = new Blob([name], {type:'text/plain;charset=utf-8'});
+    triggerDownload(blob, sanitize(name) + '.txt');
+  }
+}
+function triggerDownload(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+function sanitize(s) { return String(s).replace(/[^\w\u0600-\u06FF\s.-]/g, '_').substring(0, 60); }
+function escapeJs(s) { return String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'"); }
+function escapeHtml(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+function toast(msg) {
+  const el = document.createElement('div');
+  el.textContent = msg;
+  el.style.cssText = `position:fixed;bottom:5rem;left:50%;transform:translateX(-50%);padding:1rem 1.8rem;border-radius:14px;background:var(--primary);color:#fff;font-weight:700;z-index:9999;box-shadow:0 12px 40px -8px var(--primary);animation:toastIn .4s cubic-bezier(.34,1.56,.64,1)`;
+  document.body.appendChild(el);
+  setTimeout(() => {
+    el.style.animation = 'toastOut .4s ease forwards';
+    setTimeout(() => el.remove(), 400);
+  }, 1800);
+}
+const toastStyle = document.createElement('style');
+toastStyle.textContent = `@keyframes toastIn{from{opacity:0;transform:translate(-50%,30px) scale(.9)}to{opacity:1;transform:translate(-50%,0) scale(1)}}@keyframes toastOut{to{opacity:0;transform:translate(-50%,20px) scale(.95)}}`;
+document.head.appendChild(toastStyle);
+
+/* ================= ZOOM ================= */
+function setupZoomControls() {
+  document.getElementById('zoomInBtn').addEventListener('click', () => { contentZoom = Math.min(200, contentZoom + 20); applyZoom(); });
+  document.getElementById('zoomOutBtn').addEventListener('click', () => { contentZoom = Math.max(60, contentZoom - 20); applyZoom(); });
+  document.getElementById('zoomResetBtn').addEventListener('click', () => { contentZoom = 100; applyZoom(); });
+}
+function applyZoom() {
+  const area = document.getElementById('contentArea');
+  area.style.transform = `scale(${contentZoom / 100})`;
+  area.style.transformOrigin = 'top center';
+  document.getElementById('zoomLabel').textContent = contentZoom + '%';
+}
+
+/* ================= CLOCK ================= */
+function updateClockAndDates() {
+  const now = new Date();
+  const lang = settings.lang;
+  const dict = I18N[lang];
+  const rawHours = now.getHours();
+  const ampm = rawHours >= 12 ? dict.pm : dict.am;
+  const hours12 = rawHours % 12 || 12;
+  document.getElementById('clockTime').textContent = `${hours12}:${String(now.getMinutes()).padStart(2,'0')}:${String(now.getSeconds()).padStart(2,'0')} ${ampm}`;
+  const gregLocale = lang === 'ar' ? 'ar-DZ' : lang === 'fr' ? 'fr-DZ' : 'en-GB';
+  try { document.getElementById('dateGreg').textContent = new Intl.DateTimeFormat(gregLocale, {day:'numeric',month:'short',year:'numeric'}).format(now); }
+  catch(e) { document.getElementById('dateGreg').textContent = now.toDateString(); }
+  const hijriLocale = lang === 'ar' ? 'ar-SA-u-ca-islamic' : lang === 'fr' ? 'fr-FR-u-ca-islamic' : 'en-GB-u-ca-islamic';
+  try { document.getElementById('dateHijri').textContent = new Intl.DateTimeFormat(hijriLocale, {day:'numeric',month:'long',year:'numeric'}).format(now); }
+  catch(e) { document.getElementById('dateHijri').textContent = ''; }
+}
+setInterval(updateClockAndDates, 1000);
+
+/* ================= REVEAL ================= */
+let revealObserver = null;
+function initReveal() {
+  if (revealObserver) revealObserver.disconnect();
+  revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('in'); revealObserver.unobserve(entry.target); }
+    });
+  }, {threshold: .12, rootMargin: '0px 0px -40px 0px'});
+  document.querySelectorAll('#page-landing .reveal').forEach(el => { el.classList.remove('in'); revealObserver.observe(el); });
+}
+
+/* ================= BLANK MAP (FIXED) ================= */
+let mapInited = false;
+let mapZoom = 1, mapPanX = 0, mapPanY = 0;
+let mapCountriesData = null;
+let mapProjection = null;
+let mapPaths = [];
+
+async function initBlankMap() {
+  if (mapInited) return;
+  mapInited = true;
+  const svg = document.getElementById('blankMapSvg');
+  const dict = I18N[settings.lang];
+  const retryBtn = document.getElementById('mapRetryBtn');
+  retryBtn.style.display = 'none';
+  svg.innerHTML = `<text x="500" y="250" text-anchor="middle" fill="var(--muted)" font-size="16">${dict.loadingMap}</text>`;
+
+  try {
+    if (typeof d3 === 'undefined') throw new Error('D3 library not loaded');
+    if (typeof topojson === 'undefined') throw new Error('TopoJSON library not loaded');
+
+    const res = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const world = await res.json();
+    worldData = world;
+    mapCountriesData = topojson.feature(world, world.objects.countries);
+
+    const width = 1000, height = 500;
+    svg.innerHTML = '';
+    const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    g.setAttribute('id', 'mapG');
+    svg.appendChild(g);
+
+    mapProjection = d3.geoNaturalEarth1().fitSize([width, height], mapCountriesData);
+    const pathGen = d3.geoPath().projection(mapProjection);
+
+    mapPaths = [];
+    mapCountriesData.features.forEach((f, i) => {
+      const d = pathGen(f);
+      if (!d) return;
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      p.setAttribute('d', d);
+      p.setAttribute('data-name', f.properties?.name || '');
+      p.setAttribute('data-idx', i);
+      g.appendChild(p);
+      mapPaths.push(p);
+    });
+
+    const totalCount = Object.values(COUNTRIES).reduce((s, arr) => s + arr.length, 0);
+    document.getElementById('mapCountryCount').textContent = totalCount + ' دولة';
+
+    // Click to highlight (direct click on path)
+    g.addEventListener('click', (e) => {
+      if (e.target.tagName === 'path') {
+        g.querySelectorAll('path').forEach(x => x.classList.remove('highlight'));
+        e.target.classList.add('highlight');
+      }
+    });
+
+    setupMapControls();
+    renderMapSidebar();
+  } catch(e) {
+    console.error('Map error:', e);
+    svg.innerHTML = `<text x="500" y="230" text-anchor="middle" fill="var(--pink)" font-size="16">⚠️ ${dict.mapLoadError}</text>
+      <text x="500" y="260" text-anchor="middle" fill="var(--muted)" font-size="12">${e.message}</text>`;
+    retryBtn.style.display = 'block';
+    retryBtn.onclick = () => { mapInited = false; initBlankMap(); };
+    mapInited = false;
+  }
+}
+
+function applyMapTransform() {
+  const g = document.getElementById('mapG');
+  if (!g) return;
+  g.setAttribute('transform', `translate(${mapPanX},${mapPanY}) scale(${mapZoom})`);
+}
+
+function setupMapControls() {
+  document.getElementById('mapZoomIn').onclick = () => { mapZoom = Math.min(5, mapZoom * 1.3); applyMapTransform(); };
+  document.getElementById('mapZoomOut').onclick = () => { mapZoom = Math.max(.5, mapZoom / 1.3); applyMapTransform(); };
+  document.getElementById('mapReset').onclick = () => { mapZoom = 1; mapPanX = 0; mapPanY = 0; applyMapTransform(); };
+
+  const svg = document.getElementById('blankMapSvg');
+  let dragging = false, lx = 0, ly = 0;
+  svg.addEventListener('mousedown', (e) => { dragging = true; lx = e.clientX; ly = e.clientY; });
+  svg.addEventListener('mousemove', (e) => {
+    if (!dragging) return;
+    const dx = (e.clientX - lx) / 2;
+    const dy = (e.clientY - ly) / 2;
+    mapPanX += dx; mapPanY += dy;
+    lx = e.clientX; ly = e.clientY;
+    applyMapTransform();
+  });
+  svg.addEventListener('mouseup', () => dragging = false);
+  svg.addEventListener('mouseleave', () => dragging = false);
+  svg.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    if (e.deltaY < 0) mapZoom = Math.min(5, mapZoom * 1.15);
+    else mapZoom = Math.max(.5, mapZoom / 1.15);
+    applyMapTransform();
+  }, {passive: false});
+
+  let tDist = 0;
+  svg.addEventListener('touchstart', (e) => {
+    if (e.touches.length === 2) tDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+    else if (e.touches.length === 1) { dragging = true; lx = e.touches[0].clientX; ly = e.touches[0].clientY; }
+  }, {passive: true});
+  svg.addEventListener('touchmove', (e) => {
+    if (e.touches.length === 1 && dragging) {
+      e.preventDefault();
+      const dx = (e.touches[0].clientX - lx) / 2, dy = (e.touches[0].clientY - ly) / 2;
+      mapPanX += dx; mapPanY += dy; lx = e.touches[0].clientX; ly = e.touches[0].clientY;
+      applyMapTransform();
+    } else if (e.touches.length === 2) {
+      e.preventDefault();
+      const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+      if (tDist) { mapZoom = Math.max(.5, Math.min(5, mapZoom * (d / tDist))); applyMapTransform(); }
+      tDist = d;
+    }
+  }, {passive: false});
+  svg.addEventListener('touchend', () => { dragging = false; tDist = 0; });
+}
+
+function renderMapSidebar() {
+  const sidebar = document.getElementById('mapSidebar');
+  if (!sidebar) return;
+  const lang = settings.lang;
+  const dict = I18N[lang];
+  const cont = dict.continents;
+  const order = ['africa','asia','europe','northAmerica','southAmerica','oceania'];
+  const icons = {africa:'🌍', asia:'🌏', europe:'🌍', northAmerica:'🌎', southAmerica:'🌎', oceania:'🌊'};
+
+  sidebar.innerHTML = order.map(ck => {
+    const countries = COUNTRIES[ck];
+    return `
+      <div class="continent-group">
+        <h3>${icons[ck]} ${cont[ck]} <span class="c-count">${countries.length}</span></h3>
+        <div class="country-list">
+          ${countries.map(c => `
+            <div class="country-item" onclick="panToCountry(${c.lat}, ${c.lon})">
+              <span class="flag">${c.flag}</span>
+              <span class="cname">${c[lang] || c.ar}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function panToCountry(lat, lon) {
+  if (!mapProjection) return;
+  const [x, y] = mapProjection([lon, lat]);
+  if (!x || !y) return;
+  mapPanX = 500 - x * mapZoom;
+  mapPanY = 250 - y * mapZoom;
+  applyMapTransform();
+}
+
+/* ================= TERRAIN GLOBE (FIXED) ================= */
+let globeInited = false;
+let globeScene, globeCamera, globeRenderer, globeGroup, globeLabels = [];
+let globeAutoRotate = true, globeShowLabels = true;
+let globeDragging = false, globeLastX = 0, globeLastY = 0;
+
+function latLonToVec3(lat, lon, r) {
+  const phi = (90 - lat) * Math.PI / 180;
+  const theta = (lon + 180) * Math.PI / 180;
+  return new THREE.Vector3(-r * Math.sin(phi) * Math.cos(theta), r * Math.cos(phi), r * Math.sin(phi) * Math.sin(theta));
+}
+
+function makeTextSprite(text) {
+  const canvas = document.createElement('canvas');
+  const ctx = canvas.getContext('2d');
+  const fontSize = 40;
+  ctx.font = `bold ${fontSize}px Tajawal, sans-serif`;
+  const w = ctx.measureText(text).width + 32;
+  canvas.width = w; canvas.height = fontSize + 24;
+  ctx.font = `bold ${fontSize}px Tajawal, sans-serif`;
+  ctx.fillStyle = 'rgba(255,255,255,0.95)';
+  ctx.textBaseline = 'middle'; ctx.textAlign = 'center';
+  ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 8;
+  ctx.fillText(text, canvas.width / 2, canvas.height / 2);
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.minFilter = THREE.LinearFilter;
+  const mat = new THREE.SpriteMaterial({map: tex, transparent: true, depthTest: true, depthWrite: false});
+  const sprite = new THREE.Sprite(mat);
+  sprite.scale.set(canvas.width * 0.004, canvas.height * 0.004, 1);
+  return sprite;
+}
+
+function loadTextureWithFallback(urls) {
+  return new Promise((resolve) => {
+    if (typeof THREE === 'undefined') { resolve(null); return; }
+    let i = 0;
+    const tryNext = () => {
+      if (i >= urls.length) { resolve(null); return; }
+      const url = urls[i++];
+      const loader = new THREE.TextureLoader();
+      loader.setCrossOrigin('anonymous');
+      loader.load(url, (tex) => resolve(tex), undefined, () => tryNext());
+    };
+    tryNext();
+  });
+}
+
+async function initTerrainGlobe() {
+  if (globeInited) return;
+  globeInited = true;
+
+  const canvas = document.getElementById('terrainCanvas');
+  const wrap = canvas.parentElement;
+  const loadingEl = document.getElementById('globeLoading');
+  loadingEl.style.display = 'flex';
+
+  if (typeof THREE === 'undefined') {
+    wrap.innerHTML = '<div style="padding:2rem;text-align:center;color:var(--muted)">⚠️ تعذر تحميل Three.js</div>';
+    return;
+  }
+
+  globeScene = new THREE.Scene();
+  globeCamera = new THREE.PerspectiveCamera(45, wrap.clientWidth / wrap.clientHeight, 0.1, 1000);
+  globeCamera.position.z = 4.5;
+
+  globeRenderer = new THREE.WebGLRenderer({canvas, antialias: true, alpha: true});
+  globeRenderer.setSize(wrap.clientWidth, wrap.clientHeight);
+  globeRenderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+  globeGroup = new THREE.Group();
+  globeScene.add(globeGroup);
+
+  // Try loading a real Earth texture
+  const earthTex = await loadTextureWithFallback([
+    'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-blue-marble.jpg',
+    'https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg',
+    'https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg'
+  ]);
+
+  let sphereMat;
+  if (earthTex) {
+    sphereMat = new THREE.MeshPhongMaterial({
+      map: earthTex,
+      shininess: 15,
+      specular: 0x222222
+    });
+  } else {
+    // Fallback procedural Earth-like texture
+    const texCanvas = document.createElement('canvas');
+    texCanvas.width = 2048; texCanvas.height = 1024;
+    const tctx = texCanvas.getContext('2d');
+    const oceanGrad = tctx.createLinearGradient(0, 0, 0, 1024);
+    oceanGrad.addColorStop(0, '#0a3a5f');
+    oceanGrad.addColorStop(.5, '#1e4a72');
+    oceanGrad.addColorStop(1, '#0a3a5f');
+    tctx.fillStyle = oceanGrad; tctx.fillRect(0, 0, 2048, 1024);
+    try {
+      if (window.d3 && window.topojson) {
+        if (!worldData) {
+          const res = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json');
+          worldData = await res.json();
+        }
+        const countries = topojson.feature(worldData, worldData.objects.countries);
+        const proj = d3.geoEquirectangular().scale(2048 / (2 * Math.PI)).translate([1024, 512]);
+        const path = d3.geoPath().projection(proj).context(tctx);
+        countries.features.forEach((f) => {
+          tctx.beginPath(); path(f);
+          tctx.fillStyle = `hsl(${90 + Math.random() * 30}, 40%, ${28 + Math.random() * 15}%)`;
+          tctx.fill();
+          tctx.strokeStyle = 'rgba(0,0,0,.3)'; tctx.lineWidth = 0.5; tctx.stroke();
+        });
+      }
+    } catch(e) { console.warn('Procedural land failed', e); }
+    const texture = new THREE.CanvasTexture(texCanvas);
+    sphereMat = new THREE.MeshPhongMaterial({map: texture, shininess: 10});
+  }
+
+  const sphere = new THREE.Mesh(new THREE.SphereGeometry(2, 96, 96), sphereMat);
+  globeGroup.add(sphere);
+
+  // Cloud layer
+  const cloudTex = await loadTextureWithFallback([
+    'https://cdn.jsdelivr.net/npm/three-globe/example/img/clouds.png',
+    'https://unpkg.com/three-globe/example/img/clouds.png'
+  ]);
+  if (cloudTex) {
+    cloudTex.transparent = true;
+    const cloudMat = new THREE.MeshPhongMaterial({map: cloudTex, transparent: true, opacity: 0.5, depthWrite: false});
+    const cloudSphere = new THREE.Mesh(new THREE.SphereGeometry(2.03, 64, 64), cloudMat);
+    globeGroup.add(cloudSphere);
+    globeGroup.userData.cloudSphere = cloudSphere;
+  }
+
+  // Atmosphere glow
+  const glow = new THREE.Mesh(
+    new THREE.SphereGeometry(2.15, 64, 64),
+    new THREE.MeshBasicMaterial({color: 0x4a90d9, transparent: true, opacity: 0.13, side: THREE.BackSide})
+  );
+  globeGroup.add(glow);
+
+  // Lights
+  globeScene.add(new THREE.AmbientLight(0xffffff, 0.85));
+  const sun = new THREE.DirectionalLight(0xffffff, 1.4);
+  sun.position.set(5, 3, 5);
+  globeScene.add(sun);
+  const rim = new THREE.DirectionalLight(0x4488ff, 0.35);
+  rim.position.set(-5, -2, -5);
+  globeScene.add(rim);
+
+  // Labels
+  const lang = settings.lang;
+  const keyCountries = [];
+  Object.keys(COUNTRIES).forEach(ck => {
+    COUNTRIES[ck].slice(0, 4).forEach(c => keyCountries.push(c));
+  });
+  keyCountries.forEach(c => {
+    const pos = latLonToVec3(c.lat, c.lon, 2.12);
+    const label = makeTextSprite(c[lang] || c.ar);
+    label.position.copy(pos);
+    label.userData.country = c;
+    globeGroup.add(label);
+    globeLabels.push(label);
+  });
+
+  // Events
+  canvas.addEventListener('mousedown', (e) => {
+    globeDragging = true; globeLastX = e.clientX; globeLastY = e.clientY;
+    globeAutoRotate = false;
+    document.getElementById('tToggleRotate').classList.remove('active');
+  });
+  canvas.addEventListener('mousemove', (e) => {
+    if (!globeDragging) return;
+    const dx = e.clientX - globeLastX, dy = e.clientY - globeLastY;
+    globeLastX = e.clientX; globeLastY = e.clientY;
+    globeGroup.rotation.y += dx * 0.008;
+    globeGroup.rotation.x += dy * 0.008;
+    globeGroup.rotation.x = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, globeGroup.rotation.x));
+  });
+  canvas.addEventListener('mouseup', () => globeDragging = false);
+  canvas.addEventListener('mouseleave', () => globeDragging = false);
+  canvas.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    globeCamera.position.z += e.deltaY * 0.003;
+    globeCamera.position.z = Math.max(2.5, Math.min(12, globeCamera.position.z));
+  }, {passive: false});
+
+  let touchDist = 0;
+  canvas.addEventListener('touchstart', (e) => {
+    if (e.touches.length === 1) {
+      globeDragging = true;
+      globeLastX = e.touches[0].clientX; globeLastY = e.touches[0].clientY;
+      globeAutoRotate = false;
+      document.getElementById('tToggleRotate').classList.remove('active');
+    } else if (e.touches.length === 2) {
+      globeDragging = false;
+      touchDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+    }
+  }, {passive: true});
+  canvas.addEventListener('touchmove', (e) => {
+    if (e.touches.length === 1 && globeDragging) {
+      e.preventDefault();
+      const dx = e.touches[0].clientX - globeLastX, dy = e.touches[0].clientY - globeLastY;
+      globeLastX = e.touches[0].clientX; globeLastY = e.touches[0].clientY;
+      globeGroup.rotation.y += dx * 0.008;
+      globeGroup.rotation.x += dy * 0.008;
+      globeGroup.rotation.x = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, globeGroup.rotation.x));
+    } else if (e.touches.length === 2) {
+      e.preventDefault();
+      const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+      if (touchDist) {
+        globeCamera.position.z += (touchDist - d) * 0.02;
+        globeCamera.position.z = Math.max(2.5, Math.min(12, globeCamera.position.z));
+      }
+      touchDist = d;
+    }
+  }, {passive: false});
+  canvas.addEventListener('touchend', () => { globeDragging = false; touchDist = 0; });
+
+  document.getElementById('tZoomIn').onclick = () => globeCamera.position.z = Math.max(2.5, globeCamera.position.z - 0.6);
+  document.getElementById('tZoomOut').onclick = () => globeCamera.position.z = Math.min(12, globeCamera.position.z + 0.6);
+  document.getElementById('tToggleRotate').onclick = (e) => {
+    globeAutoRotate = !globeAutoRotate;
+    e.currentTarget.classList.toggle('active', globeAutoRotate);
+  };
+  document.getElementById('tToggleLabels').onclick = (e) => {
+    globeShowLabels = !globeShowLabels;
+    e.currentTarget.classList.toggle('active', globeShowLabels);
+    globeLabels.forEach(l => l.visible = globeShowLabels);
+  };
+  document.getElementById('tReset').onclick = () => {
+    globeGroup.rotation.set(0, 0, 0);
+    globeCamera.position.z = 4.5;
+  };
+
+  loadingEl.style.display = 'none';
+  animateTerrain();
+}
+
+function animateTerrain() {
+  if (!globeInited) return;
+  requestAnimationFrame(animateTerrain);
+  if (globeAutoRotate && !globeDragging) globeGroup.rotation.y += 0.002;
+  if (globeGroup.userData.cloudSphere) globeGroup.userData.cloudSphere.rotation.y += 0.0005;
+  if (globeShowLabels) {
+    const camDir = globeCamera.position.clone().normalize();
+    globeLabels.forEach(sprite => {
+      const wp = sprite.getWorldPosition(new THREE.Vector3());
+      const dot = wp.normalize().dot(camDir);
+      sprite.visible = dot > 0.15;
+    });
+  }
+  globeRenderer.render(globeScene, globeCamera);
+}
+
+function resizeTerrain() {
+  if (!globeInited) return;
+  const canvas = document.getElementById('terrainCanvas');
+  const wrap = canvas.parentElement;
+  if (wrap.clientWidth === 0) return;
+  globeCamera.aspect = wrap.clientWidth / wrap.clientHeight;
+  globeCamera.updateProjectionMatrix();
+  globeRenderer.setSize(wrap.clientWidth, wrap.clientHeight);
+}
+window.addEventListener('resize', resizeTerrain);
+
+function updateGlobeLabelsLang() {
+  if (!globeInited) return;
+  const lang = settings.lang;
+  globeLabels.forEach(sprite => {
+    const c = sprite.userData.country;
+    if (!c) return;
+    const oldTex = sprite.material.map;
+    const newSprite = makeTextSprite(c[lang] || c.ar);
+    sprite.material.map = newSprite.material.map;
+    sprite.material.needsUpdate = true;
+    sprite.scale.copy(newSprite.scale);
+    if (oldTex) oldTex.dispose();
+  });
+}
+
+/* ================= MEMORIZATION ================= */
+function renderMemoTabs() {
+  const tabs = document.getElementById('memoTabs');
+  if (!tabs) return;
+  const lang = settings.lang;
+  tabs.innerHTML = BRANCHES.map(b => `
+    <button class="memo-tab ${b.id === currentMemoBranch ? 'active' : ''}" data-branch="${b.id}">
+      ${b.icon} ${b.name[lang] || b.name.ar}
+    </button>
+  `).join('');
+  tabs.querySelectorAll('.memo-tab').forEach(t => {
+    t.addEventListener('click', () => {
+      currentMemoBranch = t.dataset.branch;
+      renderMemoTabs();
+      renderMemoPrograms();
+    });
+  });
+}
+
+function renderMemoLevels() {
+  const dict = I18N[settings.lang];
+  document.querySelectorAll('.memo-level').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.level === currentMemoLevel);
+  });
+}
+
+function setupMemoLevels() {
+  document.querySelectorAll('.memo-level').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentMemoLevel = btn.dataset.level;
+      renderMemoLevels();
+      renderMemoPrograms();
+    });
+  });
+}
+
+function renderMemoPrograms() {
+  const programs = document.getElementById('memoPrograms');
+  if (!programs) return;
+  const subjects = MEMO_SUBJECTS[currentMemoBranch] || [];
+  const lvl = MEMO_LEVELS[currentMemoLevel];
+  if (!subjects.length) { programs.innerHTML = ''; return; }
+  const lang = settings.lang;
+  const levelName = lang === 'ar' ? lvl.name : lang === 'fr' ? (currentMemoLevel === 'normal' ? 'Normal' : currentMemoLevel === 'medium' ? 'Moyen' : 'Intensif') : (currentMemoLevel === 'normal' ? 'Normal' : currentMemoLevel === 'medium' ? 'Medium' : 'Intensive');
+  const descText = lang === 'ar'
+    ? `${lvl.icon} ${levelName} — ${lvl.time} — مراجعة ${lvl.freq}`
+    : lang === 'fr'
+      ? `${lvl.icon} ${levelName} — ${lvl.time} — révision ${lvl.freq}`
+      : `${lvl.icon} ${levelName} — ${lvl.time} — review ${lvl.freq}`;
+
+  programs.innerHTML = subjects.map((s, i) => {
+    const progress = Math.min(100, lvl.progressBase + i * 5);
+    return `
+      <div class="memo-card" style="--i:${i}">
+        <div class="memo-head">
+          <span class="memo-icon">${s.icon}</span>
+          <div class="memo-title">${s.name}</div>
+        </div>
+        <div class="memo-desc">${s.desc} — ${descText}</div>
+        <div class="memo-progress">
+          <div class="memo-progress-bar"><span style="width:${progress}%"></span></div>
+          <div class="memo-progress-text">${progress}%</div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+/* ================= CALCULATOR ================= */
+function populateAvgStreams() {
+  const sel = document.getElementById('avgStreamSelect');
+  if (!sel) return;
+  const lang = settings.lang;
+  const prev = sel.value;
+  sel.innerHTML = BRANCHES.map(b => `<option value="${b.id}">${b.icon} ${b.name[lang] || b.name.ar}</option>`).join('');
+  if (prev) sel.value = prev;
+  if (!prev && BRANCHES.length) sel.value = BRANCHES[0].id;
+  renderAvgInputs();
+}
+function renderAvgInputs() {
+  const sel = document.getElementById('avgStreamSelect');
+  if (!sel) return;
+  const b = BRANCHES.find(x => x.id === sel.value);
+  if (!b) return;
+  const container = document.getElementById('avgSubjectInputs');
+  container.innerHTML = b.subjects.map((s, i) => `
+    <div class="avg-row" style="--i:${i}">
+      <span class="avg-name">${s.name}</span>
+      <span class="avg-coef">×${s.coef}</span>
+      <input class="avg-input" type="number" min="0" max="20" step="0.25" data-coef="${s.coef}" placeholder="0">
+    </div>
+  `).join('');
+  document.getElementById('avgResultBox').innerHTML = '';
+}
+function calcAverage() {
+  const inputs = document.querySelectorAll('#avgSubjectInputs .avg-input');
+  let totalCoef = 0, totalScore = 0, count = 0;
+  inputs.forEach(inp => {
+    const coef = parseFloat(inp.dataset.coef);
+    const mark = parseFloat(inp.value);
+    if (!isNaN(mark)) { totalCoef += coef; totalScore += mark * coef; count++; }
+  });
+  const box = document.getElementById('avgResultBox');
+  if (totalCoef === 0) { box.innerHTML = ''; return; }
+  const avg = totalScore / totalCoef;
+  const dict = I18N[settings.lang];
+  box.innerHTML = `
+    <div class="avg-result">
+      <div class="big">${avg.toFixed(2)}</div>
+      <div class="lbl">${dict.avgResultLbl}</div>
+      <div class="sub">${count} / ${inputs.length} مادة • مجموع المعاملات: ${totalCoef}</div>
+    </div>
+  `;
+}
+
+/* ================= ADVANCED CALCULATOR ================= */
+let advExpr = '';
+let advButtonsSetup = false;
+function setupAdvCalculator() {
+  if (advButtonsSetup) return;
+  advButtonsSetup = true;
+  const buttons = [
+    {t:'C', cls:'clr'}, {t:'⌫', cls:'clr'}, {t:'(', cls:'op'}, {t:')', cls:'op'},
+    {t:'7', cls:''}, {t:'8', cls:''}, {t:'9', cls:''}, {t:'÷', cls:'op'},
+    {t:'4', cls:''}, {t:'5', cls:''}, {t:'6', cls:''}, {t:'×', cls:'op'},
+    {t:'1', cls:''}, {t:'2', cls:''}, {t:'3', cls:''}, {t:'−', cls:'op'},
+    {t:'0', cls:''}, {t:'.', cls:''}, {t:'±', cls:''}, {t:'+', cls:'op'},
+    {t:'√', cls:'fn'}, {t:'x²', cls:'fn'}, {t:'x^y', cls:'fn'}, {t:'%', cls:'fn'},
+    {t:'sin', cls:'fn'}, {t:'cos', cls:'fn'}, {t:'tan', cls:'fn'}, {t:'π', cls:'fn'},
+    {t:'log', cls:'fn'}, {t:'ln', cls:'fn'}, {t:'e', cls:'fn'}, {t:'1/x', cls:'fn'},
+    {t:'=', cls:'eq'}
+  ];
+  const grid = document.getElementById('advButtons');
+  grid.innerHTML = buttons.map(b => `<button class="adv-btn ${b.cls}" data-val="${b.t}">${b.t}</button>`).join('');
+  grid.addEventListener('click', (e) => {
+    const btn = e.target.closest('.adv-btn');
+    if (!btn) return;
+    handleAdvButton(btn.dataset.val);
+  });
+}
+function handleAdvButton(val) {
+  const exprEl = document.getElementById('advExpr');
+  const resultEl = document.getElementById('advResult');
+  if (val === 'C') advExpr = '';
+  else if (val === '⌫') advExpr = advExpr.slice(0, -1);
+  else if (val === '=') {
+    try {
+      const r = safeEval(advExpr);
+      if (typeof r === 'number' && isFinite(r)) { resultEl.textContent = formatNum(r); advExpr = String(r); }
+      else resultEl.textContent = 'خطأ';
+    } catch(e) { resultEl.textContent = 'خطأ'; }
+  }
+  else if (val === '±') {
+    if (advExpr) {
+      const m = advExpr.match(/(-?\d+\.?\d*)$/);
+      if (m) {
+        const num = m[1], start = advExpr.length - num.length;
+        const newNum = num.startsWith('-') ? num.slice(1) : '-' + num;
+        advExpr = advExpr.slice(0, start) + newNum;
+      }
+    }
+  }
+  else if (val === '√') advExpr += '√(';
+  else if (val === 'x²') advExpr += '^2';
+  else if (val === 'x^y') advExpr += '^';
+  else if (val === '%') advExpr += '%';
+  else if (val === '1/x') advExpr += '1/';
+  else if (val === 'sin') advExpr += 'sin(';
+  else if (val === 'cos') advExpr += 'cos(';
+  else if (val === 'tan') advExpr += 'tan(';
+  else if (val === 'log') advExpr += 'log(';
+  else if (val === 'ln') advExpr += 'ln(';
+  else if (val === 'π') advExpr += 'π';
+  else if (val === 'e') advExpr += 'e';
+  else advExpr += val;
+  exprEl.textContent = advExpr;
+  if (val !== '=') resultEl.textContent = '';
+}
+function formatNum(n) {
+  if (!isFinite(n)) return '∞';
+  if (Math.abs(n) < 1e-10) return '0';
+  if (Math.abs(n) >= 1e12 || (Math.abs(n) < 1e-6 && n !== 0)) return n.toExponential(6);
+  return String(Math.round(n * 1e10) / 1e10);
+}
+function safeEval(expr) {
+  if (!expr) return 0;
+  let e = expr.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-');
+  e = e.replace(/sin\(([^)]+)\)/g, (_,x) => `Math.sin((${x})*Math.PI/180)`);
+  e = e.replace(/cos\(([^)]+)\)/g, (_,x) => `Math.cos((${x})*Math.PI/180)`);
+  e = e.replace(/tan\(([^)]+)\)/g, (_,x) => `Math.tan((${x})*Math.PI/180)`);
+  e = e.replace(/log\(/g,'Math.log10(').replace(/ln\(/g,'Math.log(').replace(/√\(/g,'Math.sqrt(');
+  e = e.replace(/π/g,'Math.PI').replace(/\be\b/g,'Math.E').replace(/\^/g,'**');
+  e = e.replace(/(\d+(?:\.\d+)?)%/g,'($1/100)');
+  e = e.replace(/(\d+)!/g, (_,n) => { let r = 1; for (let i = 2; i <= +n; i++) r *= i; return r; });
+  return Function('"use strict"; return (' + e + ')')();
+}
+
+/* ================= QUIZ ================= */
+function addQuestion() {
+  const text = document.getElementById('qText').value.trim();
+  const opts = [
+    document.getElementById('qOpt1').value.trim(), document.getElementById('qOpt2').value.trim(),
+    document.getElementById('qOpt3').value.trim(), document.getElementById('qOpt4').value.trim()
+  ];
+  const correctEl = document.querySelector('input[name="qCorrect"]:checked');
+  if (!text || opts.some(o => !o) || !correctEl) { alert('يرجى ملء جميع الحقول'); return; }
+  quizQuestions.push({text, opts, correct: parseInt(correctEl.value)});
+  renderQuizList();
+  clearQuizForm();
+}
+function clearQuizForm() {
+  ['qText','qOpt1','qOpt2','qOpt3','qOpt4'].forEach(id => document.getElementById(id).value = '');
+  document.querySelectorAll('input[name="qCorrect"]').forEach(r => r.checked = false);
+}
+function renderQuizList() {
+  const list = document.getElementById('quizList');
+  if (!list) return;
+  if (quizQuestions.length === 0) { list.innerHTML = ''; return; }
+  list.innerHTML = quizQuestions.map((q, i) => `
+    <div class="quiz-q-item" style="--i:${i}">
+      <div class="quiz-q-num">${i + 1}</div>
+      <div class="quiz-q-body">
+        <div class="quiz-q-text">${escapeHtml(q.text)}</div>
+        <div class="quiz-q-opts">${q.opts.map((o, j) => `${j+1}. ${escapeHtml(o)}${j === q.correct ? ' ✓' : ''}`).join(' • ')}</div>
+      </div>
+      <button class="quiz-q-del" onclick="deleteQuestion(${i})">✕</button>
+    </div>
+  `).join('');
+}
+function deleteQuestion(i) { quizQuestions.splice(i, 1); renderQuizList(); }
+function saveQuiz() {
+  if (quizQuestions.length === 0) { alert('لا توجد أسئلة'); return; }
+  try { localStorage.setItem('bac-quiz', JSON.stringify(quizQuestions)); alert('تم الحفظ ✅'); } catch(e) {}
+}
+function loadQuiz() {
+  try {
+    const s = localStorage.getItem('bac-quiz');
+    if (!s) { alert('لا يوجد اختبار'); return; }
+    quizQuestions = JSON.parse(s);
+    renderQuizList();
+    alert('تم الاسترجاع ✅');
+  } catch(e) {}
+}
+function startQuiz() {
+  if (quizQuestions.length === 0) { alert(I18N[settings.lang].quizEmptyMsg); return; }
+  document.querySelectorAll('.calc-tab[data-quiz]').forEach(t => t.classList.toggle('active', t.dataset.quiz === 'take'));
+  document.querySelectorAll('.quiz-panel').forEach(p => p.classList.toggle('active', p.id === 'quiz-take'));
+  currentQuizState = {index: 0, score: 0, answered: false};
+  renderQuizQuestion();
+}
+function renderQuizQuestion() {
+  const area = document.getElementById('quizTakeArea');
+  const state = currentQuizState;
+  if (!state) return;
+  if (state.index >= quizQuestions.length) { renderQuizResult(); return; }
+  const q = quizQuestions[state.index];
+  const progress = (state.index / quizQuestions.length) * 100;
+  area.innerHTML = `
+    <div class="quiz-taking">
+      <div class="quiz-progress">
+        <span>${state.index + 1} / ${quizQuestions.length}</span>
+        <div class="quiz-progress-bar"><span style="width:${progress}%"></span></div>
+        <span>${Math.round(progress)}%</span>
+      </div>
+      <div class="quiz-q-big">${escapeHtml(q.text)}</div>
+      <div class="quiz-options">
+        ${q.opts.map((o, i) => `<button class="quiz-option" data-idx="${i}">${escapeHtml(o)}</button>`).join('')}
+      </div>
+    </div>
+  `;
+  area.querySelectorAll('.quiz-option').forEach(btn => {
+    btn.addEventListener('click', () => selectAnswer(parseInt(btn.dataset.idx)));
+  });
+}
+function selectAnswer(idx) {
+  const state = currentQuizState;
+  if (!state || state.answered) return;
+  state.answered = true;
+  const q = quizQuestions[state.index];
+  document.querySelectorAll('.quiz-option').forEach((b, i) => {
+    b.disabled = true;
+    if (i === q.correct) b.classList.add('correct');
+    else if (i === idx) b.classList.add('wrong');
+  });
+  if (idx === q.correct) state.score++;
+  setTimeout(() => { state.answered = false; state.index++; renderQuizQuestion(); }, 1100);
+}
+function renderQuizResult() {
+  const state = currentQuizState;
+  const dict = I18N[settings.lang];
+  const pct = Math.round((state.score / quizQuestions.length) * 100);
+  let msg = dict.quizBad;
+  if (pct >= 90) msg = dict.quizPerfect;
+  else if (pct >= 60) msg = dict.quizGood;
+  document.getElementById('quizTakeArea').innerHTML = `
+    <div class="quiz-taking">
+      <div class="quiz-result">
+        <div class="score">${state.score}/${quizQuestions.length}</div>
+        <div class="msg">${msg}</div>
+        <div style="color:var(--muted);margin-top:.5rem">${dict.quizScoreMsg}: ${pct}%</div>
+        <div class="quiz-actions" style="justify-content:center;margin-top:2rem">
+          <button class="btn btn-primary" onclick="startQuiz()">🔄 ${dict.startQuizBtn}</button>
+          <button class="btn btn-ghost" onclick="goTo('landing')">🏠</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+/* ================= ADMIN ================= */
+const ADMIN_USER = 'ADMIN';
+const ADMIN_PASS = 'BAC2099ZX';
+function adminLogin() {
+  const u = document.getElementById('adminUser').value.trim();
+  const p = document.getElementById('adminPass').value;
+  const err = document.getElementById('adminError');
+  if (u === ADMIN_USER && p === ADMIN_PASS) {
+    adminLogged = true;
+    try { sessionStorage.setItem('bac-admin', '1'); } catch(e) {}
+    err.textContent = '';
+    updateAdminUI();
+    toast('✅ ' + I18N[settings.lang].adminWelcome);
+  } else {
+    err.textContent = I18N[settings.lang].adminWrongCreds;
+  }
+}
+function adminLogout() {
+  adminLogged = false;
+  try { sessionStorage.removeItem('bac-admin'); } catch(e) {}
+  updateAdminUI();
+}
+function updateAdminUI() {
+  document.getElementById('adminLoginBox').style.display = adminLogged ? 'none' : 'block';
+  document.getElementById('adminDashboard').style.display = adminLogged ? 'block' : 'none';
+  document.getElementById('adminLogoutBtn').style.display = adminLogged ? 'inline-flex' : 'none';
+  if (adminLogged) { populateAdminSelects(); renderAdminList(); }
+}
+function populateAdminSelects() {
+  const lang = settings.lang;
+  const branchSel = document.getElementById('adminBranch');
+  const subjSel = document.getElementById('adminSubject');
+  if (!branchSel || !subjSel) return;
+  branchSel.innerHTML = BRANCHES.map(b => `<option value="${b.id}">${b.icon} ${b.name[lang] || b.name.ar}</option>`).join('');
+  updateAdminSubjects();
+  branchSel.onchange = updateAdminSubjects;
+}
+function updateAdminSubjects() {
+  const branchSel = document.getElementById('adminBranch');
+  const subjSel = document.getElementById('adminSubject');
+  const b = BRANCHES.find(x => x.id === branchSel.value);
+  if (!b) return;
+  subjSel.innerHTML = b.subjects.map(s => `<option value="${s.name}">${s.name}</option>`).join('');
+}
+let currentAdminTab = 'images';
+function setupAdminTabs() {
+  document.getElementById('adminTabs').addEventListener('click', (e) => {
+    const tab = e.target.closest('.admin-tab');
+    if (!tab) return;
+    currentAdminTab = tab.dataset.admin;
+    document.querySelectorAll('.admin-tab').forEach(t => t.classList.toggle('active', t === tab));
+    document.getElementById('adminMetaField').style.display =
+      (currentAdminTab === 'videos' || currentAdminTab === 'pdfs') ? 'block' : 'none';
+    renderAdminList();
+  });
+}
+function adminAddItem() {
+  const branch = document.getElementById('adminBranch').value;
+  const subject = document.getElementById('adminSubject').value;
+  const title = document.getElementById('adminTitleInput').value.trim();
+  const desc = document.getElementById('adminDescInput').value.trim();
+  const meta = document.getElementById('adminMetaInput').value.trim();
+  if (!title) { alert('أدخل العنوان'); return; }
+  const item = {type: currentAdminTab, branch, subject, title, desc, meta, id: Date.now()};
+  adminItems.push(item);
+  saveAdminContent();
+  renderAdminList();
+  document.getElementById('adminTitleInput').value = '';
+  document.getElementById('adminDescInput').value = '';
+  document.getElementById('adminMetaInput').value = '';
+  toast('✅ تمت الإضافة — ستظهر في المادة المحددة');
+}
+function renderAdminList() {
+  const list = document.getElementById('adminList');
+  if (!list) return;
+  const dict = I18N[settings.lang];
+  const items = adminItems.filter(it => it.type === currentAdminTab);
+  if (items.length === 0) {
+    list.innerHTML = `<div class="admin-empty">${dict.adminEmpty}</div>`;
+    return;
+  }
+  list.innerHTML = items.map(it => `
+    <div class="admin-item">
+      <span class="a-icon">${currentAdminTab === 'images' ? '📷' : currentAdminTab === 'videos' ? '📹' : currentAdminTab === 'summaries' ? '📑' : currentAdminTab === 'lessons' ? '📖' : '🗂'}</span>
+      <div class="a-info">
+        <div class="a-title">${escapeHtml(it.title)}</div>
+        <div class="a-meta">${it.branch} • ${escapeHtml(it.subject)}${it.meta ? ' • ' + escapeHtml(it.meta) : ''}</div>
+      </div>
+      <div class="a-actions"><button class="del-btn" onclick="adminDeleteItem(${it.id})">🗑 ${dict.adminDelete}</button></div>
+    </div>
+  `).join('');
+}
+function adminDeleteItem(id) {
+  adminItems = adminItems.filter(it => it.id !== id);
+  saveAdminContent();
+  renderAdminList();
+  toast('🗑 تم الحذف');
+}
+
+/* ================= INIT ================= */
+document.addEventListener('DOMContentLoaded', () => {
+  loadSettings();
+  setupSettingsPanel();
+  setupContentTabs();
+  setupAdvCalculator();
+  setupZoomControls();
+  setupAdminTabs();
+  setupMemoLevels();
+  document.getElementById('adminLogoutBtn').addEventListener('click', adminLogout);
+  document.getElementById('adminPass').addEventListener('keypress', (e) => { if (e.key === 'Enter') adminLogin(); });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOverlay').addEventListener('click', (e) => { if (e.target === e.currentTarget) closeModal(); });
+
+  applySettings();
+  initReveal();
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  document.querySelectorAll('.calc-tab[data-calc]').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const which = tab.dataset.calc;
+      document.querySelectorAll('.calc-tab[data-calc]').forEach(t => t.classList.toggle('active', t === tab));
+      document.querySelectorAll('.calc-panel').forEach(p => p.classList.toggle('active', p.id === 'calc-' + which));
+    });
+  });
+  document.querySelectorAll('.calc-tab[data-quiz]').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const which = tab.dataset.quiz;
+      document.querySelectorAll('.calc-tab[data-quiz]').forEach(t => t.classList.toggle('active', t === tab));
+      document.querySelectorAll('.quiz-panel').forEach(p => p.classList.toggle('active', p.id === 'quiz-' + which));
+    });
+  });
+  document.getElementById('avgStreamSelect').addEventListener('change', renderAvgInputs);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (document.getElementById('modalOverlay').classList.contains('open')) { closeModal(); return; }
+      if (document.getElementById('settingsPanel').classList.contains('open')) { closeSettings(); return; }
+      const active = document.querySelector('.page.active');
+      if (!active || active.id === 'page-landing') return;
+      if (active.id === 'page-subject-detail') goTo('subjects');
+      else if (active.id === 'page-subjects') goTo('branches');
+      else goTo('landing');
+    }
+  });
+});
+</script>
+</body>
+</html>
